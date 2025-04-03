@@ -6,3 +6,20 @@ This file is intended to do the following types of work:
     * clean data: reduce/rename columns, normalize strings, adjust values  
     * generate data through relatively complicated calculations   
 '''
+
+import pandas as pd
+
+df = pd.read_csv('raw_data/msu-state-data.csv')
+print(df.head())
+
+# desired columns = year, st, stateno, state, state_fips, state_icpsr, poptotal, popdensity, 
+# popfemale, popmale, pctlatinx, pctwhite, pctblack, pctasian, pctpacific, pctamericanindian, 
+# exp_police_protection, exp_public_welfare, exp_salaries_wages, democrat, republican, exp_education, 
+# med_spend_total
+
+df = df[['year', 'st', 'stateno', 'state', 'state_fips', 'state_icpsr', 'poptotal', 'popdensity',
+         'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
+         'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
+         'exp_education', 'democrat', 'republican', 'med_spend_total']]
+
+print(df.head())

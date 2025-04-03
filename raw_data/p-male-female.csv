@@ -1,0 +1,77 @@
+Bureau of Justice Statistics,,,,,,,,,,
+Filename: pdrp22t02.csv,,,,,,,,,,
+"Table 2. Prisoners under the jurisdiction of state or federal correctional authorities, by sex and jurisdiction, 2021 and 2022",,,,,,,,,,
+"Report title: Prisons Report Series: Preliminary Data Release, 2022   NCJ 307411",,,,,,,,,,
+"Data source: Bureau of Justice Statistics, National Prisoner Statistics, 2021 and 2022",,,,,,,,,,
+***Statistics from 2022 are preliminary and may be updated once BJS publishes the final data in Prisoners in 2022 - Statistical Tables.,,,,,,,,,,
+"Author: E. Ann Carson, PhD, BJS Statistician",,,,,,,,,,
+Refer questions to: askbjs@usdoj.gov 202-307-0765,,,,,,,,,,
+Date of version: 9/20/2023,,,,,,,,,,
+,,,,,,,,,,
+"Table 2. Prisoners under the jurisdiction of state or federal correctional authorities, by sex and jurisdiction, 2021 and 2022",,,,,,,,,,
+,,2021,,,,,2022,,,
+,,Total jurisdiction/a,Sentenced jurisdiction/b,,,,Total jurisdiction/a,Sentenced jurisdiction/b,,
+Jurisdiction,,,Total,Male,Female,,,Total,Male,Female
+,U.S. total,"1,205,087","1,166,008","1,086,557","79,451",,"1,230,143","1,185,497","1,103,059","82,438"
+Federal/c,,"157,314","144,448","134,302","10,146",,"159,309","146,108","135,896","10,212"
+State,,"1,047,773","1,021,560","952,255","69,305",,"1,070,834","1,039,389","967,163","72,226"
+,Alabama,"25,032","19,411","18,176","1,235",,"26,421","19,877","18,545","1,332"
+,Alaska/d,"4,639","1,563","1,478",85,,"4,778","1,505","1,430",75
+,Arizona,"33,914","33,227","30,248","2,979",,"33,865","33,029","30,089","2,940"
+,Arkansas,"17,022","16,977","15,555","1,422",,"17,625","17,544","16,147","1,397"
+,California,"101,441","101,389","97,474","3,915",,"97,608","97,483","93,761","3,722"
+,Colorado,"15,865","15,783","14,518","1,265",,"17,168","16,894","15,530","1,364"
+,Connecticut/d,"9,889","5,607","5,341",266,,"10,506","6,181","5,851",330
+,Delaware/d,"4,810","2,792","2,716",76,,"4,954","2,788","2,705",83
+,Florida,"80,417","80,417","75,404","5,013",,"84,678","84,678","79,154","5,524"
+,Georgia,"47,010","46,342","43,331","3,011",,"48,439","47,813","44,550","3,263"
+,Hawaii/d,"4,102","2,599","2,364",235,,"4,149","2,503","2,291",212
+,Idaho,"8,907","8,671","7,459","1,212",,"9,110","9,003","7,718","1,285"
+,"Illinois/e,f","28,980","28,974","27,664","1,310",,"29,634","29,634","28,163","1,471"
+,Indiana/e,"24,972","24,693","22,130","2,563",,"25,286","23,901","21,608","2,293"
+,Iowa,"8,562","8,529","7,827",702,,"8,473","8,448","7,730",718
+,Kansas,"8,521","8,408","7,704",704,,"8,709","8,587","7,882",705
+,Kentucky,"18,560","18,560","16,493","2,067",,"19,744","19,740","17,457","2,283"
+,Louisiana,"26,074","26,074","24,849","1,225",,"27,296","27,296","25,860","1,436"
+,Maine,"1,577","1,473","1,372",101,,"1,675","1,491","1,352",139
+,Maryland/f,"15,134","15,089","14,575",514,,"15,637","15,551","15,006",545
+,Massachusetts/f,"6,148","5,543","5,389",154,,"6,001","5,433","5,267",166
+,Michigan,"32,186","32,186","30,621","1,565",,"32,374","32,374","30,708","1,666"
+,Minnesota,"8,003","8,003","7,546",457,,"8,636","8,636","8,075",561
+,Mississippi,"17,332","16,975","15,831","1,144",,"19,802","19,442","17,937","1,505"
+,Missouri/g,"23,422","23,107","21,090","2,017",,"23,911","23,592","21,434","2,158"
+,Montana,"4,313","4,313","3,702",611,,"4,691","4,691","4,026",665
+,Nebraska,"5,600","5,511","5,133",378,,"5,649","5,592","5,230",362
+,Nevada,"10,202","10,202","9,418",784,,"10,304","10,153","9,345",808
+,New Hampshire,"2,127","2,127","1,979",148,,"2,086","2,086","1,932",154
+,New Jersey/f,"12,506","12,506","12,052",454,,"12,657","12,657","12,233",424
+,New Mexico,"5,154","5,079","4,572",507,,"4,970","4,893","4,421",472
+,New York,"30,338","30,321","29,219","1,102",,"31,148","31,133","29,948","1,185"
+,North Carolina,"28,995","28,361","26,360","2,001",,"29,627","28,904","26,788","2,116"
+,North Dakota,"1,689","1,665","1,469",196,,"1,817","1,796","1,567",229
+,Ohio,"45,029","45,029","41,443","3,586",,"45,313","45,313","41,655","3,658"
+,"Oklahoma/f,h","22,391","22,235","20,095","2,140",,"22,941","22,745","20,552","2,193"
+,Oregon,"13,198","13,192","12,247",945,,"12,518","12,512","11,600",912
+,Pennsylvania,"37,194","37,180","35,168","2,012",,"37,910","37,901","35,791","2,110"
+,Rhode Island/d,"2,238","1,297","1,254",43,,"2,393","1,358","1,315",43
+,South Carolina,"15,759","15,575","14,575","1,000",,"16,318","16,113","14,977","1,136"
+,South Dakota/f,"3,353","3,341","2,881",460,,"3,444","3,394","2,882",512
+,Tennessee,"21,995","21,995","19,903","2,092",,"23,735","23,735","21,518","2,217"
+,Texas,"133,772","131,734","121,720","10,014",,"139,631","137,035","126,272","10,763"
+,Utah,"5,911","5,904","5,422",482,,"6,009","6,003","5,561",442
+,Vermont/d,"1,287",867,821,46,,"1,360",814,766,48
+,Virginia,"30,357","30,357","28,119","2,238",,"27,162","27,162","25,326","1,836"
+,Washington,"13,674","13,619","12,837",782,,"13,772","13,587","12,808",779
+,West Virginia,"5,847","5,847","5,227",620,,"5,873","5,873","5,260",613
+,Wisconsin,"20,202","18,788","17,626","1,162",,"20,873","18,362","17,233","1,129"
+,Wyoming,"2,123","2,123","1,858",265,,"2,154","2,154","1,907",247
+"Note: Jurisdiction refers to the legal authority of state or federal correctional officials over a prisoner, regardless of where the prisoner is held. Detailed jurisdiction-level information will be published later in 2023 with the Prisoners in 2022 annual bulletin. As of December 31, 2001, persons sentenced for a felony in the District of Columbia were the responsibility of the Federal Bureau of Prisons. ",,,,,,,,,,
+a/Total jurisdiction counts are for December 31 of each year and are based on prisoners with any sentence status.,,,,,,,,,,
+b/Sentenced jurisdiction counts are for December 31 of each year and are based on persons sentenced to more than 1 year in state or federal prison. ,,,,,,,,,,
+c/Includes adult prisoners held in nonsecure community corrections facilities and adults and persons age 17 or younger held in privately operated facilities.,,,,,,,,,,
+d/Prisons and jails form one integrated system. Data include total jail and prison populations. Data for these states are not reported in BJS’s annual Jail Inmates reports.,,,,,,,,,,
+e/Total and sentenced Jurisdiction counts from 2021 have been updated.,,,,,,,,,,
+f/Sentenced jurisdiction counts include a small number of prisoners sentenced to 1 year or less.,,,,,,,,,,
+g/State does not include persons held in federal or other state prisons in its jurisdiction count.,,,,,,,,,,
+h/Includes persons who were waiting in county jail to be moved to state prison.,,,,,,,,,,
+"Source: Bureau of Justice Statistics, National Prisoner Statistics, 2021 and 2022.",,,,,,,,,,
