@@ -6,8 +6,14 @@ This file is intended to do the following types of work:
     * clean data: reduce/rename columns, normalize strings, adjust values  
     * generate data through relatively complicated calculations   
 '''
-
 import pandas as pd
+import tabula as tb
+
+# turning desired tables from pdf into csv tables     max stuff
+tb.convert_into("test.pdf", "output.csv", output_format="csv", pages='all')
+
+
+
 
 df = pd.read_csv('raw_data/msu-state-data.csv')
 print(df.head())
