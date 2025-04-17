@@ -16,16 +16,14 @@ tb.convert_into("test.pdf", "output.csv", output_format="csv", pages='all')
 
 
 df = pd.read_csv('raw_data/msu-state-data.csv')
-print(df.head())
 
 # desired columns = year, st, stateno, state, state_fips, state_icpsr, poptotal, popdensity, 
 # popfemale, popmale, pctlatinx, pctwhite, pctblack, pctasian, pctpacific, pctamericanindian, 
 # exp_police_protection, exp_public_welfare, exp_salaries_wages, democrat, republican, exp_education, 
 # med_spend_total
-
 df = df[['year', 'st', 'stateno', 'state', 'state_fips', 'state_icpsr', 'poptotal', 'popdensity',
          'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
          'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
          'exp_education', 'democrat', 'republican', 'med_spend_total']]
 
-print(df.head())
+df.to_csv('./data_organized/msu-state-data.csv', sep=',', na_rep='NA')
