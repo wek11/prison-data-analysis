@@ -1,32 +1,13 @@
-Bureau of Justice Statistics,,,,,,,,,,,,,,,,,,
-Filename: pdrp22t01.csv,,,,,,,,,,,,,,,,,,
-"Table 1. Prisoners under the jurisdiction of state or federal correctional authorities, by sex and race, 2012–2022",,,,,,,,,,,,,,,,,,
-"Report title: Prisons Report Series: Preliminary Data Release, 2022   NCJ 307411",,,,,,,,,,,,,,,,,,
-"Data source: Bureau of Justice Statistics, Federal Justice Statistics Program, 2022 (preliminary); National Corrections Reporting Program, 2021; National Prisoner Statistics, 2012–2022; Survey of Inmates in State and Federal Correctional Facilities, 2004; and Survey of Prison Inmates, 2016",,,,,,,,,,,,,,,,,,
-***Statistics from 2022 are preliminary and may be updated once BJS publishes the final data in Prisoners in 2022 - Statistical Tables.,,,,,,,,,,,,,,,,,,
-"Author: E. Ann Carson, PhD, BJS Statistician",,,,,,,,,,,,,,,,,,
-Refer questions to: askbjs@usdoj.gov 202-307-0765,,,,,,,,,,,,,,,,,,
-Date of version: 9/20/2023,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,
-"Table 1. Prisoners under the jurisdiction of state or federal correctional authorities, by sex and race, 2012–2022",,,,,,,,,,,,,,,,,,
-,,,,Persons under jurisdiction sentenced to more than 1 year--,,,,,,,,,,,,,,
-Year,,Total jurisdiction population/a,,"Total/b,c",,Male,,Female,,"White/c,d",,"Black/c,d",,Hispanic/d,,"American Indian/Alaska Native/c,d",,"Asian/c,d,e"
-2012,,"1,570,397",,"1,512,430",,"1,411,076",,"101,354",,"470,900",,"536,600",,"336,100",,"21,500",,"17,000"
-2013,,"1,576,950",,"1,520,403",,"1,416,102",,"104,301",,"469,800",,"530,100",,"343,100",,"19,800",,"16,900"
-2014,,"1,562,319",,"1,507,781",,"1,401,685",,"106,096",,"463,800",,"516,800",,"339,500",,"21,300",,"17,300"
-2015,,"1,526,603",,"1,476,847",,"1,371,879",,"104,968",,"450,600",,"496,400",,"335,800",,"20,500",,"17,800"
-2016,,"1,508,129",,"1,459,948",,"1,354,109",,"105,839",,"440,700",,"484,600",,"342,100",,"20,400",,"18,000"
-2017,,"1,489,189",,"1,439,877",,"1,334,828",,"105,049",,"436,800",,"473,000",,"338,800",,"21,200",,"17,800"
-2018,,"1,464,385",,"1,413,370",,"1,309,194",,"104,176",,"430,500",,"461,500",,"332,900",,"21,100",,"17,900"
-2019,,"1,430,165",,"1,379,786",,"1,278,484",,"101,302",,"422,900",,"449,900",,"322,700",,"21,500",,"17,500"
-2020,,"1,221,164",,"1,185,733",,"1,105,750",,"79,983",,"360,100",,"390,700",,"276,100",,"19,000",,"14,900"
-2021,,"1,205,087",,"1,166,008",,"1,086,557",,"79,451",,"356,000",,"378,000",,"273,800",,"18,700",,"14,700"
-2022,,"1,230,143",,"1,185,497",,"1,103,059",,"82,438",,"367,800",,"384,400",,"274,100",,"19,300",,"15,000"
-"Note: Jurisdiction refers to the legal authority of state or federal correctional officials over a prisoner, regardless of where the prisoner is held. As of December 31, 2001, persons sentenced for a felony in the District of Columbia were the responsibility of the Federal Bureau of Prisons. Counts for 2021 and earlier may have been revised from previous reports.",,,,,,,,,,,,,,,,,,
-a/Total jurisdiction counts are for December 31 of each year and are based on prisoners with any sentence status.,,,,,,,,,,,,,,,,,,
-b/ Sentenced jurisdiction counts are for December 31 of each year and are based on persons sentenced to more than 1 year in state or federal prison. ,,,,,,,,,,,,,,,,,,
-b/Includes persons of two or more races and other races that are not broken out.,,,,,,,,,,,,,,,,,,
-"c/Excludes persons of Hispanic origin (e.g., “white” refers to non-Hispanic white persons and “black” refers to non-Hispanic black persons). ",,,,,,,,,,,,,,,,,,
-d/Race or Hispanic origin estimates are rounded to the nearest 100.,,,,,,,,,,,,,,,,,,
-"e/Includes Asians, Native Hawaiians, and Other Pacific Islanders.",,,,,,,,,,,,,,,,,,
-"Source: Bureau of Justice Statistics, Federal Justice Statistics Program, 2022 (preliminary); National Corrections Reporting Program, 2021; National Prisoner Statistics, 2012–2022; Survey of Inmates in State and Federal Correctional Facilities, 2004; and Survey of Prison Inmates, 2016.",,,,,,,,,,,,,,,,,,
+
+year,total,sentenced,male,female,white,black,hispanic,american-indian,asian
+2012,"1,570,397","1,512,430","1,411,076","101,354","470,900","536,600","336,100","21,500","17,000"
+2013,"1,576,950","1,520,403","1,416,102","104,301","469,800","530,100","343,100","19,800","16,900"
+2014,"1,562,319","1,507,781","1,401,685","106,096","463,800","516,800","339,500","21,300","17,300"
+2015,"1,526,603","1,476,847","1,371,879","104,968","450,600","496,400","335,800","20,500","17,800"
+2016,"1,508,129","1,459,948","1,354,109","105,839","440,700","484,600","342,100","20,400","18,000"
+2017,"1,489,189","1,439,877","1,334,828","105,049","436,800","473,000","338,800","21,200","17,800"
+2018,"1,464,385","1,413,370","1,309,194","104,176","430,500","461,500","332,900","21,100","17,900"
+2019,"1,430,165","1,379,786","1,278,484","101,302","422,900","449,900","322,700","21,500","17,500"
+2020,"1,221,164","1,185,733","1,105,750","79,983","360,100","390,700","276,100","19,000","14,900"
+2021,"1,205,087","1,166,008","1,086,557","79,451","356,000","378,000","273,800","18,700","14,700"
+2022,"1,230,143","1,185,497","1,103,059","82,438","367,800","384,400","274,100","19,300","15,000"
