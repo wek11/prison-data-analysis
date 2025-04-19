@@ -31,19 +31,19 @@ for pdf in os.listdir("raw_data/State_pdf"):
         table2 = page2.extract_table(table_settings={"text_x_tolerance": 2.2, "vertical_strategy": "text"})
 
     # create dataframes
-    df1 = pd.DataFrame(table1[1:len(table1) - 1], columns=["TYPE OF CRIME",
-                                                             "National N",
-                                                             "National %",
-                                                             "State N",
-                                                             "State %"])
+    df1 = pd.DataFrame(table1[1:len(table1) - 1], columns=["TYPE OF CRIME", 
+                                                           "National N",
+                                                           "National %",
+                                                           "State N",
+                                                           "State %"])
 
-    df2 = pd.DataFrame(table2[1:len(table2) - 1], columns=["TYPE OF CRIME",
-                                                             "National Mean Months",
-                                                             "National Median Months",
-                                                             "National N",
-                                                             "Mean Months",
-                                                             "Median Months",
-                                                             "State N"])
+    df2 = pd.DataFrame(table2[1:len(table2) - 1], columns=["TYPE OF CRIME", 
+                                                           "National Mean Months", 
+                                                           "National Median Months",
+                                                           "National N",
+                                                           "Mean Months",
+                                                           "Median Months",
+                                                           "State N"])
 
     # joining tables into one
     df1.drop(columns=["National N", "State N"])
@@ -57,11 +57,11 @@ for pdf in os.listdir("raw_data/State_pdf"):
     all_dfs.append(final)
 # Create the combined csv with all the data 
 combined_data = pd.concat(all_dfs, ignore_index=True)
-combined_data.to_csv("data_organized/combined_state_data.csv")
+combined_data.to_csv("data_organized/federal-stats.csv")
 
 
 df = pd.read_csv('raw_data/msu-state-data.csv')
-print(df.head())
+# print(df.head())
 
 # desired columns = year, st, stateno, state, state_fips, state_icpsr, poptotal, popdensity, 
 # popfemale, popmale, pctlatinx, pctwhite, pctblack, pctasian, pctpacific, pctamericanindian, 
@@ -69,9 +69,9 @@ print(df.head())
 # med_spend_total
 # All the possible columns we may be interested in using for our data visualizations
 df = df[['year', 'st', 'stateno', 'state', 'state_fips', 'state_icpsr', 'poptotal', 'popdensity',
-            'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
-            'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
-            'exp_education', 'democrat', 'republican', 'med_spend_total']]
+        'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific',
+         'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
+         'exp_education', 'democrat', 'republican', 'med_spend_total']]
 
 df.to_csv('./data_organized/msu-state-data.csv', sep=',', na_rep='NA')
 
@@ -81,3 +81,6 @@ def combine_pmf():
     mf = pd.read_csv('raw_data/p-male-female.csv')
     print(mfr.head())
     print(mf)
+
+
+print("finshed!")
