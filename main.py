@@ -4,6 +4,7 @@ Create amazing plots in this file. You will read the data from `data_organized`
 You will do plot-related work such as joins, column filtering, pivots, 
 small calculations and other simple organizational work. 
 '''
-from prepocess_data import reduce_msu, combine_pmf
+from prepocess_data import reduce_msu
 
-combine_pmf()
+# combine_pmf()
+reduce_msu()

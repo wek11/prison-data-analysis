@@ -60,27 +60,19 @@ combined_data = pd.concat(all_dfs, ignore_index=True)
 combined_data.to_csv("data_organized/federal-stats.csv")
 
 
-df = pd.read_csv('raw_data/msu-state-data.csv')
-# print(df.head())
+def reduce_msu():
+    df = pd.read_csv('raw_data/msu-state-data.csv', low_memory=False)
+    print(df.head())
 
-# desired columns = year, st, stateno, state, state_fips, state_icpsr, poptotal, popdensity, 
-# popfemale, popmale, pctlatinx, pctwhite, pctblack, pctasian, pctpacific, pctamericanindian, 
-# exp_police_protection, exp_public_welfare, exp_salaries_wages, democrat, republican, exp_education, 
-# med_spend_total
-# All the possible columns we may be interested in using for our data visualizations
-df = df[['year', 'st', 'stateno', 'state', 'state_fips', 'state_icpsr', 'poptotal', 'popdensity',
-        'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific',
-         'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
-         'exp_education', 'democrat', 'republican', 'med_spend_total']]
+#   desired columns = 'year', 'st', 'stateno', 'state', 'state_fips', 'state_icpsr', 'poptotal', 'popdensity',
+#                     'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
+#                     'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages' 
+#                     'exp_education', 'democrat', 'republican', 'med_spend_total', 'rviol', 'prison_blkrt',
+    # All the possible columns we may be interested in using for our data visualizations
+    df = df[['year', 'st', 'stateno', 'state', 'state_fips', 'state_icpsr', 'poptotal', 'popdensity',
+             'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
+             'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
+             'exp_education', 'democrat', 'republican', 'med_spend_total', 'rviol', 'prison_blkrt',
+             ]]
 
-df.to_csv('./data_organized/msu-state-data.csv', sep=',', na_rep='NA')
-
-
-def combine_pmf():
-    mfr = pd.read_csv('raw_data/p-male-female-race.csv')
-    mf = pd.read_csv('raw_data/p-male-female.csv')
-    print(mfr.head())
-    print(mf)
-
-
-print("finshed!")
+    df.to_csv('./data_organized/msu-state-data.csv', sep=',', na_rep='NA')

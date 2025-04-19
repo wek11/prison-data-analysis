@@ -2,11 +2,21 @@
 
 # IDP Final Project
 
+ We sort through data on prisons in this project and create plots that showcase some of the correlations we discovered that are meaningful in the real world. 
+
+ ## Data Organization
+
  `data_organized/` contains all of our organized data, along with a [README.md](data_organized/README.md) describing the data and how we organized them
 
  `plots/` contains all of our plot sketches, along with a [README.md](plots/README.md) describing the different plots, why we chose to make them, and how they help answer our research questions
 
  `raw_data/` contains all of our raw data before preprocessing it in [preprocess_data.py](prepocess_data.py) as well as a [README.md](raw_data/README.md) describing the specific data we plan to use from the raw data
+
+---
+
+## Final Code
+
+---
 
 Add instructions to explain the extended files & folders in your project. Also, if some/all of your project will not run from GitHub, provide instructions for how to setup and run your code locally. Ideally, only some parts of your project would require custom setup while the rest will run without changes.  
 
