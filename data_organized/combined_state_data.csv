@@ -1,0 +1,1501 @@
+,TYPE OF CRIME,National N,National %,State N,State %,National Mean Months,National Median Months,Mean Months,Median Months,State
+0,TOTAL,"64,124",100.0,778,100.0,52,24,103,78,ia
+1,Administration of Justice,647,1.0,3,0.4,16,10,14,10,ia
+2,Antitrust,18,0.0,0,0.0,6,6,--,--,ia
+3,Arson,106,0.2,2,0.3,58,57,--,--,ia
+4,Assault,852,1.3,13,1.7,71,47,169,120,ia
+5,Bribery/Corruption,366,0.6,3,0.4,21,14,2,0,ia
+6,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ia
+7,Child Pornography,"1,408",2.2,36,4.6,115,97,141,120,ia
+8,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ia
+9,Drug Possession,139,0.2,0,0.0,2,0,--,--,ia
+10,Drug Trafficking,"19,007",29.6,337,43.3,82,63,145,132,ia
+11,Environmental,160,0.2,1,0.1,3,0,--,--,ia
+12,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,ia
+13,Firearms,"8,832",13.8,215,27.6,49,40,59,57,ia
+14,Food and Drug,55,0.1,4,0.5,10,0,27,24,ia
+15,Forgery/Counter/Copyright,112,0.2,3,0.4,18,12,0,0,ia
+16,Fraud/Theft/Embezzlement,"5,205",8.1,36,4.6,22,12,19,14,ia
+17,Immigration,"19,226",30.0,32,4.1,12,8,15,8,ia
+18,Individual Rights,113,0.2,3,0.4,55,15,32,48,ia
+19,Kidnapping,151,0.2,0,0.0,199,168,--,--,ia
+20,Manslaughter,86,0.1,0,0.0,75,69,--,--,ia
+21,Money Laundering,"1,312",2.0,2,0.3,63,36,--,--,ia
+22,Murder,489,0.8,3,0.4,285,276,270,240,ia
+23,National Defense,237,0.4,0,0.0,38,24,--,--,ia
+24,Obscenity/Other Sex Offenses,326,0.5,10,1.3,23,18,23,24,ia
+25,Prison Offenses,455,0.7,29,3.7,14,12,14,12,ia
+26,Robbery,"1,503",2.3,6,0.8,110,96,86,81,ia
+27,Sexual Abuse,"1,395",2.2,27,3.5,213,180,281,300,ia
+28,Stalking/Harassing,240,0.4,2,0.3,29,20,--,--,ia
+29,Tax,446,0.7,4,0.5,15,12,74,66,ia
+30,TOTAL,"64,124",100.0,353,100.0,52,24,80,68,mn
+31,Administration of Justice,647,1.0,1,0.3,16,10,--,--,mn
+32,Antitrust,18,0.0,1,0.3,6,6,--,--,mn
+33,Arson,106,0.2,5,1.4,58,57,29,5,mn
+34,Assault,852,1.3,5,1.4,71,47,65,68,mn
+35,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,mn
+36,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,mn
+37,Child Pornography,"1,408",2.2,18,5.1,115,97,101,120,mn
+38,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,mn
+39,Drug Possession,139,0.2,0,0.0,2,0,--,--,mn
+40,Drug Trafficking,"19,007",29.6,120,34.0,82,63,103,101,mn
+41,Environmental,160,0.2,0,0.0,3,0,--,--,mn
+42,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,mn
+43,Firearms,"8,832",13.8,93,26.3,49,40,75,66,mn
+44,Food and Drug,55,0.1,2,0.6,10,0,--,--,mn
+45,Forgery/Counter/Copyright,112,0.2,5,1.4,18,12,12,12,mn
+46,Fraud/Theft/Embezzlement,"5,205",8.1,47,13.3,22,12,15,6,mn
+47,Immigration,"19,226",30.0,3,0.8,12,8,12,10,mn
+48,Individual Rights,113,0.2,0,0.0,55,15,--,--,mn
+49,Kidnapping,151,0.2,1,0.3,199,168,--,--,mn
+50,Manslaughter,86,0.1,0,0.0,75,69,--,--,mn
+51,Money Laundering,"1,312",2.0,9,2.5,63,36,89,132,mn
+52,Murder,489,0.8,5,1.4,285,276,199,144,mn
+53,National Defense,237,0.4,1,0.3,38,24,--,--,mn
+54,Obscenity/Other Sex Offenses,326,0.5,0,0.0,23,18,--,--,mn
+55,Prison Offenses,455,0.7,3,0.8,14,12,20,21,mn
+56,Robbery,"1,503",2.3,13,3.7,110,96,106,114,mn
+57,Sexual Abuse,"1,395",2.2,10,2.8,213,180,181,190,mn
+58,Stalking/Harassing,240,0.4,4,1.1,29,20,60,53,mn
+59,Tax,446,0.7,7,2.0,15,12,8,6,mn
+60,TOTAL,"64,124",100.0,292,100.0,52,24,65,46,id
+61,Administration of Justice,647,1.0,3,1.0,16,10,26,30,id
+62,Antitrust,18,0.0,0,0.0,6,6,--,--,id
+63,Arson,106,0.2,0,0.0,58,57,--,--,id
+64,Assault,852,1.3,7,2.4,71,47,62,51,id
+65,Bribery/Corruption,366,0.6,1,0.3,21,14,--,--,id
+66,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,id
+67,Child Pornography,"1,408",2.2,16,5.5,115,97,112,95,id
+68,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,id
+69,Drug Possession,139,0.2,4,1.4,2,0,2,0,id
+70,Drug Trafficking,"19,007",29.6,138,47.3,82,63,84,70,id
+71,Environmental,160,0.2,0,0.0,3,0,--,--,id
+72,Extortion/Racketeering,130,0.2,1,0.3,32,24,--,--,id
+73,Firearms,"8,832",13.8,32,11.0,49,40,33,27,id
+74,Food and Drug,55,0.1,0,0.0,10,0,--,--,id
+75,Forgery/Counter/Copyright,112,0.2,8,2.7,18,12,30,26,id
+76,Fraud/Theft/Embezzlement,"5,205",8.1,19,6.5,22,12,21,15,id
+77,Immigration,"19,226",30.0,43,14.7,12,8,7,4,id
+78,Individual Rights,113,0.2,0,0.0,55,15,--,--,id
+79,Kidnapping,151,0.2,0,0.0,199,168,--,--,id
+80,Manslaughter,86,0.1,0,0.0,75,69,--,--,id
+81,Money Laundering,"1,312",2.0,2,0.7,63,36,--,--,id
+82,Murder,489,0.8,0,0.0,285,276,--,--,id
+83,National Defense,237,0.4,0,0.0,38,24,--,--,id
+84,Obscenity/Other Sex Offenses,326,0.5,1,0.3,23,18,--,--,id
+85,Prison Offenses,455,0.7,1,0.3,14,12,--,--,id
+86,Robbery,"1,503",2.3,0,0.0,110,96,--,--,id
+87,Sexual Abuse,"1,395",2.2,10,3.4,213,180,273,318,id
+88,Stalking/Harassing,240,0.4,2,0.7,29,20,--,--,id
+89,Tax,446,0.7,1,0.3,15,12,--,--,id
+90,TOTAL,"64,124",100.0,761,100.0,52,24,39,27,ut
+91,Administration of Justice,647,1.0,7,0.9,16,10,19,8,ut
+92,Antitrust,18,0.0,0,0.0,6,6,--,--,ut
+93,Arson,106,0.2,0,0.0,58,57,--,--,ut
+94,Assault,852,1.3,14,1.8,71,47,41,12,ut
+95,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,ut
+96,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ut
+97,Child Pornography,"1,408",2.2,20,2.6,115,97,75,81,ut
+98,Commercialized Vice,84,0.1,1,0.1,21,12,--,--,ut
+99,Drug Possession,139,0.2,3,0.4,2,0,2,0,ut
+100,Drug Trafficking,"19,007",29.6,276,36.3,82,63,52,48,ut
+101,Environmental,160,0.2,0,0.0,3,0,--,--,ut
+102,Extortion/Racketeering,130,0.2,1,0.1,32,24,--,--,ut
+103,Firearms,"8,832",13.8,167,21.9,49,40,25,24,ut
+104,Food and Drug,55,0.1,1,0.1,10,0,--,--,ut
+105,Forgery/Counter/Copyright,112,0.2,3,0.4,18,12,8,12,ut
+106,Fraud/Theft/Embezzlement,"5,205",8.1,32,4.2,22,12,11,5,ut
+107,Immigration,"19,226",30.0,140,18.4,12,8,7,4,ut
+108,Individual Rights,113,0.2,0,0.0,55,15,--,--,ut
+109,Kidnapping,151,0.2,0,0.0,199,168,--,--,ut
+110,Manslaughter,86,0.1,4,0.5,75,69,26,15,ut
+111,Money Laundering,"1,312",2.0,23,3.0,63,36,71,46,ut
+112,Murder,489,0.8,1,0.1,285,276,--,--,ut
+113,National Defense,237,0.4,0,0.0,38,24,--,--,ut
+114,Obscenity/Other Sex Offenses,326,0.5,2,0.3,23,18,--,--,ut
+115,Prison Offenses,455,0.7,10,1.3,14,12,16,15,ut
+116,Robbery,"1,503",2.3,13,1.7,110,96,86,72,ut
+117,Sexual Abuse,"1,395",2.2,37,4.9,213,180,109,96,ut
+118,Stalking/Harassing,240,0.4,1,0.1,29,20,--,--,ut
+119,Tax,446,0.7,4,0.5,15,12,9,0,ut
+120,TOTAL,"64,124",100.0,936,100.0,52,24,70,41,mi
+121,Administration of Justice,647,1.0,7,0.7,16,10,11,12,mi
+122,Antitrust,18,0.0,0,0.0,6,6,--,--,mi
+123,Arson,106,0.2,1,0.1,58,57,--,--,mi
+124,Assault,852,1.3,8,0.9,71,47,55,47,mi
+125,Bribery/Corruption,366,0.6,18,1.9,21,14,12,2,mi
+126,Burglary/Trespass,85,0.1,4,0.4,16,8,38,15,mi
+127,Child Pornography,"1,408",2.2,27,2.9,115,97,139,120,mi
+128,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,mi
+129,Drug Possession,139,0.2,1,0.1,2,0,--,--,mi
+130,Drug Trafficking,"19,007",29.6,249,26.6,82,63,94,78,mi
+131,Environmental,160,0.2,6,0.6,3,0,3,0,mi
+132,Extortion/Racketeering,130,0.2,1,0.1,32,24,--,--,mi
+133,Firearms,"8,832",13.8,263,28.1,49,40,47,37,mi
+134,Food and Drug,55,0.1,2,0.2,10,0,--,--,mi
+135,Forgery/Counter/Copyright,112,0.2,2,0.2,18,12,--,--,mi
+136,Fraud/Theft/Embezzlement,"5,205",8.1,155,16.6,22,12,20,12,mi
+137,Immigration,"19,226",30.0,56,6.0,12,8,8,5,mi
+138,Individual Rights,113,0.2,0,0.0,55,15,--,--,mi
+139,Kidnapping,151,0.2,3,0.3,199,168,158,192,mi
+140,Manslaughter,86,0.1,0,0.0,75,69,--,--,mi
+141,Money Laundering,"1,312",2.0,16,1.7,63,36,84,48,mi
+142,Murder,489,0.8,12,1.3,285,276,269,296,mi
+143,National Defense,237,0.4,1,0.1,38,24,--,--,mi
+144,Obscenity/Other Sex Offenses,326,0.5,0,0.0,23,18,--,--,mi
+145,Prison Offenses,455,0.7,4,0.4,14,12,5,5,mi
+146,Robbery,"1,503",2.3,28,3.0,110,96,132,126,mi
+147,Sexual Abuse,"1,395",2.2,54,5.8,213,180,234,210,mi
+148,Stalking/Harassing,240,0.4,5,0.5,29,20,16,13,mi
+149,Tax,446,0.7,12,1.3,15,12,14,10,mi
+150,TOTAL,"64,124",100.0,"4,911",100.0,52,24,35,19,ca
+151,Administration of Justice,647,1.0,43,0.9,16,10,11,10,ca
+152,Antitrust,18,0.0,1,0.0,6,6,--,--,ca
+153,Arson,106,0.2,4,0.1,58,57,39,42,ca
+154,Assault,852,1.3,35,0.7,71,47,56,27,ca
+155,Bribery/Corruption,366,0.6,30,0.6,21,14,31,23,ca
+156,Burglary/Trespass,85,0.1,5,0.1,16,8,15,16,ca
+157,Child Pornography,"1,408",2.2,55,1.1,115,97,98,72,ca
+158,Commercialized Vice,84,0.1,14,0.3,21,12,12,12,ca
+159,Drug Possession,139,0.2,9,0.2,2,0,2,0,ca
+160,Drug Trafficking,"19,007",29.6,"2,127",43.3,82,63,46,30,ca
+161,Environmental,160,0.2,22,0.4,3,0,1,0,ca
+162,Extortion/Racketeering,130,0.2,16,0.3,32,24,28,17,ca
+163,Firearms,"8,832",13.8,324,6.6,49,40,37,33,ca
+164,Food and Drug,55,0.1,4,0.1,10,0,0,0,ca
+165,Forgery/Counter/Copyright,112,0.2,9,0.2,18,12,8,0,ca
+166,Fraud/Theft/Embezzlement,"5,205",8.1,465,9.5,22,12,21,10,ca
+167,Immigration,"19,226",30.0,"1,319",26.9,12,8,11,8,ca
+168,Individual Rights,113,0.2,9,0.2,55,15,82,0,ca
+169,Kidnapping,151,0.2,4,0.1,199,168,54,65,ca
+170,Manslaughter,86,0.1,2,0.0,75,69,--,--,ca
+171,Money Laundering,"1,312",2.0,156,3.2,63,36,32,18,ca
+172,Murder,489,0.8,24,0.5,285,276,258,251,ca
+173,National Defense,237,0.4,10,0.2,38,24,41,17,ca
+174,Obscenity/Other Sex Offenses,326,0.5,7,0.1,23,18,29,21,ca
+175,Prison Offenses,455,0.7,31,0.6,14,12,6,6,ca
+176,Robbery,"1,503",2.3,58,1.2,110,96,63,59,ca
+177,Sexual Abuse,"1,395",2.2,55,1.1,213,180,164,120,ca
+178,Stalking/Harassing,240,0.4,19,0.4,29,20,41,24,ca
+179,Tax,446,0.7,36,0.7,15,12,13,12,ca
+180,TOTAL,"64,124",100.0,410,100.0,52,24,46,30,or
+181,Administration of Justice,647,1.0,8,2.0,16,10,5,0,or
+182,Antitrust,18,0.0,0,0.0,6,6,--,--,or
+183,Arson,106,0.2,1,0.2,58,57,--,--,or
+184,Assault,852,1.3,7,1.7,71,47,24,12,or
+185,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,or
+186,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,or
+187,Child Pornography,"1,408",2.2,20,4.9,115,97,70,60,or
+188,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,or
+189,Drug Possession,139,0.2,1,0.2,2,0,--,--,or
+190,Drug Trafficking,"19,007",29.6,193,47.1,82,63,48,37,or
+191,Environmental,160,0.2,0,0.0,3,0,--,--,or
+192,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,or
+193,Firearms,"8,832",13.8,56,13.7,49,40,33,27,or
+194,Food and Drug,55,0.1,1,0.2,10,0,--,--,or
+195,Forgery/Counter/Copyright,112,0.2,1,0.2,18,12,--,--,or
+196,Fraud/Theft/Embezzlement,"5,205",8.1,45,11.0,22,12,20,6,or
+197,Immigration,"19,226",30.0,8,2.0,12,8,13,9,or
+198,Individual Rights,113,0.2,2,0.5,55,15,--,--,or
+199,Kidnapping,151,0.2,0,0.0,199,168,--,--,or
+200,Manslaughter,86,0.1,2,0.5,75,69,--,--,or
+201,Money Laundering,"1,312",2.0,10,2.4,63,36,59,17,or
+202,Murder,489,0.8,3,0.7,285,276,190,198,or
+203,National Defense,237,0.4,0,0.0,38,24,--,--,or
+204,Obscenity/Other Sex Offenses,326,0.5,8,2.0,23,18,16,15,or
+205,Prison Offenses,455,0.7,3,0.7,14,12,9,12,or
+206,Robbery,"1,503",2.3,16,3.9,110,96,70,44,or
+207,Sexual Abuse,"1,395",2.2,13,3.2,213,180,177,180,or
+208,Stalking/Harassing,240,0.4,3,0.7,29,20,14,15,or
+209,Tax,446,0.7,6,1.5,15,12,17,8,or
+210,TOTAL,"64,124",100.0,"1,535",100.0,52,24,83,60,nc
+211,Administration of Justice,647,1.0,2,0.1,16,10,--,--,nc
+212,Antitrust,18,0.0,0,0.0,6,6,--,--,nc
+213,Arson,106,0.2,5,0.3,58,57,81,60,nc
+214,Assault,852,1.3,35,2.3,71,47,147,120,nc
+215,Bribery/Corruption,366,0.6,14,0.9,21,14,13,12,nc
+216,Burglary/Trespass,85,0.1,2,0.1,16,8,--,--,nc
+217,Child Pornography,"1,408",2.2,45,2.9,115,97,137,120,nc
+218,Commercialized Vice,84,0.1,2,0.1,21,12,--,--,nc
+219,Drug Possession,139,0.2,4,0.3,2,0,0,0,nc
+220,Drug Trafficking,"19,007",29.6,582,37.9,82,63,110,100,nc
+221,Environmental,160,0.2,2,0.1,3,0,--,--,nc
+222,Extortion/Racketeering,130,0.2,3,0.2,32,24,25,16,nc
+223,Firearms,"8,832",13.8,396,25.8,49,40,62,57,nc
+224,Food and Drug,55,0.1,2,0.1,10,0,--,--,nc
+225,Forgery/Counter/Copyright,112,0.2,1,0.1,18,12,--,--,nc
+226,Fraud/Theft/Embezzlement,"5,205",8.1,106,6.9,22,12,31,18,nc
+227,Immigration,"19,226",30.0,71,4.6,12,8,16,10,nc
+228,Individual Rights,113,0.2,0,0.0,55,15,--,--,nc
+229,Kidnapping,151,0.2,4,0.3,199,168,192,145,nc
+230,Manslaughter,86,0.1,1,0.1,75,69,--,--,nc
+231,Money Laundering,"1,312",2.0,31,2.0,63,36,80,48,nc
+232,Murder,489,0.8,8,0.5,285,276,250,216,nc
+233,National Defense,237,0.4,1,0.1,38,24,--,--,nc
+234,Obscenity/Other Sex Offenses,326,0.5,5,0.3,23,18,26,27,nc
+235,Prison Offenses,455,0.7,8,0.5,14,12,21,17,nc
+236,Robbery,"1,503",2.3,64,4.2,110,96,136,120,nc
+237,Sexual Abuse,"1,395",2.2,27,1.8,213,180,276,240,nc
+238,Stalking/Harassing,240,0.4,8,0.5,29,20,24,11,nc
+239,Tax,446,0.7,12,0.8,15,12,17,17,nc
+240,TOTAL,"64,124",100.0,177,100.0,52,24,77,44,ak
+241,Administration of Justice,647,1.0,1,0.6,16,10,--,--,ak
+242,Antitrust,18,0.0,0,0.0,6,6,--,--,ak
+243,Arson,106,0.2,0,0.0,58,57,--,--,ak
+244,Assault,852,1.3,3,1.7,71,47,0,0,ak
+245,Bribery/Corruption,366,0.6,2,1.1,21,14,--,--,ak
+246,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ak
+247,Child Pornography,"1,408",2.2,3,1.7,115,97,70,78,ak
+248,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ak
+249,Drug Possession,139,0.2,0,0.0,2,0,--,--,ak
+250,Drug Trafficking,"19,007",29.6,69,39.0,82,63,77,60,ak
+251,Environmental,160,0.2,8,4.5,3,0,0,0,ak
+252,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,ak
+253,Firearms,"8,832",13.8,38,21.5,49,40,37,29,ak
+254,Food and Drug,55,0.1,0,0.0,10,0,--,--,ak
+255,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,ak
+256,Fraud/Theft/Embezzlement,"5,205",8.1,10,5.6,22,12,14,0,ak
+257,Immigration,"19,226",30.0,2,1.1,12,8,--,--,ak
+258,Individual Rights,113,0.2,1,0.6,55,15,--,--,ak
+259,Kidnapping,151,0.2,5,2.8,199,168,229,221,ak
+260,Manslaughter,86,0.1,0,0.0,75,69,--,--,ak
+261,Money Laundering,"1,312",2.0,13,7.3,63,36,77,66,ak
+262,Murder,489,0.8,8,4.5,285,276,383,470,ak
+263,National Defense,237,0.4,0,0.0,38,24,--,--,ak
+264,Obscenity/Other Sex Offenses,326,0.5,1,0.6,23,18,--,--,ak
+265,Prison Offenses,455,0.7,1,0.6,14,12,--,--,ak
+266,Robbery,"1,503",2.3,3,1.7,110,96,51,60,ak
+267,Sexual Abuse,"1,395",2.2,5,2.8,213,180,221,180,ak
+268,Stalking/Harassing,240,0.4,1,0.6,29,20,--,--,ak
+269,Tax,446,0.7,1,0.6,15,12,--,--,ak
+270,TOTAL,"64,124",100.0,"1,141",100.0,52,24,80,60,il
+271,Administration of Justice,647,1.0,6,0.5,16,10,7,0,il
+272,Antitrust,18,0.0,5,0.4,6,6,1,0,il
+273,Arson,106,0.2,5,0.4,58,57,69,60,il
+274,Assault,852,1.3,13,1.1,71,47,128,100,il
+275,Bribery/Corruption,366,0.6,9,0.8,21,14,26,12,il
+276,Burglary/Trespass,85,0.1,1,0.1,16,8,--,--,il
+277,Child Pornography,"1,408",2.2,42,3.7,115,97,116,98,il
+278,Commercialized Vice,84,0.1,1,0.1,21,12,--,--,il
+279,Drug Possession,139,0.2,0,0.0,2,0,--,--,il
+280,Drug Trafficking,"19,007",29.6,435,38.1,82,63,91,75,il
+281,Environmental,160,0.2,0,0.0,3,0,--,--,il
+282,Extortion/Racketeering,130,0.2,4,0.4,32,24,69,69,il
+283,Firearms,"8,832",13.8,239,20.9,49,40,55,46,il
+284,Food and Drug,55,0.1,1,0.1,10,0,--,--,il
+285,Forgery/Counter/Copyright,112,0.2,1,0.1,18,12,--,--,il
+286,Fraud/Theft/Embezzlement,"5,205",8.1,134,11.7,22,12,21,12,il
+287,Immigration,"19,226",30.0,27,2.4,12,8,17,15,il
+288,Individual Rights,113,0.2,6,0.5,55,15,115,71,il
+289,Kidnapping,151,0.2,3,0.3,199,168,302,365,il
+290,Manslaughter,86,0.1,0,0.0,75,69,--,--,il
+291,Money Laundering,"1,312",2.0,35,3.1,63,36,70,36,il
+292,Murder,489,0.8,21,1.8,285,276,337,360,il
+293,National Defense,237,0.4,1,0.1,38,24,--,--,il
+294,Obscenity/Other Sex Offenses,326,0.5,5,0.4,23,18,33,20,il
+295,Prison Offenses,455,0.7,8,0.7,14,12,18,16,il
+296,Robbery,"1,503",2.3,57,5.0,110,96,100,96,il
+297,Sexual Abuse,"1,395",2.2,62,5.4,213,180,173,131,il
+298,Stalking/Harassing,240,0.4,3,0.3,29,20,40,0,il
+299,Tax,446,0.7,14,1.2,15,12,12,5,il
+300,TOTAL,"64,124",100.0,725,100.0,52,24,83,60,ar
+301,Administration of Justice,647,1.0,10,1.4,16,10,6,3,ar
+302,Antitrust,18,0.0,0,0.0,6,6,--,--,ar
+303,Arson,106,0.2,0,0.0,58,57,--,--,ar
+304,Assault,852,1.3,4,0.6,71,47,34,9,ar
+305,Bribery/Corruption,366,0.6,9,1.2,21,14,16,12,ar
+306,Burglary/Trespass,85,0.1,1,0.1,16,8,--,--,ar
+307,Child Pornography,"1,408",2.2,27,3.7,115,97,122,96,ar
+308,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ar
+309,Drug Possession,139,0.2,1,0.1,2,0,--,--,ar
+310,Drug Trafficking,"19,007",29.6,317,43.7,82,63,100,87,ar
+311,Environmental,160,0.2,2,0.3,3,0,--,--,ar
+312,Extortion/Racketeering,130,0.2,1,0.1,32,24,--,--,ar
+313,Firearms,"8,832",13.8,223,30.8,49,40,59,51,ar
+314,Food and Drug,55,0.1,1,0.1,10,0,--,--,ar
+315,Forgery/Counter/Copyright,112,0.2,2,0.3,18,12,--,--,ar
+316,Fraud/Theft/Embezzlement,"5,205",8.1,58,8.0,22,12,18,12,ar
+317,Immigration,"19,226",30.0,9,1.2,12,8,32,18,ar
+318,Individual Rights,113,0.2,0,0.0,55,15,--,--,ar
+319,Kidnapping,151,0.2,4,0.6,199,168,250,215,ar
+320,Manslaughter,86,0.1,0,0.0,75,69,--,--,ar
+321,Money Laundering,"1,312",2.0,6,0.8,63,36,211,235,ar
+322,Murder,489,0.8,2,0.3,285,276,--,--,ar
+323,National Defense,237,0.4,0,0.0,38,24,--,--,ar
+324,Obscenity/Other Sex Offenses,326,0.5,6,0.8,23,18,14,15,ar
+325,Prison Offenses,455,0.7,8,1.1,14,12,10,5,ar
+326,Robbery,"1,503",2.3,5,0.7,110,96,189,212,ar
+327,Sexual Abuse,"1,395",2.2,21,2.9,213,180,298,327,ar
+328,Stalking/Harassing,240,0.4,3,0.4,29,20,60,36,ar
+329,Tax,446,0.7,4,0.6,15,12,12,11,ar
+330,TOTAL,"64,124",100.0,"1,503",100.0,52,24,55,36,oh
+331,Administration of Justice,647,1.0,10,0.7,16,10,13,3,oh
+332,Antitrust,18,0.0,0,0.0,6,6,--,--,oh
+333,Arson,106,0.2,3,0.2,58,57,22,24,oh
+334,Assault,852,1.3,11,0.7,71,47,51,40,oh
+335,Bribery/Corruption,366,0.6,9,0.6,21,14,15,8,oh
+336,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,oh
+337,Child Pornography,"1,408",2.2,57,3.8,115,97,100,90,oh
+338,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,oh
+339,Drug Possession,139,0.2,4,0.3,2,0,0,0,oh
+340,Drug Trafficking,"19,007",29.6,597,39.7,82,63,69,60,oh
+341,Environmental,160,0.2,3,0.2,3,0,1,0,oh
+342,Extortion/Racketeering,130,0.2,6,0.4,32,24,51,46,oh
+343,Firearms,"8,832",13.8,366,24.4,49,40,41,34,oh
+344,Food and Drug,55,0.1,0,0.0,10,0,--,--,oh
+345,Forgery/Counter/Copyright,112,0.2,4,0.3,18,12,11,2,oh
+346,Fraud/Theft/Embezzlement,"5,205",8.1,228,15.2,22,12,18,12,oh
+347,Immigration,"19,226",30.0,53,3.5,12,8,8,5,oh
+348,Individual Rights,113,0.2,3,0.2,55,15,14,12,oh
+349,Kidnapping,151,0.2,5,0.3,199,168,338,360,oh
+350,Manslaughter,86,0.1,2,0.1,75,69,--,--,oh
+351,Money Laundering,"1,312",2.0,40,2.7,63,36,65,47,oh
+352,Murder,489,0.8,3,0.2,285,276,123,72,oh
+353,National Defense,237,0.4,2,0.1,38,24,--,--,oh
+354,Obscenity/Other Sex Offenses,326,0.5,7,0.5,23,18,27,12,oh
+355,Prison Offenses,455,0.7,9,0.6,14,12,11,10,oh
+356,Robbery,"1,503",2.3,25,1.7,110,96,123,120,oh
+357,Sexual Abuse,"1,395",2.2,28,1.9,213,180,241,225,oh
+358,Stalking/Harassing,240,0.4,3,0.2,29,20,13,3,oh
+359,Tax,446,0.7,18,1.2,15,12,16,14,oh
+360,TOTAL,"64,124",100.0,723,100.0,52,24,47,33,nj
+361,Administration of Justice,647,1.0,14,1.9,16,10,14,8,nj
+362,Antitrust,18,0.0,0,0.0,6,6,--,--,nj
+363,Arson,106,0.2,1,0.1,58,57,--,--,nj
+364,Assault,852,1.3,11,1.5,71,47,74,57,nj
+365,Bribery/Corruption,366,0.6,9,1.2,21,14,13,15,nj
+366,Burglary/Trespass,85,0.1,4,0.6,16,8,25,22,nj
+367,Child Pornography,"1,408",2.2,11,1.5,115,97,110,120,nj
+368,Commercialized Vice,84,0.1,1,0.1,21,12,--,--,nj
+369,Drug Possession,139,0.2,2,0.3,2,0,--,--,nj
+370,Drug Trafficking,"19,007",29.6,294,40.7,82,63,48,39,nj
+371,Environmental,160,0.2,2,0.3,3,0,--,--,nj
+372,Extortion/Racketeering,130,0.2,2,0.3,32,24,--,--,nj
+373,Firearms,"8,832",13.8,146,20.2,49,40,52,37,nj
+374,Food and Drug,55,0.1,0,0.0,10,0,--,--,nj
+375,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,nj
+376,Fraud/Theft/Embezzlement,"5,205",8.1,119,16.5,22,12,22,12,nj
+377,Immigration,"19,226",30.0,21,2.9,12,8,14,12,nj
+378,Individual Rights,113,0.2,2,0.3,55,15,--,--,nj
+379,Kidnapping,151,0.2,1,0.1,199,168,--,--,nj
+380,Manslaughter,86,0.1,0,0.0,75,69,--,--,nj
+381,Money Laundering,"1,312",2.0,23,3.2,63,36,29,16,nj
+382,Murder,489,0.8,8,1.1,285,276,250,264,nj
+383,National Defense,237,0.4,2,0.3,38,24,--,--,nj
+384,Obscenity/Other Sex Offenses,326,0.5,0,0.0,23,18,--,--,nj
+385,Prison Offenses,455,0.7,3,0.4,14,12,4,0,nj
+386,Robbery,"1,503",2.3,20,2.8,110,96,84,70,nj
+387,Sexual Abuse,"1,395",2.2,8,1.1,213,180,179,183,nj
+388,Stalking/Harassing,240,0.4,2,0.3,29,20,--,--,nj
+389,Tax,446,0.7,16,2.2,15,12,11,12,nj
+390,TOTAL,"64,124",100.0,413,100.0,52,24,58,38,nd
+391,Administration of Justice,647,1.0,4,1.0,16,10,3,0,nd
+392,Antitrust,18,0.0,0,0.0,6,6,--,--,nd
+393,Arson,106,0.2,0,0.0,58,57,--,--,nd
+394,Assault,852,1.3,21,5.1,71,47,32,36,nd
+395,Bribery/Corruption,366,0.6,5,1.2,21,14,42,60,nd
+396,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,nd
+397,Child Pornography,"1,408",2.2,14,3.4,115,97,128,120,nd
+398,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,nd
+399,Drug Possession,139,0.2,2,0.5,2,0,--,--,nd
+400,Drug Trafficking,"19,007",29.6,224,54.2,82,63,61,48,nd
+401,Environmental,160,0.2,1,0.2,3,0,--,--,nd
+402,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,nd
+403,Firearms,"8,832",13.8,33,8.0,49,40,34,28,nd
+404,Food and Drug,55,0.1,0,0.0,10,0,--,--,nd
+405,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,nd
+406,Fraud/Theft/Embezzlement,"5,205",8.1,10,2.4,22,12,20,20,nd
+407,Immigration,"19,226",30.0,34,8.2,12,8,8,4,nd
+408,Individual Rights,113,0.2,0,0.0,55,15,--,--,nd
+409,Kidnapping,151,0.2,1,0.2,199,168,--,--,nd
+410,Manslaughter,86,0.1,4,1.0,75,69,105,119,nd
+411,Money Laundering,"1,312",2.0,10,2.4,63,36,125,95,nd
+412,Murder,489,0.8,0,0.0,285,276,--,--,nd
+413,National Defense,237,0.4,0,0.0,38,24,--,--,nd
+414,Obscenity/Other Sex Offenses,326,0.5,9,2.2,23,18,12,12,nd
+415,Prison Offenses,455,0.7,5,1.2,14,12,13,12,nd
+416,Robbery,"1,503",2.3,8,1.9,110,96,59,50,nd
+417,Sexual Abuse,"1,395",2.2,22,5.3,213,180,154,104,nd
+418,Stalking/Harassing,240,0.4,5,1.2,29,20,22,24,nd
+419,Tax,446,0.7,1,0.2,15,12,--,--,nd
+420,TOTAL,"64,124",100.0,503,100.0,52,24,80,42,md
+421,Administration of Justice,647,1.0,0,0.0,16,10,--,--,md
+422,Antitrust,18,0.0,0,0.0,6,6,--,--,md
+423,Arson,106,0.2,0,0.0,58,57,--,--,md
+424,Assault,852,1.3,6,1.2,71,47,131,114,md
+425,Bribery/Corruption,366,0.6,5,1.0,21,14,12,14,md
+426,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,md
+427,Child Pornography,"1,408",2.2,8,1.6,115,97,132,85,md
+428,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,md
+429,Drug Possession,139,0.2,4,0.8,2,0,0,0,md
+430,Drug Trafficking,"19,007",29.6,144,28.6,82,63,61,48,md
+431,Environmental,160,0.2,3,0.6,3,0,0,0,md
+432,Extortion/Racketeering,130,0.2,15,3.0,32,24,42,33,md
+433,Firearms,"8,832",13.8,98,19.5,49,40,44,43,md
+434,Food and Drug,55,0.1,0,0.0,10,0,--,--,md
+435,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,md
+436,Fraud/Theft/Embezzlement,"5,205",8.1,68,13.5,22,12,29,24,md
+437,Immigration,"19,226",30.0,16,3.2,12,8,12,11,md
+438,Individual Rights,113,0.2,1,0.2,55,15,--,--,md
+439,Kidnapping,151,0.2,3,0.6,199,168,168,126,md
+440,Manslaughter,86,0.1,2,0.4,75,69,--,--,md
+441,Money Laundering,"1,312",2.0,7,1.4,63,36,26,13,md
+442,Murder,489,0.8,40,8.0,285,276,310,300,md
+443,National Defense,237,0.4,10,2.0,38,24,34,30,md
+444,Obscenity/Other Sex Offenses,326,0.5,0,0.0,23,18,--,--,md
+445,Prison Offenses,455,0.7,1,0.2,14,12,--,--,md
+446,Robbery,"1,503",2.3,21,4.2,110,96,134,125,md
+447,Sexual Abuse,"1,395",2.2,24,4.8,213,180,258,228,md
+448,Stalking/Harassing,240,0.4,3,0.6,29,20,3,4,md
+449,Tax,446,0.7,8,1.6,15,12,18,20,md
+450,TOTAL,"64,124",100.0,"2,006",100.0,52,24,29,12,nm
+451,Administration of Justice,647,1.0,21,1.0,16,10,13,12,nm
+452,Antitrust,18,0.0,0,0.0,6,6,--,--,nm
+453,Arson,106,0.2,2,0.1,58,57,--,--,nm
+454,Assault,852,1.3,27,1.3,71,47,71,60,nm
+455,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,nm
+456,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,nm
+457,Child Pornography,"1,408",2.2,8,0.4,115,97,138,115,nm
+458,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,nm
+459,Drug Possession,139,0.2,0,0.0,2,0,--,--,nm
+460,Drug Trafficking,"19,007",29.6,263,13.1,82,63,63,51,nm
+461,Environmental,160,0.2,1,0.0,3,0,--,--,nm
+462,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,nm
+463,Firearms,"8,832",13.8,187,9.3,49,40,47,37,nm
+464,Food and Drug,55,0.1,0,0.0,10,0,--,--,nm
+465,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,nm
+466,Fraud/Theft/Embezzlement,"5,205",8.1,29,1.4,22,12,17,9,nm
+467,Immigration,"19,226",30.0,"1,318",65.7,12,8,10,6,nm
+468,Individual Rights,113,0.2,2,0.1,55,15,--,--,nm
+469,Kidnapping,151,0.2,6,0.3,199,168,129,120,nm
+470,Manslaughter,86,0.1,11,0.5,75,69,60,60,nm
+471,Money Laundering,"1,312",2.0,8,0.4,63,36,75,41,nm
+472,Murder,489,0.8,10,0.5,285,276,218,165,nm
+473,National Defense,237,0.4,1,0.0,38,24,--,--,nm
+474,Obscenity/Other Sex Offenses,326,0.5,3,0.1,23,18,21,20,nm
+475,Prison Offenses,455,0.7,17,0.8,14,12,16,12,nm
+476,Robbery,"1,503",2.3,55,2.7,110,96,71,60,nm
+477,Sexual Abuse,"1,395",2.2,31,1.5,213,180,192,168,nm
+478,Stalking/Harassing,240,0.4,4,0.2,29,20,13,11,nm
+479,Tax,446,0.7,2,0.1,15,12,--,--,nm
+480,TOTAL,"64,124",100.0,355,100.0,52,24,52,36,ct
+481,Administration of Justice,647,1.0,1,0.3,16,10,--,--,ct
+482,Antitrust,18,0.0,0,0.0,6,6,--,--,ct
+483,Arson,106,0.2,0,0.0,58,57,--,--,ct
+484,Assault,852,1.3,0,0.0,71,47,--,--,ct
+485,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,ct
+486,Burglary/Trespass,85,0.1,1,0.3,16,8,--,--,ct
+487,Child Pornography,"1,408",2.2,7,2.0,115,97,138,121,ct
+488,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ct
+489,Drug Possession,139,0.2,0,0.0,2,0,--,--,ct
+490,Drug Trafficking,"19,007",29.6,168,47.3,82,63,48,38,ct
+491,Environmental,160,0.2,1,0.3,3,0,--,--,ct
+492,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,ct
+493,Firearms,"8,832",13.8,61,17.2,49,40,45,46,ct
+494,Food and Drug,55,0.1,0,0.0,10,0,--,--,ct
+495,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,ct
+496,Fraud/Theft/Embezzlement,"5,205",8.1,53,14.9,22,12,21,12,ct
+497,Immigration,"19,226",30.0,8,2.3,12,8,12,8,ct
+498,Individual Rights,113,0.2,0,0.0,55,15,--,--,ct
+499,Kidnapping,151,0.2,0,0.0,199,168,--,--,ct
+500,Manslaughter,86,0.1,0,0.0,75,69,--,--,ct
+501,Money Laundering,"1,312",2.0,4,1.1,63,36,42,18,ct
+502,Murder,489,0.8,9,2.5,285,276,184,168,ct
+503,National Defense,237,0.4,0,0.0,38,24,--,--,ct
+504,Obscenity/Other Sex Offenses,326,0.5,1,0.3,23,18,--,--,ct
+505,Prison Offenses,455,0.7,2,0.6,14,12,--,--,ct
+506,Robbery,"1,503",2.3,16,4.5,110,96,105,96,ct
+507,Sexual Abuse,"1,395",2.2,9,2.5,213,180,214,235,ct
+508,Stalking/Harassing,240,0.4,0,0.0,29,20,--,--,ct
+509,Tax,446,0.7,14,3.9,15,12,9,8,ct
+510,TOTAL,"64,124",100.0,655,100.0,52,24,98,71,in
+511,Administration of Justice,647,1.0,3,0.5,16,10,13,6,in
+512,Antitrust,18,0.0,0,0.0,6,6,--,--,in
+513,Arson,106,0.2,0,0.0,58,57,--,--,in
+514,Assault,852,1.3,2,0.3,71,47,--,--,in
+515,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,in
+516,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,in
+517,Child Pornography,"1,408",2.2,43,6.6,115,97,155,136,in
+518,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,in
+519,Drug Possession,139,0.2,0,0.0,2,0,--,--,in
+520,Drug Trafficking,"19,007",29.6,246,37.6,82,63,121,120,in
+521,Environmental,160,0.2,2,0.3,3,0,--,--,in
+522,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,in
+523,Firearms,"8,832",13.8,194,29.6,49,40,57,46,in
+524,Food and Drug,55,0.1,1,0.2,10,0,--,--,in
+525,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,in
+526,Fraud/Theft/Embezzlement,"5,205",8.1,65,9.9,22,12,25,24,in
+527,Immigration,"19,226",30.0,12,1.8,12,8,27,19,in
+528,Individual Rights,113,0.2,4,0.6,55,15,40,15,in
+529,Kidnapping,151,0.2,0,0.0,199,168,--,--,in
+530,Manslaughter,86,0.1,0,0.0,75,69,--,--,in
+531,Money Laundering,"1,312",2.0,12,1.8,63,36,74,51,in
+532,Murder,489,0.8,7,1.1,285,276,378,360,in
+533,National Defense,237,0.4,0,0.0,38,24,--,--,in
+534,Obscenity/Other Sex Offenses,326,0.5,2,0.3,23,18,--,--,in
+535,Prison Offenses,455,0.7,8,1.2,14,12,18,17,in
+536,Robbery,"1,503",2.3,24,3.7,110,96,145,120,in
+537,Sexual Abuse,"1,395",2.2,25,3.8,213,180,283,264,in
+538,Stalking/Harassing,240,0.4,1,0.2,29,20,--,--,in
+539,Tax,446,0.7,3,0.5,15,12,7,6,in
+540,TOTAL,"64,124",100.0,"16,239",100.0,52,24,36,15,tx
+541,Administration of Justice,647,1.0,95,0.6,16,10,13,12,tx
+542,Antitrust,18,0.0,2,0.0,6,6,--,--,tx
+543,Arson,106,0.2,9,0.1,58,57,87,78,tx
+544,Assault,852,1.3,44,0.3,71,47,79,53,tx
+545,Bribery/Corruption,366,0.6,33,0.2,21,14,30,12,tx
+546,Burglary/Trespass,85,0.1,2,0.0,16,8,--,--,tx
+547,Child Pornography,"1,408",2.2,156,1.0,115,97,161,144,tx
+548,Commercialized Vice,84,0.1,6,0.0,21,12,32,12,tx
+549,Drug Possession,139,0.2,6,0.0,2,0,1,0,tx
+550,Drug Trafficking,"19,007",29.6,"2,901",17.9,82,63,97,75,tx
+551,Environmental,160,0.2,9,0.1,3,0,6,6,tx
+552,Extortion/Racketeering,130,0.2,2,0.0,32,24,--,--,tx
+553,Firearms,"8,832",13.8,924,5.7,49,40,49,38,tx
+554,Food and Drug,55,0.1,4,0.0,10,0,0,0,tx
+555,Forgery/Counter/Copyright,112,0.2,11,0.1,18,12,49,60,tx
+556,Fraud/Theft/Embezzlement,"5,205",8.1,503,3.1,22,12,25,12,tx
+557,Immigration,"19,226",30.0,"10,578",65.1,12,8,14,10,tx
+558,Individual Rights,113,0.2,5,0.0,55,15,18,6,tx
+559,Kidnapping,151,0.2,31,0.2,199,168,177,151,tx
+560,Manslaughter,86,0.1,0,0.0,75,69,--,--,tx
+561,Money Laundering,"1,312",2.0,154,0.9,63,36,59,24,tx
+562,Murder,489,0.8,20,0.1,285,276,309,350,tx
+563,National Defense,237,0.4,84,0.5,38,24,34,30,tx
+564,Obscenity/Other Sex Offenses,326,0.5,26,0.2,23,18,32,21,tx
+565,Prison Offenses,455,0.7,56,0.3,14,12,12,9,tx
+566,Robbery,"1,503",2.3,190,1.2,110,96,120,110,tx
+567,Sexual Abuse,"1,395",2.2,91,0.6,213,180,247,240,tx
+568,Stalking/Harassing,240,0.4,17,0.1,29,20,36,24,tx
+569,Tax,446,0.7,43,0.3,15,12,26,12,tx
+570,TOTAL,"64,124",100.0,362,100.0,52,24,48,30,nv
+571,Administration of Justice,647,1.0,3,0.8,16,10,0,0,nv
+572,Antitrust,18,0.0,0,0.0,6,6,--,--,nv
+573,Arson,106,0.2,1,0.3,58,57,--,--,nv
+574,Assault,852,1.3,9,2.5,71,47,35,24,nv
+575,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,nv
+576,Burglary/Trespass,85,0.1,1,0.3,16,8,--,--,nv
+577,Child Pornography,"1,408",2.2,13,3.6,115,97,88,87,nv
+578,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,nv
+579,Drug Possession,139,0.2,1,0.3,2,0,--,--,nv
+580,Drug Trafficking,"19,007",29.6,112,30.9,82,63,67,62,nv
+581,Environmental,160,0.2,0,0.0,3,0,--,--,nv
+582,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,nv
+583,Firearms,"8,832",13.8,94,26.0,49,40,32,28,nv
+584,Food and Drug,55,0.1,0,0.0,10,0,--,--,nv
+585,Forgery/Counter/Copyright,112,0.2,1,0.3,18,12,--,--,nv
+586,Fraud/Theft/Embezzlement,"5,205",8.1,36,9.9,22,12,32,12,nv
+587,Immigration,"19,226",30.0,45,12.4,12,8,11,6,nv
+588,Individual Rights,113,0.2,0,0.0,55,15,--,--,nv
+589,Kidnapping,151,0.2,0,0.0,199,168,--,--,nv
+590,Manslaughter,86,0.1,1,0.3,75,69,--,--,nv
+591,Money Laundering,"1,312",2.0,8,2.2,63,36,17,9,nv
+592,Murder,489,0.8,1,0.3,285,276,--,--,nv
+593,National Defense,237,0.4,1,0.3,38,24,--,--,nv
+594,Obscenity/Other Sex Offenses,326,0.5,1,0.3,23,18,--,--,nv
+595,Prison Offenses,455,0.7,2,0.6,14,12,--,--,nv
+596,Robbery,"1,503",2.3,18,5.0,110,96,81,72,nv
+597,Sexual Abuse,"1,395",2.2,4,1.1,213,180,241,272,nv
+598,Stalking/Harassing,240,0.4,2,0.6,29,20,--,--,nv
+599,Tax,446,0.7,7,1.9,15,12,38,24,nv
+600,TOTAL,"64,124",100.0,106,100.0,52,24,38,28,ri
+601,Administration of Justice,647,1.0,0,0.0,16,10,--,--,ri
+602,Antitrust,18,0.0,0,0.0,6,6,--,--,ri
+603,Arson,106,0.2,1,0.9,58,57,--,--,ri
+604,Assault,852,1.3,0,0.0,71,47,--,--,ri
+605,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,ri
+606,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ri
+607,Child Pornography,"1,408",2.2,7,6.6,115,97,49,36,ri
+608,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ri
+609,Drug Possession,139,0.2,0,0.0,2,0,--,--,ri
+610,Drug Trafficking,"19,007",29.6,35,33.0,82,63,50,38,ri
+611,Environmental,160,0.2,2,1.9,3,0,--,--,ri
+612,Extortion/Racketeering,130,0.2,1,0.9,32,24,--,--,ri
+613,Firearms,"8,832",13.8,7,6.6,49,40,34,30,ri
+614,Food and Drug,55,0.1,1,0.9,10,0,--,--,ri
+615,Forgery/Counter/Copyright,112,0.2,1,0.9,18,12,--,--,ri
+616,Fraud/Theft/Embezzlement,"5,205",8.1,36,34.0,22,12,20,12,ri
+617,Immigration,"19,226",30.0,3,2.8,12,8,3,4,ri
+618,Individual Rights,113,0.2,0,0.0,55,15,--,--,ri
+619,Kidnapping,151,0.2,0,0.0,199,168,--,--,ri
+620,Manslaughter,86,0.1,0,0.0,75,69,--,--,ri
+621,Money Laundering,"1,312",2.0,3,2.8,63,36,12,0,ri
+622,Murder,489,0.8,1,0.9,285,276,--,--,ri
+623,National Defense,237,0.4,0,0.0,38,24,--,--,ri
+624,Obscenity/Other Sex Offenses,326,0.5,1,0.9,23,18,--,--,ri
+625,Prison Offenses,455,0.7,0,0.0,14,12,--,--,ri
+626,Robbery,"1,503",2.3,2,1.9,110,96,--,--,ri
+627,Sexual Abuse,"1,395",2.2,3,2.8,213,180,224,186,ri
+628,Stalking/Harassing,240,0.4,0,0.0,29,20,--,--,ri
+629,Tax,446,0.7,2,1.9,15,12,--,--,ri
+630,TOTAL,"64,124",100.0,"1,795",100.0,52,24,76,57,mo
+631,Administration of Justice,647,1.0,13,0.7,16,10,8,2,mo
+632,Antitrust,18,0.0,0,0.0,6,6,--,--,mo
+633,Arson,106,0.2,8,0.4,58,57,87,69,mo
+634,Assault,852,1.3,10,0.6,71,47,96,72,mo
+635,Bribery/Corruption,366,0.6,5,0.3,21,14,38,45,mo
+636,Burglary/Trespass,85,0.1,2,0.1,16,8,--,--,mo
+637,Child Pornography,"1,408",2.2,86,4.8,115,97,95,84,mo
+638,Commercialized Vice,84,0.1,2,0.1,21,12,--,--,mo
+639,Drug Possession,139,0.2,2,0.1,2,0,--,--,mo
+640,Drug Trafficking,"19,007",29.6,604,33.6,82,63,95,76,mo
+641,Environmental,160,0.2,3,0.2,3,0,13,16,mo
+642,Extortion/Racketeering,130,0.2,6,0.3,32,24,40,47,mo
+643,Firearms,"8,832",13.8,586,32.6,49,40,52,46,mo
+644,Food and Drug,55,0.1,4,0.2,10,0,0,0,mo
+645,Forgery/Counter/Copyright,112,0.2,4,0.2,18,12,30,29,mo
+646,Fraud/Theft/Embezzlement,"5,205",8.1,167,9.3,22,12,19,9,mo
+647,Immigration,"19,226",30.0,17,0.9,12,8,14,10,mo
+648,Individual Rights,113,0.2,5,0.3,55,15,25,0,mo
+649,Kidnapping,151,0.2,7,0.4,199,168,170,120,mo
+650,Manslaughter,86,0.1,1,0.1,75,69,--,--,mo
+651,Money Laundering,"1,312",2.0,74,4.1,63,36,139,120,mo
+652,Murder,489,0.8,22,1.2,285,276,239,216,mo
+653,National Defense,237,0.4,1,0.1,38,24,--,--,mo
+654,Obscenity/Other Sex Offenses,326,0.5,14,0.8,23,18,18,20,mo
+655,Prison Offenses,455,0.7,30,1.7,14,12,19,15,mo
+656,Robbery,"1,503",2.3,51,2.8,110,96,142,120,mo
+657,Sexual Abuse,"1,395",2.2,49,2.7,213,180,196,156,mo
+658,Stalking/Harassing,240,0.4,8,0.4,29,20,23,18,mo
+659,Tax,446,0.7,12,0.7,15,12,9,7,mo
+660,TOTAL,"64,124",100.0,537,100.0,52,24,59,37,wv
+661,Administration of Justice,647,1.0,7,1.3,16,10,18,15,wv
+662,Antitrust,18,0.0,0,0.0,6,6,--,--,wv
+663,Arson,106,0.2,3,0.6,58,57,60,41,wv
+664,Assault,852,1.3,5,0.9,71,47,78,96,wv
+665,Bribery/Corruption,366,0.6,2,0.4,21,14,--,--,wv
+666,Burglary/Trespass,85,0.1,1,0.2,16,8,--,--,wv
+667,Child Pornography,"1,408",2.2,18,3.4,115,97,102,83,wv
+668,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,wv
+669,Drug Possession,139,0.2,3,0.6,2,0,14,12,wv
+670,Drug Trafficking,"19,007",29.6,277,51.6,82,63,65,52,wv
+671,Environmental,160,0.2,0,0.0,3,0,--,--,wv
+672,Extortion/Racketeering,130,0.2,2,0.4,32,24,--,--,wv
+673,Firearms,"8,832",13.8,116,21.6,49,40,32,23,wv
+674,Food and Drug,55,0.1,1,0.2,10,0,--,--,wv
+675,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,wv
+676,Fraud/Theft/Embezzlement,"5,205",8.1,32,6.0,22,12,32,11,wv
+677,Immigration,"19,226",30.0,6,1.1,12,8,7,5,wv
+678,Individual Rights,113,0.2,1,0.2,55,15,--,--,wv
+679,Kidnapping,151,0.2,0,0.0,199,168,--,--,wv
+680,Manslaughter,86,0.1,1,0.2,75,69,--,--,wv
+681,Money Laundering,"1,312",2.0,6,1.1,63,36,69,25,wv
+682,Murder,489,0.8,0,0.0,285,276,--,--,wv
+683,National Defense,237,0.4,2,0.4,38,24,--,--,wv
+684,Obscenity/Other Sex Offenses,326,0.5,7,1.3,23,18,37,37,wv
+685,Prison Offenses,455,0.7,21,3.9,14,12,15,12,wv
+686,Robbery,"1,503",2.3,1,0.2,110,96,--,--,wv
+687,Sexual Abuse,"1,395",2.2,21,3.9,213,180,188,136,wv
+688,Stalking/Harassing,240,0.4,1,0.2,29,20,--,--,wv
+689,Tax,446,0.7,2,0.4,15,12,--,--,wv
+690,TOTAL,"64,124",100.0,474,100.0,52,24,55,37,wi
+691,Administration of Justice,647,1.0,5,1.1,16,10,33,0,wi
+692,Antitrust,18,0.0,0,0.0,6,6,--,--,wi
+693,Arson,106,0.2,4,0.8,58,57,62,60,wi
+694,Assault,852,1.3,5,1.1,71,47,40,24,wi
+695,Bribery/Corruption,366,0.6,2,0.4,21,14,--,--,wi
+696,Burglary/Trespass,85,0.1,2,0.4,16,8,--,--,wi
+697,Child Pornography,"1,408",2.2,10,2.1,115,97,97,84,wi
+698,Commercialized Vice,84,0.1,2,0.4,21,12,--,--,wi
+699,Drug Possession,139,0.2,0,0.0,2,0,--,--,wi
+700,Drug Trafficking,"19,007",29.6,185,39.0,82,63,66,60,wi
+701,Environmental,160,0.2,1,0.2,3,0,--,--,wi
+702,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,wi
+703,Firearms,"8,832",13.8,118,24.9,49,40,32,30,wi
+704,Food and Drug,55,0.1,1,0.2,10,0,--,--,wi
+705,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,wi
+706,Fraud/Theft/Embezzlement,"5,205",8.1,25,5.3,22,12,15,14,wi
+707,Immigration,"19,226",30.0,16,3.4,12,8,12,10,wi
+708,Individual Rights,113,0.2,0,0.0,55,15,--,--,wi
+709,Kidnapping,151,0.2,0,0.0,199,168,--,--,wi
+710,Manslaughter,86,0.1,2,0.4,75,69,--,--,wi
+711,Money Laundering,"1,312",2.0,14,3.0,63,36,50,43,wi
+712,Murder,489,0.8,1,0.2,285,276,--,--,wi
+713,National Defense,237,0.4,1,0.2,38,24,--,--,wi
+714,Obscenity/Other Sex Offenses,326,0.5,3,0.6,23,18,7,0,wi
+715,Prison Offenses,455,0.7,5,1.1,14,12,22,24,wi
+716,Robbery,"1,503",2.3,38,8.0,110,96,99,94,wi
+717,Sexual Abuse,"1,395",2.2,16,3.4,213,180,152,135,wi
+718,Stalking/Harassing,240,0.4,5,1.1,29,20,16,12,wi
+719,Tax,446,0.7,9,1.9,15,12,8,4,wi
+720,TOTAL,"64,124",100.0,119,100.0,52,24,59,48,hi
+721,Administration of Justice,647,1.0,1,0.8,16,10,--,--,hi
+722,Antitrust,18,0.0,0,0.0,6,6,--,--,hi
+723,Arson,106,0.2,0,0.0,58,57,--,--,hi
+724,Assault,852,1.3,3,2.5,71,47,71,78,hi
+725,Bribery/Corruption,366,0.6,8,6.7,21,14,36,20,hi
+726,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,hi
+727,Child Pornography,"1,408",2.2,0,0.0,115,97,--,--,hi
+728,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,hi
+729,Drug Possession,139,0.2,0,0.0,2,0,--,--,hi
+730,Drug Trafficking,"19,007",29.6,59,49.6,82,63,70,60,hi
+731,Environmental,160,0.2,0,0.0,3,0,--,--,hi
+732,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,hi
+733,Firearms,"8,832",13.8,7,5.9,49,40,27,24,hi
+734,Food and Drug,55,0.1,0,0.0,10,0,--,--,hi
+735,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,hi
+736,Fraud/Theft/Embezzlement,"5,205",8.1,19,16.0,22,12,40,13,hi
+737,Immigration,"19,226",30.0,3,2.5,12,8,6,8,hi
+738,Individual Rights,113,0.2,4,3.4,55,15,78,78,hi
+739,Kidnapping,151,0.2,0,0.0,199,168,--,--,hi
+740,Manslaughter,86,0.1,0,0.0,75,69,--,--,hi
+741,Money Laundering,"1,312",2.0,2,1.7,63,36,--,--,hi
+742,Murder,489,0.8,0,0.0,285,276,--,--,hi
+743,National Defense,237,0.4,1,0.8,38,24,--,--,hi
+744,Obscenity/Other Sex Offenses,326,0.5,1,0.8,23,18,--,--,hi
+745,Prison Offenses,455,0.7,0,0.0,14,12,--,--,hi
+746,Robbery,"1,503",2.3,7,5.9,110,96,84,78,hi
+747,Sexual Abuse,"1,395",2.2,2,1.7,213,180,--,--,hi
+748,Stalking/Harassing,240,0.4,2,1.7,29,20,--,--,hi
+749,Tax,446,0.7,0,0.0,15,12,--,--,hi
+750,TOTAL,"64,124",100.0,"1,292",100.0,52,24,73,39,ok
+751,Administration of Justice,647,1.0,15,1.2,16,10,19,0,ok
+752,Antitrust,18,0.0,0,0.0,6,6,--,--,ok
+753,Arson,106,0.2,9,0.7,58,57,50,46,ok
+754,Assault,852,1.3,110,8.5,71,47,50,36,ok
+755,Bribery/Corruption,366,0.6,7,0.5,21,14,7,0,ok
+756,Burglary/Trespass,85,0.1,6,0.5,16,8,22,21,ok
+757,Child Pornography,"1,408",2.2,17,1.3,115,97,91,72,ok
+758,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ok
+759,Drug Possession,139,0.2,19,1.5,2,0,0,0,ok
+760,Drug Trafficking,"19,007",29.6,311,24.1,82,63,95,72,ok
+761,Environmental,160,0.2,6,0.5,3,0,0,0,ok
+762,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,ok
+763,Firearms,"8,832",13.8,233,18.0,49,40,54,46,ok
+764,Food and Drug,55,0.1,0,0.0,10,0,--,--,ok
+765,Forgery/Counter/Copyright,112,0.2,3,0.2,18,12,9,12,ok
+766,Fraud/Theft/Embezzlement,"5,205",8.1,90,7.0,22,12,16,8,ok
+767,Immigration,"19,226",30.0,161,12.5,12,8,14,8,ok
+768,Individual Rights,113,0.2,4,0.3,55,15,62,34,ok
+769,Kidnapping,151,0.2,5,0.4,199,168,261,235,ok
+770,Manslaughter,86,0.1,18,1.4,75,69,70,62,ok
+771,Money Laundering,"1,312",2.0,8,0.6,63,36,163,150,ok
+772,Murder,489,0.8,44,3.4,285,276,310,300,ok
+773,National Defense,237,0.4,0,0.0,38,24,--,--,ok
+774,Obscenity/Other Sex Offenses,326,0.5,19,1.5,23,18,24,24,ok
+775,Prison Offenses,455,0.7,10,0.8,14,12,35,41,ok
+776,Robbery,"1,503",2.3,36,2.8,110,96,83,62,ok
+777,Sexual Abuse,"1,395",2.2,77,6.0,213,180,222,176,ok
+778,Stalking/Harassing,240,0.4,12,0.9,29,20,29,30,ok
+779,Tax,446,0.7,5,0.4,15,12,23,26,ok
+780,TOTAL,"64,124",100.0,931,100.0,52,24,62,39,al
+781,Administration of Justice,647,1.0,5,0.5,16,10,7,1,al
+782,Antitrust,18,0.0,0,0.0,6,6,--,--,al
+783,Arson,106,0.2,10,1.1,58,57,100,54,al
+784,Assault,852,1.3,7,0.8,71,47,80,120,al
+785,Bribery/Corruption,366,0.6,3,0.3,21,14,17,24,al
+786,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,al
+787,Child Pornography,"1,408",2.2,14,1.5,115,97,151,123,al
+788,Commercialized Vice,84,0.1,7,0.8,21,12,14,20,al
+789,Drug Possession,139,0.2,2,0.2,2,0,--,--,al
+790,Drug Trafficking,"19,007",29.6,255,27.4,82,63,104,84,al
+791,Environmental,160,0.2,0,0.0,3,0,--,--,al
+792,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,al
+793,Firearms,"8,832",13.8,340,36.5,49,40,44,36,al
+794,Food and Drug,55,0.1,0,0.0,10,0,--,--,al
+795,Forgery/Counter/Copyright,112,0.2,1,0.1,18,12,--,--,al
+796,Fraud/Theft/Embezzlement,"5,205",8.1,155,16.6,22,12,21,10,al
+797,Immigration,"19,226",30.0,26,2.8,12,8,11,8,al
+798,Individual Rights,113,0.2,6,0.6,55,15,27,1,al
+799,Kidnapping,151,0.2,2,0.2,199,168,--,--,al
+800,Manslaughter,86,0.1,1,0.1,75,69,--,--,al
+801,Money Laundering,"1,312",2.0,14,1.5,63,36,61,27,al
+802,Murder,489,0.8,4,0.4,285,276,295,295,al
+803,National Defense,237,0.4,13,1.4,38,24,0,0,al
+804,Obscenity/Other Sex Offenses,326,0.5,10,1.1,23,18,9,11,al
+805,Prison Offenses,455,0.7,5,0.5,14,12,36,24,al
+806,Robbery,"1,503",2.3,18,1.9,110,96,170,144,al
+807,Sexual Abuse,"1,395",2.2,11,1.2,213,180,267,222,al
+808,Stalking/Harassing,240,0.4,0,0.0,29,20,--,--,al
+809,Tax,446,0.7,6,0.6,15,12,11,8,al
+810,TOTAL,"64,124",100.0,"2,910",100.0,52,24,67,37,fl
+811,Administration of Justice,647,1.0,21,0.7,16,10,10,6,fl
+812,Antitrust,18,0.0,0,0.0,6,6,--,--,fl
+813,Arson,106,0.2,0,0.0,58,57,--,--,fl
+814,Assault,852,1.3,19,0.7,71,47,105,75,fl
+815,Bribery/Corruption,366,0.6,39,1.3,21,14,26,24,fl
+816,Burglary/Trespass,85,0.1,8,0.3,16,8,23,18,fl
+817,Child Pornography,"1,408",2.2,113,3.9,115,97,130,97,fl
+818,Commercialized Vice,84,0.1,2,0.1,21,12,--,--,fl
+819,Drug Possession,139,0.2,8,0.3,2,0,2,0,fl
+820,Drug Trafficking,"19,007",29.6,912,31.3,82,63,92,78,fl
+821,Environmental,160,0.2,23,0.8,3,0,5,0,fl
+822,Extortion/Racketeering,130,0.2,1,0.0,32,24,--,--,fl
+823,Firearms,"8,832",13.8,337,11.6,49,40,67,50,fl
+824,Food and Drug,55,0.1,4,0.1,10,0,12,0,fl
+825,Forgery/Counter/Copyright,112,0.2,10,0.3,18,12,12,10,fl
+826,Fraud/Theft/Embezzlement,"5,205",8.1,459,15.8,22,12,27,21,fl
+827,Immigration,"19,226",30.0,533,18.3,12,8,10,5,fl
+828,Individual Rights,113,0.2,7,0.2,55,15,41,36,fl
+829,Kidnapping,151,0.2,7,0.2,199,168,381,470,fl
+830,Manslaughter,86,0.1,0,0.0,75,69,--,--,fl
+831,Money Laundering,"1,312",2.0,112,3.8,63,36,61,35,fl
+832,Murder,489,0.8,19,0.7,285,276,392,470,fl
+833,National Defense,237,0.4,13,0.4,38,24,56,36,fl
+834,Obscenity/Other Sex Offenses,326,0.5,6,0.2,23,18,16,16,fl
+835,Prison Offenses,455,0.7,15,0.5,14,12,20,14,fl
+836,Robbery,"1,503",2.3,80,2.7,110,96,132,120,fl
+837,Sexual Abuse,"1,395",2.2,92,3.2,213,180,255,225,fl
+838,Stalking/Harassing,240,0.4,13,0.4,29,20,13,15,fl
+839,Tax,446,0.7,40,1.4,15,12,23,16,fl
+840,TOTAL,"64,124",100.0,369,100.0,52,24,54,37,mt
+841,Administration of Justice,647,1.0,5,1.4,16,10,10,1,mt
+842,Antitrust,18,0.0,1,0.3,6,6,--,--,mt
+843,Arson,106,0.2,2,0.5,58,57,--,--,mt
+844,Assault,852,1.3,16,4.3,71,47,41,24,mt
+845,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,mt
+846,Burglary/Trespass,85,0.1,1,0.3,16,8,--,--,mt
+847,Child Pornography,"1,408",2.2,9,2.4,115,97,97,76,mt
+848,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,mt
+849,Drug Possession,139,0.2,0,0.0,2,0,--,--,mt
+850,Drug Trafficking,"19,007",29.6,150,40.7,82,63,67,60,mt
+851,Environmental,160,0.2,1,0.3,3,0,--,--,mt
+852,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,mt
+853,Firearms,"8,832",13.8,80,21.7,49,40,29,21,mt
+854,Food and Drug,55,0.1,0,0.0,10,0,--,--,mt
+855,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,mt
+856,Fraud/Theft/Embezzlement,"5,205",8.1,36,9.8,22,12,18,22,mt
+857,Immigration,"19,226",30.0,9,2.4,12,8,13,7,mt
+858,Individual Rights,113,0.2,0,0.0,55,15,--,--,mt
+859,Kidnapping,151,0.2,7,1.9,199,168,109,49,mt
+860,Manslaughter,86,0.1,3,0.8,75,69,30,36,mt
+861,Money Laundering,"1,312",2.0,6,1.6,63,36,81,71,mt
+862,Murder,489,0.8,2,0.5,285,276,--,--,mt
+863,National Defense,237,0.4,0,0.0,38,24,--,--,mt
+864,Obscenity/Other Sex Offenses,326,0.5,8,2.2,23,18,44,59,mt
+865,Prison Offenses,455,0.7,0,0.0,14,12,--,--,mt
+866,Robbery,"1,503",2.3,5,1.4,110,96,114,120,mt
+867,Sexual Abuse,"1,395",2.2,20,5.4,213,180,112,96,mt
+868,Stalking/Harassing,240,0.4,4,1.1,29,20,38,34,mt
+869,Tax,446,0.7,0,0.0,15,12,--,--,mt
+870,TOTAL,"64,124",100.0,"1,094",100.0,52,24,72,42,va
+871,Administration of Justice,647,1.0,5,0.5,16,10,12,14,va
+872,Antitrust,18,0.0,0,0.0,6,6,--,--,va
+873,Arson,106,0.2,0,0.0,58,57,--,--,va
+874,Assault,852,1.3,14,1.3,71,47,81,65,va
+875,Bribery/Corruption,366,0.6,5,0.5,21,14,19,24,va
+876,Burglary/Trespass,85,0.1,1,0.1,16,8,--,--,va
+877,Child Pornography,"1,408",2.2,61,5.6,115,97,100,84,va
+878,Commercialized Vice,84,0.1,11,1.0,21,12,26,24,va
+879,Drug Possession,139,0.2,6,0.5,2,0,3,0,va
+880,Drug Trafficking,"19,007",29.6,345,31.5,82,63,108,90,va
+881,Environmental,160,0.2,2,0.2,3,0,--,--,va
+882,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,va
+883,Firearms,"8,832",13.8,145,13.3,49,40,45,36,va
+884,Food and Drug,55,0.1,3,0.3,10,0,22,18,va
+885,Forgery/Counter/Copyright,112,0.2,1,0.1,18,12,--,--,va
+886,Fraud/Theft/Embezzlement,"5,205",8.1,154,14.1,22,12,32,21,va
+887,Immigration,"19,226",30.0,68,6.2,12,8,10,6,va
+888,Individual Rights,113,0.2,3,0.3,55,15,108,120,va
+889,Kidnapping,151,0.2,2,0.2,199,168,--,--,va
+890,Manslaughter,86,0.1,0,0.0,75,69,--,--,va
+891,Money Laundering,"1,312",2.0,20,1.8,63,36,39,31,va
+892,Murder,489,0.8,10,0.9,285,276,418,470,va
+893,National Defense,237,0.4,6,0.5,38,24,42,0,va
+894,Obscenity/Other Sex Offenses,326,0.5,7,0.6,23,18,29,18,va
+895,Prison Offenses,455,0.7,10,0.9,14,12,16,14,va
+896,Robbery,"1,503",2.3,41,3.7,110,96,154,137,va
+897,Sexual Abuse,"1,395",2.2,42,3.8,213,180,205,192,va
+898,Stalking/Harassing,240,0.4,4,0.4,29,20,47,36,va
+899,Tax,446,0.7,8,0.7,15,12,14,10,va
+900,TOTAL,"64,124",100.0,"1,468",100.0,52,24,68,43,pa
+901,Administration of Justice,647,1.0,8,0.5,16,10,22,12,pa
+902,Antitrust,18,0.0,0,0.0,6,6,--,--,pa
+903,Arson,106,0.2,8,0.5,58,57,48,50,pa
+904,Assault,852,1.3,16,1.1,71,47,79,49,pa
+905,Bribery/Corruption,366,0.6,19,1.3,21,14,14,6,pa
+906,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,pa
+907,Child Pornography,"1,408",2.2,50,3.4,115,97,124,96,pa
+908,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,pa
+909,Drug Possession,139,0.2,2,0.1,2,0,--,--,pa
+910,Drug Trafficking,"19,007",29.6,570,38.8,82,63,74,60,pa
+911,Environmental,160,0.2,3,0.2,3,0,12,12,pa
+912,Extortion/Racketeering,130,0.2,4,0.3,32,24,29,29,pa
+913,Firearms,"8,832",13.8,246,16.8,49,40,54,43,pa
+914,Food and Drug,55,0.1,1,0.1,10,0,--,--,pa
+915,Forgery/Counter/Copyright,112,0.2,6,0.4,18,12,9,9,pa
+916,Fraud/Theft/Embezzlement,"5,205",8.1,206,14.0,22,12,15,6,pa
+917,Immigration,"19,226",30.0,60,4.1,12,8,9,6,pa
+918,Individual Rights,113,0.2,2,0.1,55,15,--,--,pa
+919,Kidnapping,151,0.2,6,0.4,199,168,200,94,pa
+920,Manslaughter,86,0.1,0,0.0,75,69,--,--,pa
+921,Money Laundering,"1,312",2.0,29,2.0,63,36,71,40,pa
+922,Murder,489,0.8,22,1.5,285,276,238,177,pa
+923,National Defense,237,0.4,1,0.1,38,24,--,--,pa
+924,Obscenity/Other Sex Offenses,326,0.5,4,0.3,23,18,19,19,pa
+925,Prison Offenses,455,0.7,28,1.9,14,12,10,12,pa
+926,Robbery,"1,503",2.3,79,5.4,110,96,100,90,pa
+927,Sexual Abuse,"1,395",2.2,56,3.8,213,180,264,240,pa
+928,Stalking/Harassing,240,0.4,8,0.5,29,20,48,30,pa
+929,Tax,446,0.7,28,1.9,15,12,13,6,pa
+930,TOTAL,"64,124",100.0,"2,727",100.0,52,24,53,30,ny
+931,Administration of Justice,647,1.0,35,1.3,16,10,12,9,ny
+932,Antitrust,18,0.0,1,0.0,6,6,--,--,ny
+933,Arson,106,0.2,9,0.3,58,57,35,27,ny
+934,Assault,852,1.3,60,2.2,71,47,84,78,ny
+935,Bribery/Corruption,366,0.6,41,1.5,21,14,15,12,ny
+936,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ny
+937,Child Pornography,"1,408",2.2,85,3.1,115,97,93,84,ny
+938,Commercialized Vice,84,0.1,13,0.5,21,12,29,0,ny
+939,Drug Possession,139,0.2,7,0.3,2,0,1,0,ny
+940,Drug Trafficking,"19,007",29.6,883,32.4,82,63,61,46,ny
+941,Environmental,160,0.2,4,0.1,3,0,22,15,ny
+942,Extortion/Racketeering,130,0.2,31,1.1,32,24,22,18,ny
+943,Firearms,"8,832",13.8,319,11.7,49,40,44,37,ny
+944,Food and Drug,55,0.1,3,0.1,10,0,12,0,ny
+945,Forgery/Counter/Copyright,112,0.2,2,0.1,18,12,--,--,ny
+946,Fraud/Theft/Embezzlement,"5,205",8.1,511,18.7,22,12,20,10,ny
+947,Immigration,"19,226",30.0,206,7.6,12,8,8,5,ny
+948,Individual Rights,113,0.2,6,0.2,55,15,16,2,ny
+949,Kidnapping,151,0.2,9,0.3,199,168,85,60,ny
+950,Manslaughter,86,0.1,0,0.0,75,69,--,--,ny
+951,Money Laundering,"1,312",2.0,112,4.1,63,36,34,16,ny
+952,Murder,489,0.8,63,2.3,285,276,268,252,ny
+953,National Defense,237,0.4,12,0.4,38,24,95,77,ny
+954,Obscenity/Other Sex Offenses,326,0.5,11,0.4,23,18,23,21,ny
+955,Prison Offenses,455,0.7,12,0.4,14,12,7,7,ny
+956,Robbery,"1,503",2.3,143,5.2,110,96,72,63,ny
+957,Sexual Abuse,"1,395",2.2,75,2.8,213,180,190,180,ny
+958,Stalking/Harassing,240,0.4,24,0.9,29,20,27,21,ny
+959,Tax,446,0.7,24,0.9,15,12,5,0,ny
+960,TOTAL,"64,124",100.0,536,100.0,52,24,69,44,ms
+961,Administration of Justice,647,1.0,8,1.5,16,10,14,14,ms
+962,Antitrust,18,0.0,0,0.0,6,6,--,--,ms
+963,Arson,106,0.2,0,0.0,58,57,--,--,ms
+964,Assault,852,1.3,14,2.6,71,47,101,120,ms
+965,Bribery/Corruption,366,0.6,5,0.9,21,14,10,0,ms
+966,Burglary/Trespass,85,0.1,1,0.2,16,8,--,--,ms
+967,Child Pornography,"1,408",2.2,9,1.7,115,97,126,128,ms
+968,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ms
+969,Drug Possession,139,0.2,1,0.2,2,0,--,--,ms
+970,Drug Trafficking,"19,007",29.6,182,34.0,82,63,107,78,ms
+971,Environmental,160,0.2,6,1.1,3,0,0,0,ms
+972,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,ms
+973,Firearms,"8,832",13.8,130,24.3,49,40,56,44,ms
+974,Food and Drug,55,0.1,1,0.2,10,0,--,--,ms
+975,Forgery/Counter/Copyright,112,0.2,1,0.2,18,12,--,--,ms
+976,Fraud/Theft/Embezzlement,"5,205",8.1,56,10.4,22,12,21,12,ms
+977,Immigration,"19,226",30.0,56,10.4,12,8,12,9,ms
+978,Individual Rights,113,0.2,1,0.2,55,15,--,--,ms
+979,Kidnapping,151,0.2,1,0.2,199,168,--,--,ms
+980,Manslaughter,86,0.1,3,0.6,75,69,71,78,ms
+981,Money Laundering,"1,312",2.0,5,0.9,63,36,132,84,ms
+982,Murder,489,0.8,0,0.0,285,276,--,--,ms
+983,National Defense,237,0.4,0,0.0,38,24,--,--,ms
+984,Obscenity/Other Sex Offenses,326,0.5,11,2.1,23,18,23,24,ms
+985,Prison Offenses,455,0.7,8,1.5,14,12,8,11,ms
+986,Robbery,"1,503",2.3,13,2.4,110,96,148,121,ms
+987,Sexual Abuse,"1,395",2.2,12,2.2,213,180,166,135,ms
+988,Stalking/Harassing,240,0.4,4,0.7,29,20,14,12,ms
+989,Tax,446,0.7,6,1.1,15,12,20,24,ms
+990,TOTAL,"64,124",100.0,767,100.0,52,24,80,51,la
+991,Administration of Justice,647,1.0,10,1.3,16,10,8,8,la
+992,Antitrust,18,0.0,0,0.0,6,6,--,--,la
+993,Arson,106,0.2,1,0.1,58,57,--,--,la
+994,Assault,852,1.3,13,1.7,71,47,239,330,la
+995,Bribery/Corruption,366,0.6,8,1.0,21,14,38,41,la
+996,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,la
+997,Child Pornography,"1,408",2.2,16,2.1,115,97,152,110,la
+998,Commercialized Vice,84,0.1,3,0.4,21,12,13,12,la
+999,Drug Possession,139,0.2,2,0.3,2,0,--,--,la
+1000,Drug Trafficking,"19,007",29.6,249,32.5,82,63,110,106,la
+1001,Environmental,160,0.2,16,2.1,3,0,0,0,la
+1002,Extortion/Racketeering,130,0.2,1,0.1,32,24,--,--,la
+1003,Firearms,"8,832",13.8,174,22.7,49,40,69,60,la
+1004,Food and Drug,55,0.1,0,0.0,10,0,--,--,la
+1005,Forgery/Counter/Copyright,112,0.2,8,1.0,18,12,26,24,la
+1006,Fraud/Theft/Embezzlement,"5,205",8.1,125,16.3,22,12,20,8,la
+1007,Immigration,"19,226",30.0,29,3.8,12,8,11,8,la
+1008,Individual Rights,113,0.2,8,1.0,55,15,87,12,la
+1009,Kidnapping,151,0.2,1,0.1,199,168,--,--,la
+1010,Manslaughter,86,0.1,0,0.0,75,69,--,--,la
+1011,Money Laundering,"1,312",2.0,8,1.0,63,36,85,40,la
+1012,Murder,489,0.8,6,0.8,285,276,343,470,la
+1013,National Defense,237,0.4,0,0.0,38,24,--,--,la
+1014,Obscenity/Other Sex Offenses,326,0.5,5,0.7,23,18,21,17,la
+1015,Prison Offenses,455,0.7,6,0.8,14,12,18,20,la
+1016,Robbery,"1,503",2.3,16,2.1,110,96,199,147,la
+1017,Sexual Abuse,"1,395",2.2,21,2.7,213,180,253,240,la
+1018,Stalking/Harassing,240,0.4,8,1.0,29,20,45,21,la
+1019,Tax,446,0.7,17,2.2,15,12,4,0,la
+1020,TOTAL,"64,124",100.0,"1,340",100.0,52,24,66,42,ga
+1021,Administration of Justice,647,1.0,17,1.3,16,10,16,10,ga
+1022,Antitrust,18,0.0,0,0.0,6,6,--,--,ga
+1023,Arson,106,0.2,1,0.1,58,57,--,--,ga
+1024,Assault,852,1.3,11,0.8,71,47,87,48,ga
+1025,Bribery/Corruption,366,0.6,10,0.7,21,14,36,29,ga
+1026,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ga
+1027,Child Pornography,"1,408",2.2,34,2.5,115,97,106,89,ga
+1028,Commercialized Vice,84,0.1,2,0.1,21,12,--,--,ga
+1029,Drug Possession,139,0.2,6,0.4,2,0,0,0,ga
+1030,Drug Trafficking,"19,007",29.6,486,36.3,82,63,95,78,ga
+1031,Environmental,160,0.2,3,0.2,3,0,1,0,ga
+1032,Extortion/Racketeering,130,0.2,3,0.2,32,24,26,33,ga
+1033,Firearms,"8,832",13.8,258,19.3,49,40,57,50,ga
+1034,Food and Drug,55,0.1,3,0.2,10,0,0,0,ga
+1035,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,ga
+1036,Fraud/Theft/Embezzlement,"5,205",8.1,170,12.7,22,12,27,18,ga
+1037,Immigration,"19,226",30.0,98,7.3,12,8,10,8,ga
+1038,Individual Rights,113,0.2,1,0.1,55,15,--,--,ga
+1039,Kidnapping,151,0.2,1,0.1,199,168,--,--,ga
+1040,Manslaughter,86,0.1,0,0.0,75,69,--,--,ga
+1041,Money Laundering,"1,312",2.0,55,4.1,63,36,52,37,ga
+1042,Murder,489,0.8,6,0.4,285,276,291,277,ga
+1043,National Defense,237,0.4,2,0.1,38,24,--,--,ga
+1044,Obscenity/Other Sex Offenses,326,0.5,10,0.7,23,18,26,20,ga
+1045,Prison Offenses,455,0.7,3,0.2,14,12,29,15,ga
+1046,Robbery,"1,503",2.3,20,1.5,110,96,161,145,ga
+1047,Sexual Abuse,"1,395",2.2,33,2.5,213,180,215,190,ga
+1048,Stalking/Harassing,240,0.4,4,0.3,29,20,17,18,ga
+1049,Tax,446,0.7,10,0.7,15,12,23,24,ga
+1050,TOTAL,"64,124",100.0,341,100.0,52,24,64,42,ks
+1051,Administration of Justice,647,1.0,3,0.9,16,10,7,2,ks
+1052,Antitrust,18,0.0,0,0.0,6,6,--,--,ks
+1053,Arson,106,0.2,1,0.3,58,57,--,--,ks
+1054,Assault,852,1.3,5,1.5,71,47,9,0,ks
+1055,Bribery/Corruption,366,0.6,4,1.2,21,14,13,14,ks
+1056,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ks
+1057,Child Pornography,"1,408",2.2,15,4.4,115,97,126,108,ks
+1058,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ks
+1059,Drug Possession,139,0.2,1,0.3,2,0,--,--,ks
+1060,Drug Trafficking,"19,007",29.6,109,32.0,82,63,84,72,ks
+1061,Environmental,160,0.2,1,0.3,3,0,--,--,ks
+1062,Extortion/Racketeering,130,0.2,3,0.9,32,24,53,62,ks
+1063,Firearms,"8,832",13.8,65,19.1,49,40,44,40,ks
+1064,Food and Drug,55,0.1,2,0.6,10,0,--,--,ks
+1065,Forgery/Counter/Copyright,112,0.2,6,1.8,18,12,14,11,ks
+1066,Fraud/Theft/Embezzlement,"5,205",8.1,31,9.1,22,12,12,6,ks
+1067,Immigration,"19,226",30.0,17,5.0,12,8,12,11,ks
+1068,Individual Rights,113,0.2,0,0.0,55,15,--,--,ks
+1069,Kidnapping,151,0.2,6,1.8,199,168,225,165,ks
+1070,Manslaughter,86,0.1,0,0.0,75,69,--,--,ks
+1071,Money Laundering,"1,312",2.0,7,2.1,63,36,29,27,ks
+1072,Murder,489,0.8,0,0.0,285,276,--,--,ks
+1073,National Defense,237,0.4,6,1.8,38,24,0,0,ks
+1074,Obscenity/Other Sex Offenses,326,0.5,5,1.5,23,18,13,18,ks
+1075,Prison Offenses,455,0.7,15,4.4,14,12,17,9,ks
+1076,Robbery,"1,503",2.3,12,3.5,110,96,72,71,ks
+1077,Sexual Abuse,"1,395",2.2,15,4.4,213,180,282,300,ks
+1078,Stalking/Harassing,240,0.4,3,0.9,29,20,17,5,ks
+1079,Tax,446,0.7,3,0.9,15,12,6,6,ks
+1080,TOTAL,"64,124",100.0,644,100.0,52,24,72,57,sc
+1081,Administration of Justice,647,1.0,2,0.3,16,10,--,--,sc
+1082,Antitrust,18,0.0,0,0.0,6,6,--,--,sc
+1083,Arson,106,0.2,1,0.2,58,57,--,--,sc
+1084,Assault,852,1.3,9,1.4,71,47,138,97,sc
+1085,Bribery/Corruption,366,0.6,3,0.5,21,14,4,0,sc
+1086,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,sc
+1087,Child Pornography,"1,408",2.2,14,2.2,115,97,75,72,sc
+1088,Commercialized Vice,84,0.1,1,0.2,21,12,--,--,sc
+1089,Drug Possession,139,0.2,4,0.6,2,0,6,4,sc
+1090,Drug Trafficking,"19,007",29.6,309,48.0,82,63,75,60,sc
+1091,Environmental,160,0.2,2,0.3,3,0,--,--,sc
+1092,Extortion/Racketeering,130,0.2,1,0.2,32,24,--,--,sc
+1093,Firearms,"8,832",13.8,141,21.9,49,40,66,60,sc
+1094,Food and Drug,55,0.1,0,0.0,10,0,--,--,sc
+1095,Forgery/Counter/Copyright,112,0.2,3,0.5,18,12,3,0,sc
+1096,Fraud/Theft/Embezzlement,"5,205",8.1,59,9.2,22,12,22,18,sc
+1097,Immigration,"19,226",30.0,21,3.3,12,8,8,6,sc
+1098,Individual Rights,113,0.2,1,0.2,55,15,--,--,sc
+1099,Kidnapping,151,0.2,0,0.0,199,168,--,--,sc
+1100,Manslaughter,86,0.1,0,0.0,75,69,--,--,sc
+1101,Money Laundering,"1,312",2.0,11,1.7,63,36,66,70,sc
+1102,Murder,489,0.8,19,3.0,285,276,217,204,sc
+1103,National Defense,237,0.4,0,0.0,38,24,--,--,sc
+1104,Obscenity/Other Sex Offenses,326,0.5,1,0.2,23,18,--,--,sc
+1105,Prison Offenses,455,0.7,2,0.3,14,12,--,--,sc
+1106,Robbery,"1,503",2.3,12,1.9,110,96,116,107,sc
+1107,Sexual Abuse,"1,395",2.2,18,2.8,213,180,172,160,sc
+1108,Stalking/Harassing,240,0.4,2,0.3,29,20,--,--,sc
+1109,Tax,446,0.7,7,1.1,15,12,12,6,sc
+1110,TOTAL,"64,124",100.0,160,100.0,52,24,40,20,nh
+1111,Administration of Justice,647,1.0,3,1.9,16,10,6,8,nh
+1112,Antitrust,18,0.0,0,0.0,6,6,--,--,nh
+1113,Arson,106,0.2,0,0.0,58,57,--,--,nh
+1114,Assault,852,1.3,0,0.0,71,47,--,--,nh
+1115,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,nh
+1116,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,nh
+1117,Child Pornography,"1,408",2.2,9,5.6,115,97,78,78,nh
+1118,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,nh
+1119,Drug Possession,139,0.2,8,5.0,2,0,2,0,nh
+1120,Drug Trafficking,"19,007",29.6,80,50.0,82,63,39,33,nh
+1121,Environmental,160,0.2,0,0.0,3,0,--,--,nh
+1122,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,nh
+1123,Firearms,"8,832",13.8,21,13.1,49,40,22,18,nh
+1124,Food and Drug,55,0.1,0,0.0,10,0,--,--,nh
+1125,Forgery/Counter/Copyright,112,0.2,1,0.6,18,12,--,--,nh
+1126,Fraud/Theft/Embezzlement,"5,205",8.1,22,13.8,22,12,10,9,nh
+1127,Immigration,"19,226",30.0,1,0.6,12,8,--,--,nh
+1128,Individual Rights,113,0.2,0,0.0,55,15,--,--,nh
+1129,Kidnapping,151,0.2,0,0.0,199,168,--,--,nh
+1130,Manslaughter,86,0.1,0,0.0,75,69,--,--,nh
+1131,Money Laundering,"1,312",2.0,3,1.9,63,36,14,18,nh
+1132,Murder,489,0.8,0,0.0,285,276,--,--,nh
+1133,National Defense,237,0.4,0,0.0,38,24,--,--,nh
+1134,Obscenity/Other Sex Offenses,326,0.5,0,0.0,23,18,--,--,nh
+1135,Prison Offenses,455,0.7,2,1.3,14,12,--,--,nh
+1136,Robbery,"1,503",2.3,3,1.9,110,96,60,57,nh
+1137,Sexual Abuse,"1,395",2.2,7,4.4,213,180,212,210,nh
+1138,Stalking/Harassing,240,0.4,0,0.0,29,20,--,--,nh
+1139,Tax,446,0.7,0,0.0,15,12,--,--,nh
+1140,TOTAL,"64,124",100.0,"1,393",100.0,52,24,88,70,tn
+1141,Administration of Justice,647,1.0,10,0.7,16,10,8,2,tn
+1142,Antitrust,18,0.0,5,0.4,6,6,10,8,tn
+1143,Arson,106,0.2,0,0.0,58,57,--,--,tn
+1144,Assault,852,1.3,22,1.6,71,47,98,75,tn
+1145,Bribery/Corruption,366,0.6,5,0.4,21,14,6,3,tn
+1146,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,tn
+1147,Child Pornography,"1,408",2.2,23,1.7,115,97,118,121,tn
+1148,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,tn
+1149,Drug Possession,139,0.2,1,0.1,2,0,--,--,tn
+1150,Drug Trafficking,"19,007",29.6,584,41.9,82,63,101,90,tn
+1151,Environmental,160,0.2,3,0.2,3,0,0,0,tn
+1152,Extortion/Racketeering,130,0.2,2,0.1,32,24,--,--,tn
+1153,Firearms,"8,832",13.8,408,29.3,49,40,66,57,tn
+1154,Food and Drug,55,0.1,0,0.0,10,0,--,--,tn
+1155,Forgery/Counter/Copyright,112,0.2,1,0.1,18,12,--,--,tn
+1156,Fraud/Theft/Embezzlement,"5,205",8.1,78,5.6,22,12,19,12,tn
+1157,Immigration,"19,226",30.0,18,1.3,12,8,13,13,tn
+1158,Individual Rights,113,0.2,9,0.6,55,15,175,200,tn
+1159,Kidnapping,151,0.2,6,0.4,199,168,270,192,tn
+1160,Manslaughter,86,0.1,1,0.1,75,69,--,--,tn
+1161,Money Laundering,"1,312",2.0,39,2.8,63,36,110,95,tn
+1162,Murder,489,0.8,5,0.4,285,276,340,360,tn
+1163,National Defense,237,0.4,0,0.0,38,24,--,--,tn
+1164,Obscenity/Other Sex Offenses,326,0.5,9,0.6,23,18,52,30,tn
+1165,Prison Offenses,455,0.7,13,0.9,14,12,18,18,tn
+1166,Robbery,"1,503",2.3,77,5.5,110,96,135,120,tn
+1167,Sexual Abuse,"1,395",2.2,31,2.2,213,180,274,250,tn
+1168,Stalking/Harassing,240,0.4,4,0.3,29,20,48,30,tn
+1169,Tax,446,0.7,6,0.4,15,12,10,9,tn
+1170,TOTAL,"64,124",100.0,512,100.0,52,24,72,39,sd
+1171,Administration of Justice,647,1.0,11,2.1,16,10,8,7,sd
+1172,Antitrust,18,0.0,0,0.0,6,6,--,--,sd
+1173,Arson,106,0.2,2,0.4,58,57,--,--,sd
+1174,Assault,852,1.3,29,5.7,71,47,57,45,sd
+1175,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,sd
+1176,Burglary/Trespass,85,0.1,4,0.8,16,8,24,20,sd
+1177,Child Pornography,"1,408",2.2,31,6.1,115,97,86,60,sd
+1178,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,sd
+1179,Drug Possession,139,0.2,0,0.0,2,0,--,--,sd
+1180,Drug Trafficking,"19,007",29.6,137,26.8,82,63,130,120,sd
+1181,Environmental,160,0.2,1,0.2,3,0,--,--,sd
+1182,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,sd
+1183,Firearms,"8,832",13.8,79,15.4,49,40,36,30,sd
+1184,Food and Drug,55,0.1,0,0.0,10,0,--,--,sd
+1185,Forgery/Counter/Copyright,112,0.2,1,0.2,18,12,--,--,sd
+1186,Fraud/Theft/Embezzlement,"5,205",8.1,32,6.3,22,12,13,3,sd
+1187,Immigration,"19,226",30.0,35,6.8,12,8,6,3,sd
+1188,Individual Rights,113,0.2,0,0.0,55,15,--,--,sd
+1189,Kidnapping,151,0.2,2,0.4,199,168,--,--,sd
+1190,Manslaughter,86,0.1,8,1.6,75,69,83,81,sd
+1191,Money Laundering,"1,312",2.0,14,2.7,63,36,148,130,sd
+1192,Murder,489,0.8,5,1.0,285,276,343,365,sd
+1193,National Defense,237,0.4,0,0.0,38,24,--,--,sd
+1194,Obscenity/Other Sex Offenses,326,0.5,55,10.7,23,18,17,18,sd
+1195,Prison Offenses,455,0.7,10,2.0,14,12,11,11,sd
+1196,Robbery,"1,503",2.3,5,1.0,110,96,100,78,sd
+1197,Sexual Abuse,"1,395",2.2,42,8.2,213,180,108,120,sd
+1198,Stalking/Harassing,240,0.4,1,0.2,29,20,--,--,sd
+1199,Tax,446,0.7,1,0.2,15,12,--,--,sd
+1200,TOTAL,"64,124",100.0,"4,812",100.0,52,24,15,8,az
+1201,Administration of Justice,647,1.0,39,0.8,16,10,6,3,az
+1202,Antitrust,18,0.0,0,0.0,6,6,--,--,az
+1203,Arson,106,0.2,1,0.0,58,57,--,--,az
+1204,Assault,852,1.3,75,1.6,71,47,32,30,az
+1205,Bribery/Corruption,366,0.6,3,0.1,21,14,21,22,az
+1206,Burglary/Trespass,85,0.1,1,0.0,16,8,--,--,az
+1207,Child Pornography,"1,408",2.2,13,0.3,115,97,79,72,az
+1208,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,az
+1209,Drug Possession,139,0.2,10,0.2,2,0,0,0,az
+1210,Drug Trafficking,"19,007",29.6,448,9.3,82,63,30,21,az
+1211,Environmental,160,0.2,2,0.0,3,0,--,--,az
+1212,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,az
+1213,Firearms,"8,832",13.8,172,3.6,49,40,15,12,az
+1214,Food and Drug,55,0.1,0,0.0,10,0,--,--,az
+1215,Forgery/Counter/Copyright,112,0.2,1,0.0,18,12,--,--,az
+1216,Fraud/Theft/Embezzlement,"5,205",8.1,103,2.1,22,12,15,1,az
+1217,Immigration,"19,226",30.0,"3,688",76.6,12,8,10,6,az
+1218,Individual Rights,113,0.2,2,0.0,55,15,--,--,az
+1219,Kidnapping,151,0.2,5,0.1,199,168,133,125,az
+1220,Manslaughter,86,0.1,17,0.4,75,69,88,72,az
+1221,Money Laundering,"1,312",2.0,40,0.8,63,36,21,0,az
+1222,Murder,489,0.8,20,0.4,285,276,263,264,az
+1223,National Defense,237,0.4,57,1.2,38,24,19,16,az
+1224,Obscenity/Other Sex Offenses,326,0.5,10,0.2,23,18,19,18,az
+1225,Prison Offenses,455,0.7,25,0.5,14,12,8,8,az
+1226,Robbery,"1,503",2.3,17,0.4,110,96,65,66,az
+1227,Sexual Abuse,"1,395",2.2,35,0.7,213,180,138,120,az
+1228,Stalking/Harassing,240,0.4,6,0.1,29,20,19,21,az
+1229,Tax,446,0.7,6,0.1,15,12,10,9,az
+1230,TOTAL,"64,124",100.0,137,100.0,52,24,27,14,vt
+1231,Administration of Justice,647,1.0,2,1.5,16,10,--,--,vt
+1232,Antitrust,18,0.0,0,0.0,6,6,--,--,vt
+1233,Arson,106,0.2,0,0.0,58,57,--,--,vt
+1234,Assault,852,1.3,0,0.0,71,47,--,--,vt
+1235,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,vt
+1236,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,vt
+1237,Child Pornography,"1,408",2.2,0,0.0,115,97,--,--,vt
+1238,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,vt
+1239,Drug Possession,139,0.2,4,2.9,2,0,0,0,vt
+1240,Drug Trafficking,"19,007",29.6,59,43.1,82,63,30,24,vt
+1241,Environmental,160,0.2,0,0.0,3,0,--,--,vt
+1242,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,vt
+1243,Firearms,"8,832",13.8,28,20.4,49,40,23,26,vt
+1244,Food and Drug,55,0.1,0,0.0,10,0,--,--,vt
+1245,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,vt
+1246,Fraud/Theft/Embezzlement,"5,205",8.1,4,2.9,22,12,2,0,vt
+1247,Immigration,"19,226",30.0,21,15.3,12,8,2,0,vt
+1248,Individual Rights,113,0.2,0,0.0,55,15,--,--,vt
+1249,Kidnapping,151,0.2,0,0.0,199,168,--,--,vt
+1250,Manslaughter,86,0.1,0,0.0,75,69,--,--,vt
+1251,Money Laundering,"1,312",2.0,4,2.9,63,36,27,26,vt
+1252,Murder,489,0.8,4,2.9,285,276,110,129,vt
+1253,National Defense,237,0.4,0,0.0,38,24,--,--,vt
+1254,Obscenity/Other Sex Offenses,326,0.5,0,0.0,23,18,--,--,vt
+1255,Prison Offenses,455,0.7,0,0.0,14,12,--,--,vt
+1256,Robbery,"1,503",2.3,6,4.4,110,96,59,67,vt
+1257,Sexual Abuse,"1,395",2.2,2,1.5,213,180,--,--,vt
+1258,Stalking/Harassing,240,0.4,2,1.5,29,20,--,--,vt
+1259,Tax,446,0.7,0,0.0,15,12,--,--,vt
+1260,TOTAL,"64,124",100.0,340,100.0,52,24,65,41,co
+1261,Administration of Justice,647,1.0,4,1.2,16,10,5,0,co
+1262,Antitrust,18,0.0,0,0.0,6,6,--,--,co
+1263,Arson,106,0.2,1,0.3,58,57,--,--,co
+1264,Assault,852,1.3,14,4.1,71,47,73,46,co
+1265,Bribery/Corruption,366,0.6,2,0.6,21,14,--,--,co
+1266,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,co
+1267,Child Pornography,"1,408",2.2,2,0.6,115,97,--,--,co
+1268,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,co
+1269,Drug Possession,139,0.2,3,0.9,2,0,8,0,co
+1270,Drug Trafficking,"19,007",29.6,107,31.5,82,63,85,66,co
+1271,Environmental,160,0.2,0,0.0,3,0,--,--,co
+1272,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,co
+1273,Firearms,"8,832",13.8,74,21.8,49,40,56,49,co
+1274,Food and Drug,55,0.1,1,0.3,10,0,--,--,co
+1275,Forgery/Counter/Copyright,112,0.2,1,0.3,18,12,--,--,co
+1276,Fraud/Theft/Embezzlement,"5,205",8.1,20,5.9,22,12,44,24,co
+1277,Immigration,"19,226",30.0,29,8.5,12,8,19,14,co
+1278,Individual Rights,113,0.2,0,0.0,55,15,--,--,co
+1279,Kidnapping,151,0.2,0,0.0,199,168,--,--,co
+1280,Manslaughter,86,0.1,0,0.0,75,69,--,--,co
+1281,Money Laundering,"1,312",2.0,23,6.8,63,36,45,32,co
+1282,Murder,489,0.8,2,0.6,285,276,--,--,co
+1283,National Defense,237,0.4,3,0.9,38,24,27,12,co
+1284,Obscenity/Other Sex Offenses,326,0.5,0,0.0,23,18,--,--,co
+1285,Prison Offenses,455,0.7,3,0.9,14,12,14,18,co
+1286,Robbery,"1,503",2.3,23,6.8,110,96,118,100,co
+1287,Sexual Abuse,"1,395",2.2,6,1.8,213,180,242,210,co
+1288,Stalking/Harassing,240,0.4,4,1.2,29,20,25,23,co
+1289,Tax,446,0.7,4,1.2,15,12,4,0,co
+1290,TOTAL,"64,124",100.0,567,100.0,52,24,90,73,ne
+1291,Administration of Justice,647,1.0,4,0.7,16,10,44,12,ne
+1292,Antitrust,18,0.0,0,0.0,6,6,--,--,ne
+1293,Arson,106,0.2,0,0.0,58,57,--,--,ne
+1294,Assault,852,1.3,7,1.2,71,47,83,37,ne
+1295,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,ne
+1296,Burglary/Trespass,85,0.1,3,0.5,16,8,52,63,ne
+1297,Child Pornography,"1,408",2.2,39,6.9,115,97,113,108,ne
+1298,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ne
+1299,Drug Possession,139,0.2,0,0.0,2,0,--,--,ne
+1300,Drug Trafficking,"19,007",29.6,267,47.1,82,63,118,120,ne
+1301,Environmental,160,0.2,5,0.9,3,0,0,0,ne
+1302,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,ne
+1303,Firearms,"8,832",13.8,84,14.8,49,40,52,36,ne
+1304,Food and Drug,55,0.1,0,0.0,10,0,--,--,ne
+1305,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,ne
+1306,Fraud/Theft/Embezzlement,"5,205",8.1,31,5.5,22,12,16,6,ne
+1307,Immigration,"19,226",30.0,47,8.3,12,8,10,6,ne
+1308,Individual Rights,113,0.2,3,0.5,55,15,36,9,ne
+1309,Kidnapping,151,0.2,0,0.0,199,168,--,--,ne
+1310,Manslaughter,86,0.1,0,0.0,75,69,--,--,ne
+1311,Money Laundering,"1,312",2.0,8,1.4,63,36,77,72,ne
+1312,Murder,489,0.8,1,0.2,285,276,--,--,ne
+1313,National Defense,237,0.4,0,0.0,38,24,--,--,ne
+1314,Obscenity/Other Sex Offenses,326,0.5,4,0.7,23,18,13,12,ne
+1315,Prison Offenses,455,0.7,6,1.1,14,12,16,15,ne
+1316,Robbery,"1,503",2.3,20,3.5,110,96,97,91,ne
+1317,Sexual Abuse,"1,395",2.2,24,4.2,213,180,223,174,ne
+1318,Stalking/Harassing,240,0.4,6,1.1,29,20,21,18,ne
+1319,Tax,446,0.7,7,1.2,15,12,9,12,ne
+1320,TOTAL,"64,124",100.0,116,100.0,52,24,49,33,me
+1321,Administration of Justice,647,1.0,2,1.7,16,10,--,--,me
+1322,Antitrust,18,0.0,0,0.0,6,6,--,--,me
+1323,Arson,106,0.2,1,0.9,58,57,--,--,me
+1324,Assault,852,1.3,1,0.9,71,47,--,--,me
+1325,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,me
+1326,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,me
+1327,Child Pornography,"1,408",2.2,10,8.6,115,97,57,57,me
+1328,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,me
+1329,Drug Possession,139,0.2,0,0.0,2,0,--,--,me
+1330,Drug Trafficking,"19,007",29.6,44,37.9,82,63,56,45,me
+1331,Environmental,160,0.2,1,0.9,3,0,--,--,me
+1332,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,me
+1333,Firearms,"8,832",13.8,23,19.8,49,40,30,24,me
+1334,Food and Drug,55,0.1,0,0.0,10,0,--,--,me
+1335,Forgery/Counter/Copyright,112,0.2,1,0.9,18,12,--,--,me
+1336,Fraud/Theft/Embezzlement,"5,205",8.1,13,11.2,22,12,21,16,me
+1337,Immigration,"19,226",30.0,0,0.0,12,8,--,--,me
+1338,Individual Rights,113,0.2,0,0.0,55,15,--,--,me
+1339,Kidnapping,151,0.2,0,0.0,199,168,--,--,me
+1340,Manslaughter,86,0.1,0,0.0,75,69,--,--,me
+1341,Money Laundering,"1,312",2.0,2,1.7,63,36,--,--,me
+1342,Murder,489,0.8,0,0.0,285,276,--,--,me
+1343,National Defense,237,0.4,0,0.0,38,24,--,--,me
+1344,Obscenity/Other Sex Offenses,326,0.5,1,0.9,23,18,--,--,me
+1345,Prison Offenses,455,0.7,0,0.0,14,12,--,--,me
+1346,Robbery,"1,503",2.3,7,6.0,110,96,109,115,me
+1347,Sexual Abuse,"1,395",2.2,4,3.4,213,180,174,168,me
+1348,Stalking/Harassing,240,0.4,3,2.6,29,20,23,18,me
+1349,Tax,446,0.7,1,0.9,15,12,--,--,me
+1350,TOTAL,"64,124",100.0,781,100.0,52,24,93,65,ky
+1351,Administration of Justice,647,1.0,10,1.3,16,10,20,14,ky
+1352,Antitrust,18,0.0,2,0.3,6,6,--,--,ky
+1353,Arson,106,0.2,0,0.0,58,57,--,--,ky
+1354,Assault,852,1.3,7,0.9,71,47,91,60,ky
+1355,Bribery/Corruption,366,0.6,3,0.4,21,14,7,6,ky
+1356,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ky
+1357,Child Pornography,"1,408",2.2,15,1.9,115,97,137,121,ky
+1358,Commercialized Vice,84,0.1,14,1.8,21,12,12,10,ky
+1359,Drug Possession,139,0.2,3,0.4,2,0,0,0,ky
+1360,Drug Trafficking,"19,007",29.6,355,45.5,82,63,114,104,ky
+1361,Environmental,160,0.2,1,0.1,3,0,--,--,ky
+1362,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,ky
+1363,Firearms,"8,832",13.8,122,15.6,49,40,60,47,ky
+1364,Food and Drug,55,0.1,2,0.3,10,0,--,--,ky
+1365,Forgery/Counter/Copyright,112,0.2,1,0.1,18,12,--,--,ky
+1366,Fraud/Theft/Embezzlement,"5,205",8.1,72,9.2,22,12,20,13,ky
+1367,Immigration,"19,226",30.0,47,6.0,12,8,13,10,ky
+1368,Individual Rights,113,0.2,4,0.5,55,15,10,2,ky
+1369,Kidnapping,151,0.2,4,0.5,199,168,226,164,ky
+1370,Manslaughter,86,0.1,0,0.0,75,69,--,--,ky
+1371,Money Laundering,"1,312",2.0,38,4.9,63,36,103,74,ky
+1372,Murder,489,0.8,11,1.4,285,276,347,470,ky
+1373,National Defense,237,0.4,0,0.0,38,24,--,--,ky
+1374,Obscenity/Other Sex Offenses,326,0.5,5,0.6,23,18,33,24,ky
+1375,Prison Offenses,455,0.7,7,0.9,14,12,24,16,ky
+1376,Robbery,"1,503",2.3,16,2.0,110,96,127,96,ky
+1377,Sexual Abuse,"1,395",2.2,28,3.6,213,180,301,290,ky
+1378,Stalking/Harassing,240,0.4,5,0.6,29,20,33,15,ky
+1379,Tax,446,0.7,7,0.9,15,12,10,8,ky
+1380,TOTAL,"64,124",100.0,104,100.0,52,24,50,27,de
+1381,Administration of Justice,647,1.0,1,1.0,16,10,--,--,de
+1382,Antitrust,18,0.0,0,0.0,6,6,--,--,de
+1383,Arson,106,0.2,0,0.0,58,57,--,--,de
+1384,Assault,852,1.3,0,0.0,71,47,--,--,de
+1385,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,de
+1386,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,de
+1387,Child Pornography,"1,408",2.2,0,0.0,115,97,--,--,de
+1388,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,de
+1389,Drug Possession,139,0.2,0,0.0,2,0,--,--,de
+1390,Drug Trafficking,"19,007",29.6,30,28.8,82,63,49,44,de
+1391,Environmental,160,0.2,1,1.0,3,0,--,--,de
+1392,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,de
+1393,Firearms,"8,832",13.8,25,24.0,49,40,53,48,de
+1394,Food and Drug,55,0.1,0,0.0,10,0,--,--,de
+1395,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,de
+1396,Fraud/Theft/Embezzlement,"5,205",8.1,2,1.9,22,12,--,--,de
+1397,Immigration,"19,226",30.0,28,26.9,12,8,10,4,de
+1398,Individual Rights,113,0.2,1,1.0,55,15,--,--,de
+1399,Kidnapping,151,0.2,0,0.0,199,168,--,--,de
+1400,Manslaughter,86,0.1,0,0.0,75,69,--,--,de
+1401,Money Laundering,"1,312",2.0,2,1.9,63,36,--,--,de
+1402,Murder,489,0.8,3,2.9,285,276,279,188,de
+1403,National Defense,237,0.4,0,0.0,38,24,--,--,de
+1404,Obscenity/Other Sex Offenses,326,0.5,1,1.0,23,18,--,--,de
+1405,Prison Offenses,455,0.7,0,0.0,14,12,--,--,de
+1406,Robbery,"1,503",2.3,2,1.9,110,96,--,--,de
+1407,Sexual Abuse,"1,395",2.2,3,2.9,213,180,160,120,de
+1408,Stalking/Harassing,240,0.4,0,0.0,29,20,--,--,de
+1409,Tax,446,0.7,5,4.8,15,12,7,6,de
+1410,TOTAL,"64,124",100.0,648,100.0,52,24,52,30,wa
+1411,Administration of Justice,647,1.0,8,1.2,16,10,9,3,wa
+1412,Antitrust,18,0.0,0,0.0,6,6,--,--,wa
+1413,Arson,106,0.2,3,0.5,58,57,44,60,wa
+1414,Assault,852,1.3,14,2.2,71,47,54,36,wa
+1415,Bribery/Corruption,366,0.6,5,0.8,21,14,14,18,wa
+1416,Burglary/Trespass,85,0.1,2,0.3,16,8,--,--,wa
+1417,Child Pornography,"1,408",2.2,18,2.8,115,97,95,78,wa
+1418,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,wa
+1419,Drug Possession,139,0.2,4,0.6,2,0,4,0,wa
+1420,Drug Trafficking,"19,007",29.6,240,37.0,82,63,75,65,wa
+1421,Environmental,160,0.2,5,0.8,3,0,10,14,wa
+1422,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,wa
+1423,Firearms,"8,832",13.8,86,13.3,49,40,35,26,wa
+1424,Food and Drug,55,0.1,0,0.0,10,0,--,--,wa
+1425,Forgery/Counter/Copyright,112,0.2,5,0.8,18,12,4,5,wa
+1426,Fraud/Theft/Embezzlement,"5,205",8.1,71,11.0,22,12,15,2,wa
+1427,Immigration,"19,226",30.0,27,4.2,12,8,12,8,wa
+1428,Individual Rights,113,0.2,1,0.2,55,15,--,--,wa
+1429,Kidnapping,151,0.2,0,0.0,199,168,--,--,wa
+1430,Manslaughter,86,0.1,2,0.3,75,69,--,--,wa
+1431,Money Laundering,"1,312",2.0,17,2.6,63,36,58,36,wa
+1432,Murder,489,0.8,3,0.5,285,276,381,470,wa
+1433,National Defense,237,0.4,1,0.2,38,24,--,--,wa
+1434,Obscenity/Other Sex Offenses,326,0.5,6,0.9,23,18,15,10,wa
+1435,Prison Offenses,455,0.7,4,0.6,14,12,13,12,wa
+1436,Robbery,"1,503",2.3,6,0.9,110,96,113,56,wa
+1437,Sexual Abuse,"1,395",2.2,25,3.9,213,180,202,216,wa
+1438,Stalking/Harassing,240,0.4,8,1.2,29,20,34,30,wa
+1439,Tax,446,0.7,6,0.9,15,12,28,15,wa
+1440,TOTAL,"64,124",100.0,477,100.0,52,24,52,36,ma
+1441,Administration of Justice,647,1.0,2,0.4,16,10,--,--,ma
+1442,Antitrust,18,0.0,0,0.0,6,6,--,--,ma
+1443,Arson,106,0.2,0,0.0,58,57,--,--,ma
+1444,Assault,852,1.3,8,1.7,71,47,107,115,ma
+1445,Bribery/Corruption,366,0.6,9,1.9,21,14,10,9,ma
+1446,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,ma
+1447,Child Pornography,"1,408",2.2,21,4.4,115,97,89,87,ma
+1448,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ma
+1449,Drug Possession,139,0.2,0,0.0,2,0,--,--,ma
+1450,Drug Trafficking,"19,007",29.6,181,37.9,82,63,54,48,ma
+1451,Environmental,160,0.2,0,0.0,3,0,--,--,ma
+1452,Extortion/Racketeering,130,0.2,10,2.1,32,24,7,1,ma
+1453,Firearms,"8,832",13.8,34,7.1,49,40,44,41,ma
+1454,Food and Drug,55,0.1,3,0.6,10,0,24,12,ma
+1455,Forgery/Counter/Copyright,112,0.2,1,0.2,18,12,--,--,ma
+1456,Fraud/Theft/Embezzlement,"5,205",8.1,89,18.7,22,12,26,20,ma
+1457,Immigration,"19,226",30.0,28,5.9,12,8,13,12,ma
+1458,Individual Rights,113,0.2,1,0.2,55,15,--,--,ma
+1459,Kidnapping,151,0.2,6,1.3,199,168,236,199,ma
+1460,Manslaughter,86,0.1,0,0.0,75,69,--,--,ma
+1461,Money Laundering,"1,312",2.0,28,5.9,63,36,44,44,ma
+1462,Murder,489,0.8,4,0.8,285,276,233,171,ma
+1463,National Defense,237,0.4,1,0.2,38,24,--,--,ma
+1464,Obscenity/Other Sex Offenses,326,0.5,0,0.0,23,18,--,--,ma
+1465,Prison Offenses,455,0.7,0,0.0,14,12,--,--,ma
+1466,Robbery,"1,503",2.3,20,4.2,110,96,69,62,ma
+1467,Sexual Abuse,"1,395",2.2,10,2.1,213,180,263,234,ma
+1468,Stalking/Harassing,240,0.4,8,1.7,29,20,21,14,ma
+1469,Tax,446,0.7,10,2.1,15,12,10,8,ma
+1470,TOTAL,"64,124",100.0,138,100.0,52,24,62,45,wy
+1471,Administration of Justice,647,1.0,2,1.4,16,10,--,--,wy
+1472,Antitrust,18,0.0,0,0.0,6,6,--,--,wy
+1473,Arson,106,0.2,1,0.7,58,57,--,--,wy
+1474,Assault,852,1.3,14,10.1,71,47,39,32,wy
+1475,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,wy
+1476,Burglary/Trespass,85,0.1,0,0.0,16,8,--,--,wy
+1477,Child Pornography,"1,408",2.2,11,8.0,115,97,87,120,wy
+1478,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,wy
+1479,Drug Possession,139,0.2,0,0.0,2,0,--,--,wy
+1480,Drug Trafficking,"19,007",29.6,46,33.3,82,63,83,71,wy
+1481,Environmental,160,0.2,2,1.4,3,0,--,--,wy
+1482,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,wy
+1483,Firearms,"8,832",13.8,30,21.7,49,40,40,36,wy
+1484,Food and Drug,55,0.1,0,0.0,10,0,--,--,wy
+1485,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,wy
+1486,Fraud/Theft/Embezzlement,"5,205",8.1,6,4.3,22,12,21,20,wy
+1487,Immigration,"19,226",30.0,4,2.9,12,8,6,5,wy
+1488,Individual Rights,113,0.2,1,0.7,55,15,--,--,wy
+1489,Kidnapping,151,0.2,0,0.0,199,168,--,--,wy
+1490,Manslaughter,86,0.1,0,0.0,75,69,--,--,wy
+1491,Money Laundering,"1,312",2.0,0,0.0,63,36,--,--,wy
+1492,Murder,489,0.8,0,0.0,285,276,--,--,wy
+1493,National Defense,237,0.4,0,0.0,38,24,--,--,wy
+1494,Obscenity/Other Sex Offenses,326,0.5,10,7.2,23,18,18,17,wy
+1495,Prison Offenses,455,0.7,1,0.7,14,12,--,--,wy
+1496,Robbery,"1,503",2.3,1,0.7,110,96,--,--,wy
+1497,Sexual Abuse,"1,395",2.2,9,6.5,213,180,170,125,wy
+1498,Stalking/Harassing,240,0.4,0,0.0,29,20,--,--,wy
+1499,Tax,446,0.7,0,0.0,15,12,--,--,wy

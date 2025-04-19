@@ -1,31 +1,31 @@
-,TYPE OF CRIME,National N,National %,State N,State %
-0,TOTAL,"64,124",100.0,355,100.0
-1,Administration of Justice,647,1.0,1,0.3
-2,Antitrust,18,0.0,0,0.0
-3,Arson,106,0.2,0,0.0
-4,Assault,852,1.3,0,0.0
-5,Bribery/Corruption,366,0.6,0,0.0
-6,Burglary/Trespass,85,0.1,1,0.3
-7,Child Pornography,"1,408",2.2,7,2.0
-8,Commercialized Vice,84,0.1,0,0.0
-9,Drug Possession,139,0.2,0,0.0
-10,Drug Trafficking,"19,007",29.6,168,47.3
-11,Environmental,160,0.2,1,0.3
-12,Extortion/Racketeering,130,0.2,0,0.0
-13,Firearms,"8,832",13.8,61,17.2
-14,Food and Drug,55,0.1,0,0.0
-15,Forgery/Counter/Copyright,112,0.2,0,0.0
-16,Fraud/Theft/Embezzlement,"5,205",8.1,53,14.9
-17,Immigration,"19,226",30.0,8,2.3
-18,Individual Rights,113,0.2,0,0.0
-19,Kidnapping,151,0.2,0,0.0
-20,Manslaughter,86,0.1,0,0.0
-21,Money Laundering,"1,312",2.0,4,1.1
-22,Murder,489,0.8,9,2.5
-23,National Defense,237,0.4,0,0.0
-24,Obscenity/Other Sex Offenses,326,0.5,1,0.3
-25,Prison Offenses,455,0.7,2,0.6
-26,Robbery,"1,503",2.3,16,4.5
-27,Sexual Abuse,"1,395",2.2,9,2.5
-28,Stalking/Harassing,240,0.4,0,0.0
-29,Tax,446,0.7,14,3.9
+,TYPE OF CRIME,National N,National %,State N,State %,National Mean Months,National Median Months,Mean Months,Median Months,State
+0,TOTAL,"64,124",100.0,355,100.0,52,24,52,36,ct
+1,Administration of Justice,647,1.0,1,0.3,16,10,--,--,ct
+2,Antitrust,18,0.0,0,0.0,6,6,--,--,ct
+3,Arson,106,0.2,0,0.0,58,57,--,--,ct
+4,Assault,852,1.3,0,0.0,71,47,--,--,ct
+5,Bribery/Corruption,366,0.6,0,0.0,21,14,--,--,ct
+6,Burglary/Trespass,85,0.1,1,0.3,16,8,--,--,ct
+7,Child Pornography,"1,408",2.2,7,2.0,115,97,138,121,ct
+8,Commercialized Vice,84,0.1,0,0.0,21,12,--,--,ct
+9,Drug Possession,139,0.2,0,0.0,2,0,--,--,ct
+10,Drug Trafficking,"19,007",29.6,168,47.3,82,63,48,38,ct
+11,Environmental,160,0.2,1,0.3,3,0,--,--,ct
+12,Extortion/Racketeering,130,0.2,0,0.0,32,24,--,--,ct
+13,Firearms,"8,832",13.8,61,17.2,49,40,45,46,ct
+14,Food and Drug,55,0.1,0,0.0,10,0,--,--,ct
+15,Forgery/Counter/Copyright,112,0.2,0,0.0,18,12,--,--,ct
+16,Fraud/Theft/Embezzlement,"5,205",8.1,53,14.9,22,12,21,12,ct
+17,Immigration,"19,226",30.0,8,2.3,12,8,12,8,ct
+18,Individual Rights,113,0.2,0,0.0,55,15,--,--,ct
+19,Kidnapping,151,0.2,0,0.0,199,168,--,--,ct
+20,Manslaughter,86,0.1,0,0.0,75,69,--,--,ct
+21,Money Laundering,"1,312",2.0,4,1.1,63,36,42,18,ct
+22,Murder,489,0.8,9,2.5,285,276,184,168,ct
+23,National Defense,237,0.4,0,0.0,38,24,--,--,ct
+24,Obscenity/Other Sex Offenses,326,0.5,1,0.3,23,18,--,--,ct
+25,Prison Offenses,455,0.7,2,0.6,14,12,--,--,ct
+26,Robbery,"1,503",2.3,16,4.5,110,96,105,96,ct
+27,Sexual Abuse,"1,395",2.2,9,2.5,213,180,214,235,ct
+28,Stalking/Harassing,240,0.4,0,0.0,29,20,--,--,ct
+29,Tax,446,0.7,14,3.9,15,12,9,8,ct
