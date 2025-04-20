@@ -53,7 +53,7 @@ for pdf in os.listdir("raw_data/State_pdf"):
     final.rename(columns={"National N_x": "National N", "State N_x": "State N"}, inplace=True)
     # add state colunm and values
     final["State"] = state_name
-    final.to_csv(f"raw_data/Formated_state_data/{state_name}.csv")
+    final.to_csv(f"raw_data/Formatted_state_data/{state_name}.csv")
     all_dfs.append(final)
 # Create the combined csv with all the data 
 combined_data = pd.concat(all_dfs, ignore_index=True)
@@ -64,12 +64,13 @@ def reduce_msu():
     df = pd.read_csv('raw_data/msu-state-data.csv', low_memory=False)
     print(df.head())
 
-#   desired columns = 'year', 'st', 'stateno', 'state', 'state_fips', 'state_icpsr', 'poptotal', 'popdensity',
-#                     'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
-#                     'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages' 
-#                     'exp_education', 'democrat', 'republican', 'med_spend_total', 'rviol', 'prison_blkrt',
+# desired columns = 'year', 'st', 'stateno', 'state', 'private.pop', 'sumcontributions', 'poptotal', 
+#                   'popdensity', 'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 
+#                   'pctpacific', 'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 
+#                   'exp_salaries_wages', 'exp_education', 'democrat', 'republican', 'med_spend_total', 
+#                   'rviol', 'prison_blkrt',
     # All the possible columns we may be interested in using for our data visualizations
-    df = df[['year', 'st', 'stateno', 'state', 'state_fips', 'state_icpsr', 'poptotal', 'popdensity',
+    df = df[['year', 'st', 'stateno', 'state', 'private.pop', 'sumcontributions', 'poptotal', 'popdensity',
              'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
              'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
              'exp_education', 'democrat', 'republican', 'med_spend_total', 'rviol', 'prison_blkrt',

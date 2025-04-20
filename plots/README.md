@@ -6,4 +6,4 @@
 
 `sentence_length_violent_crime.png` This relates to our third research question, **do areas with harsher sentence length impact crime rates?** The 2 maps side by side should make it easy to draw a correlation between the sentence lengths and crime rates if one is present.  
 
-`education_spending_incarceration.png` This relates to our fourth research question, **do incarceration rates correlate with access to public services (health care, education) by state?** The proportional area chart should clearly show whether or not there is a correlation between incarceration rates and education spending by having such a large and noticable visual. It is also effective because it tells the associated value with each square.
+`private_pop_contributions.png` This relates to our fourth research question, **are states incentivised by private prisons to put more individuals into private prisons?** This questions should be interesting, and the graph should make it possible to see a correlation if present. The change in sizes will help bring attention to any patterns.
