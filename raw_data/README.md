@@ -8,4 +8,4 @@
 
 `p-male-female-race.csv` is a dataset for the total number of sentenced people from 2012-2022 and differentiates based on gender AND race
 
-The pdfs in this folder are going to be used to create a dataset of federal crime statistics and sentencing lengths
+`State_pdf` The pdfs in this folder are going to be used to create a dataset of federal crime statistics and sentencing lengths
