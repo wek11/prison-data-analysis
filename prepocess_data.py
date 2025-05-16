@@ -15,6 +15,10 @@ logging.getLogger("pdfminer").setLevel(logging.ERROR)
 
 
 def reduce_pdfs():
+    """
+    Retrieves all desired tables from all 50 states pngs
+    Returns one full csv with all the federal statistics
+    """
     all_dfs = []
     for pdf in os.listdir("raw_data/State_pdf"):
         state_name = pdf[0:2]
@@ -58,7 +62,17 @@ def reduce_pdfs():
     combined_data.to_csv("data_organized/federal-stats.csv")
 
 
+def add_state_geometry(df):
+    """
+    Takes a dataframe and adds all the state geometry
+    Will do all 50 states not just desired states
+    """
+    
+
 def reduce_msu():
+    """
+    Reduces the MSU state data
+    """
     df = pd.read_csv('raw_data/msu-state-data.csv', low_memory=False)
     print(df.head())
 

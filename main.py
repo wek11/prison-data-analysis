@@ -37,7 +37,7 @@ states = gpd.read_file("cb_2018_us_state_500k/")
 states = states[~states.STATEFP.isin(["72", "69", "60", "66", "78"])]
 states = states.to_crs("ESRI:102003")
 states = adjust_maps(states)
-print(states.head())
+print(states["NAME"])
 states.plot()
 plt.axis("off")
 plt.savefig("usa.png")
