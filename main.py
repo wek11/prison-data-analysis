@@ -8,42 +8,48 @@ import pandas as pd
 import geopandas as gpd
 import matplotlib.pyplot as plt
 import seaborn as sns
-#from prepocess_data import reduce_msu
-
-# combine_pmf()
-#reduce_msu()
+import preprocess_data as prep
+from mpl_toolkits.axes_grid1 import make_axes_locatable
 
 
-def translate_geometries(df, x, y, scale, rotate):
-    df.loc[:, "geometry"] = df.geometry.translate(yoff=y, xoff=x)
-    center = df.dissolve().centroid.iloc[0]
-    df.loc[:, "geometry"] = df.geometry.scale(xfact=scale, yfact=scale, origin=center)
-    df.loc[:, "geometry"] = df.geometry.rotate(rotate, origin=center)
-    return df
+def us_sentence_length():
+    pass
 
 
-def adjust_maps(df):
-    df_main_land = df[~df.STATEFP.isin(["02", "15"])]
-    df_alaska = df[df.STATEFP == "02"]
-    df_hawaii = df[df.STATEFP == "15"]
+def pol_beliefs_sentence():
+    '''
+    Create a plot to correlate poltiical beliefs with sentence length
+    democrat: percentage of identifiers in the state that are democrat
+    '''
+    msu = gpd.read_file('data_organized/msu-geo.shp')
+    fig, ax = plt.subplots(figsize=(10, 8))
+    federal = pd.read_csv('data_organized/federal-stats.csv')
+    federal = federal[federal['TYPE OF CRIME'] == 'TOTAL']
 
-    df_alaska = translate_geometries(df_alaska, 1300000, -4900000, 0.5, 32)
-    df_hawaii = translate_geometries(df_hawaii, 5400000, -1500000, 1, 24)
+    divider = make_axes_locatable(ax)
+    cax = divider.append_axes("top", size="5%", pad=0.1)
 
-    return pd.concat([df_main_land, df_alaska, df_hawaii])
-
-print("Start")
-states = gpd.read_file("cb_2018_us_state_500k/")
-states = states[~states.STATEFP.isin(["72", "69", "60", "66", "78"])]
-states = states.to_crs("ESRI:102003")
-states = adjust_maps(states)
-print(states["NAME"])
-states.plot()
-plt.axis("off")
-plt.savefig("usa.png")
-
-
+    msu[msu['year'] == 2010].plot(column='democrat', cmap='Blues', legend=True, axes=None, ax=ax, cax=cax)
+    plt.title('Democrat Percentage in 2010')
+    plt.tick_params(axis='both',         
+                    which='both',    
+                    bottom=False,     
+                    top=False,
+                    left=False,
+                    right=False,
+                    labelleft=False,      
+                    labelbottom=False) 
+    msu.boundary.plot(ax=ax, linewidth=1)
 
 
-print("HECKIGN DOINE")
+    plt.savefig('plots/democrat_map.png')
+    plt.close()
+
+
+def main():
+    pol_beliefs_sentence()
+
+
+if __name__ == '__main__':
+    main()
 
