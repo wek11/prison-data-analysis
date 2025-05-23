@@ -44,15 +44,16 @@ def pol_beliefs_sentence():
     democrat: percentage of identifiers in the state that are democrat
     '''
     msu = gpd.read_file('data_organized/msu-geo.shp')
-    fig, ax = plt.subplots(figsize=(10, 8))
+    fig, ax = plt.subplots(1, figsize=(12, 12))
     federal = pd.read_csv('data_organized/federal-stats.csv')
     federal = federal[federal['TYPE OF CRIME'] == 'TOTAL']
 
     divider = make_axes_locatable(ax)
-    cax = divider.append_axes("top", size="5%", pad=0.1)
+    cax = divider.append_axes("right", size="10%", pad=0.1)
 
-    msu[msu['year'] == 2010].plot(column='democrat', cmap='Blues', legend=True, axes=None, ax=ax, cax=cax)
+    msu[msu['year'] == 2010].plot(column='democrat', cmap='Blues', legend=True, ax=ax, cax=cax)
     plt.title('Democrat Percentage in 2010')
+    '''
     plt.tick_params(axis='both',         
                     which='both',    
                     bottom=False,     
@@ -62,6 +63,7 @@ def pol_beliefs_sentence():
                     labelleft=False,      
                     labelbottom=False) 
     msu.boundary.plot(ax=ax, linewidth=1)
+    '''
 
 
     plt.savefig('plots/democrat_map.png')
