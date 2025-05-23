@@ -12,7 +12,29 @@ import preprocess_data as prep
 from mpl_toolkits.axes_grid1 import make_axes_locatable
 
 
+def prison_poputlation():
+    """
+    Creates plots that convey basic information about the total prison population
+    like race and gender
+    """
+    male_female_race = pd.read_csv("data_organized/p-male-female-race.csv")
+    # masks
+    year = male_female_race["year"] == 2022
+
+    # plot for gender
+    only_gender = male_female_race[year].loc[:, ["male", "female"]]
+    only_gender["male"] = only_gender["male"].str.replace(",", "").astype(int)
+    only_gender["female"] = only_gender["female"].str.replace(",", "").astype(int)
+    plt.pie(only_gender.iloc[0], labels=only_gender.columns)
+    plt.title("Prison Gender Population")
+    plt.savefig('plots/male_vs_female.png')
+
+
 def us_sentence_length():
+    """
+    Creates a plot meant to correlate a states avg sentece length with other factors
+    like avg yearly income and federal prison spending
+    """
     pass
 
 
@@ -47,7 +69,9 @@ def pol_beliefs_sentence():
 
 
 def main():
-    pol_beliefs_sentence()
+    # pol_beliefs_sentence()
+    prison_poputlation()
+    print("Finished")
 
 
 if __name__ == '__main__':
