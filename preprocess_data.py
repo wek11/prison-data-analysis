@@ -101,12 +101,10 @@ def add_geometries(df):
     Adds geometries to a given dataframe corresponding to the state column
     '''
     us_plot = create_us_plot()
-    df['geometry'] = ''
-    geo_index = df.columns.get_loc('geometry')
-    for i in range(len(df['st'])):
-        mask = us_plot['state'] == df.iloc[i, df.columns.get_loc('st')]
-        df.iloc[i, geo_index] = us_plot[mask]['geometry'].item()
-    return df
+    df['state'] = df['state'].str.upper()
+    us_plot = us_plot[['state', 'geometry']]
+    df = pd.merge(df, us_plot, on='state', how='left')
+    return gpd.GeoDataFrame(df, geometry='geometry', crs="ESRI:102003")
 
 
 def translate_geometries(df, x, y, scale, rotate):

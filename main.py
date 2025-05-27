@@ -69,38 +69,74 @@ def us_sentence_length():
     df = df.loc[df["TYPE OF CRIME"] == "TOTAL", ["Mean Months", "state"]]
     print(df)
     print(len(df))
-    
 
 
-def pol_beliefs_sentence():
+def pol_map(fig, ax, party='democrat'):
+    '''
+    Create a map of the US showing the percentage of democrat identifiers in each state
+    party: 'democrat' or 'republican'
+    '''
+    color = 'Blues' if party == 'democrat' else 'Reds'
+    msu = gpd.read_file('data_organized/msu-geo.shp')
+    msu = msu[msu['year'] == 2010]
+    msu.plot(column=party, cmap=color, legend=False, ax=ax)
+
+    # Add state borders
+    msu.boundary.plot(ax=ax, linewidth=1, color='black')
+
+    # Create colorbar with the same height as the plot
+    divider = make_axes_locatable(ax)
+    cax = divider.append_axes("right", size="7%", pad=.5)
+    sm = plt.cm.ScalarMappable(cmap=color, norm=plt.Normalize(vmin=0, vmax=1))
+    sm._A = []
+    cbar = fig.colorbar(sm, cax=cax)
+
+    # Titles and labels
+    cbar.set_label('Democrat Percentage', loc='center', fontsize=12)
+    ax.set_title('Democrat Percentage in 2010', loc='center', fontsize=20)
+    ax.set_axis_off()
+
+
+def sentence_map(fig, ax, color='Blues'):
+    '''
+    Create a map of the US showing the average sentence length in months
+    '''
+    federal = pd.read_csv('data_organized/federal-stats.csv')
+    federal = federal[federal['TYPE OF CRIME'] == 'TOTAL']
+
+    # Convert 'Mean Months' to numeric because pandas reads it as a string for some reason
+    federal['Mean Months'] = pd.to_numeric(federal['Mean Months'], errors='coerce')
+
+    federal = prep.add_geometries(federal)
+    federal.plot(column='Mean Months', ax=ax, cmap=color, legend=False)
+
+    # Add state borders
+    federal.boundary.plot(ax=ax, linewidth=1, color='black')
+
+    # Add colorbar for sentence length
+    divider = make_axes_locatable(ax)
+    cax = divider.append_axes("right", size="7%", pad=.5)
+    sm = plt.cm.ScalarMappable(cmap=color, norm=plt.Normalize(
+        vmin=federal['Mean Months'].min(), vmax=federal['Mean Months'].max()))
+    sm._A = []
+    cbar = fig.colorbar(sm, cax=cax)
+
+    # Titles and labels
+    cbar.set_label('Average Sentence Length (Months)', loc='center', fontsize=12)
+    ax.set_title('Average Sentence Length by State', loc='center', fontsize=20)
+    ax.set_axis_off()
+
+
+def pol_beliefs_sentence(party='democrat', color='Greys'):
     '''
     Create a plot to correlate poltiical beliefs with sentence length
     democrat: percentage of identifiers in the state that are democrat
     '''
-    msu = gpd.read_file('data_organized/msu-geo.shp')
-    fig, ax = plt.subplots(1, figsize=(12, 12))
-    federal = pd.read_csv('data_organized/federal-stats.csv')
-    federal = federal[federal['TYPE OF CRIME'] == 'TOTAL']
+    fig, (ax1, ax2) = plt.subplots(2, figsize=(16, 16))
+    pol_map(fig, ax1, party=party)
+    sentence_map(fig, ax2, color=color)
 
-    divider = make_axes_locatable(ax)
-    cax = divider.append_axes("right", size="10%", pad=0.1)
-
-    msu[msu['year'] == 2010].plot(column='democrat', cmap='Blues', legend=True, ax=ax, cax=cax)
-    plt.title('Democrat Percentage in 2010')
-    '''
-    plt.tick_params(axis='both',         
-                    which='both',    
-                    bottom=False,     
-                    top=False,
-                    left=False,
-                    right=False,
-                    labelleft=False,      
-                    labelbottom=False) 
-    msu.boundary.plot(ax=ax, linewidth=1)
-    '''
-
-
-    plt.savefig('plots/democrat_map.png')
+    plt.savefig(f'plots/{party}_sentence.png')
     plt.close()
 
 
