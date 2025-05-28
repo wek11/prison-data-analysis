@@ -396,7 +396,7 @@ def sentence_violent_crimes():
 
     # df['Mean Months'] = pd.to_numeric(df['Mean Months'], errors='coerce')
     df = prep.add_geometries(df)
-    map_with_colorbar(fig, ax2, df, 'Mean Months', title='Average Sentence Length by State',
+    map_with_colorbar(fig, ax2, df, 'Mean Months', title='Average Violent Crime Sentence Length by State',
                       cbar_label='Average Sentence Length (Months)', cmap='OrRd')
 
     plt.savefig('plots/sentence_violent_crimes.png')
