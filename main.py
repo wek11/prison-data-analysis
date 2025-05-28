@@ -368,11 +368,35 @@ def sentence_violent_crimes():
                       cbar_label='Violent Crime Rate (per 100k people)', cmap='BuPu')
 
     # Create the second plot for average sentence length
+    # don't just do avg months, do avg of violent crimes 
+    # Assualt, Kidnapping, Manslaughter, Murder, Robbery, Sexual Abuse, Stalking/Harassing
     federal = pd.read_csv('data_organized/federal-stats.csv')
-    federal = federal[federal['TYPE OF CRIME'] == 'TOTAL']
-    federal['Mean Months'] = pd.to_numeric(federal['Mean Months'], errors='coerce')
-    federal = prep.add_geometries(federal)
-    map_with_colorbar(fig, ax2, federal, 'Mean Months', title='Average Sentence Length by State',
+    # all the masks
+    assualt = federal['TYPE OF CRIME'] == 'Assault'
+    kidnapping = federal['TYPE OF CRIME'] == 'Kidnapping'
+    manslaughter = federal['TYPE OF CRIME'] == 'Manslaughter'
+    murder = federal['TYPE OF CRIME'] == 'Murder'
+    robbery = federal['TYPE OF CRIME'] == 'Robbery'
+    abuse = (federal['TYPE OF CRIME'] == 'Obscenity/Other Sex Offenses') | \
+            (federal['TYPE OF CRIME'] == 'Sexual Abuse')
+    stalk = federal['TYPE OF CRIME'] == 'Stalking/Harassing'
+    federal = federal[assualt | kidnapping | manslaughter | murder | robbery | abuse | stalk]
+
+    # calculate new totals / mean 
+    federal["State N"] = federal["State N"].str.replace(",", "").astype(int)
+    federal["Mean Months"] = federal["Mean Months"].str.replace("--", "0").astype(int)
+    df = pd.DataFrame()
+    df["total"] = federal.groupby("state")["State N"].sum()
+    # add weight to setences by number of people
+    federal["weighted months"] = federal["State N"] * federal["Mean Months"]
+
+    df["total months"] = federal.groupby("state")["weighted months"].sum()
+    df["Mean Months"] = df["total months"] / df["total"]
+    df = df.reset_index()
+
+    # df['Mean Months'] = pd.to_numeric(df['Mean Months'], errors='coerce')
+    df = prep.add_geometries(df)
+    map_with_colorbar(fig, ax2, df, 'Mean Months', title='Average Sentence Length by State',
                       cbar_label='Average Sentence Length (Months)', cmap='OrRd')
 
     plt.savefig('plots/sentence_violent_crimes.png')
@@ -381,9 +405,9 @@ def sentence_violent_crimes():
 def main():
     # pol_beliefs_sentence()
     # prison_population()
-    us_sentence_length()
+    # us_sentence_length()
     # private_contributions()
-    # sentence_violent_crimes()
+    sentence_violent_crimes()
     print("Finished")
 
 
