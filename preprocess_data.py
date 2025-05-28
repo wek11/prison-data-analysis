@@ -64,6 +64,14 @@ def reduce_pdfs():
     combined_data = pd.concat(all_dfs, ignore_index=True)
     combined_data.to_csv("data_organized/federal-stats.csv")
 
+    # creating the same csv but taking away immigration so it will stop skewing the data    NAW
+    # N mean months
+    # N median
+    # N total
+    # state mean 
+    # state median
+    combined_data
+
 
 def reduce_msu():
     '''
@@ -71,7 +79,7 @@ def reduce_msu():
     '''
     df = pd.read_csv('raw_data/msu-state-data.csv', low_memory=False)
     print(df.head())
-
+    # pg 23
     df = df[['year', 'st', 'stateno', 'state', 'private.pop', 'sumcontributions', 'poptotal', 'popdensity',
              'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
              'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 

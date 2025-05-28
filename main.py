@@ -64,12 +64,44 @@ def us_sentence_length():
     like avg yearly income and federal prison spending
     """
     # Main issue with AVG months that must be disccused
-    # WE can use the total [state] mean months BUT this can be a bit of a confounding variable (actually maybe not idk)
-    df = pd.read_csv("data_organized/federal-stats.csv")
-    df = df.loc[df["TYPE OF CRIME"] == "TOTAL", ["Mean Months", "state"]]
-    print(df)
-    print(len(df))
+    # WE can use the total [state] mean months BUT this can be a bit of a confounding variable
+    sentencing = pd.read_csv("data_organized/federal-stats.csv")
+    msu = pd.read_csv('data_organized/msu-geo.shp')
+    """
+    # take out immigration so the data is less skewed
+    immigration = df.loc[df["TYPE OF CRIME"] == "Immigration", :]
+    df = df.loc[(df["TYPE OF CRIME"] != "Immigration") & (df["TYPE OF CRIME"] != "TOTAL"), :]
 
+    df["State N"] = df["State N"].fillna(0)
+    df["State N"] = df["State N"].astype(str).str.replace(",", "")
+    df["State N"] = pd.to_numeric(df['State N'])
+
+    # state totals
+    new_state_totals = df.groupby("state")["State N"].sum()
+    print(new_state_totals)
+    # mean total 
+    mean_total = 
+    """
+
+    sentencing = sentencing.loc[df["TYPE OF CRIME"] == "TOTAL", ["Mean Months", "state"]]
+    # raise to upper case for plotly
+    sentencing['state'] = sentencing['state'].str.upper()
+    sentencing["Mean Months"] = sentencing["Mean Months"].astype(int)
+
+    fig = px.scatter_geo(sentencing,
+                         locations='state',                # State abbreviations (e.g., 'IA', 'TX', etc.)
+                         locationmode='USA-states',        # Tells Plotly we're using US state codes
+                         scope='usa',                      # Limits map to USA
+                         size='Mean Months',               # Bubble size
+                         hover_name='state',               # What shows up on hover
+                         projection='albers usa',          # Best for USA maps
+                         title='Average Prison Sentence Length (Months) by State',
+                         size_max=80,
+                         text='Mean Months'
+                         )
+
+    fig.show()
+    
 
 def map_with_colorbar(fig, ax, data, column, vmin=None, vmax=None, cmap='Greys', title='', cbar_label=''):
     '''
