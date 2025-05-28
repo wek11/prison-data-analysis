@@ -76,6 +76,7 @@ def reduce_msu():
              'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
              'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
              'exp_education', 'democrat', 'republican', 'med_spend_total', 'rviol', 'prison_blkrt',
+             'hincomemed'
              ]]
 
     df = df[df['year'] >= 2000]
@@ -96,14 +97,18 @@ def geo_msu():
     geomsu.to_file('./data_organized/msu-geo.shp')
 
 
-def add_geometries(df):
+def add_geometries(df, col='state', index=False):
     '''
     Adds geometries to a given dataframe corresponding to the state column
     '''
     us_plot = create_us_plot()
-    df['state'] = df['state'].str.upper()
     us_plot = us_plot[['state', 'geometry']]
-    df = pd.merge(df, us_plot, on='state', how='left')
+    if not index:
+        df[col] = df[col].str.upper()
+        df = pd.merge(df, us_plot, left_on=col, right_on='state', how='left')
+    else:
+        df = pd.merge(df, us_plot, left_on=df.index, right_on='state', how='left')
+    
     return gpd.GeoDataFrame(df, geometry='geometry', crs="ESRI:102003")
 
 

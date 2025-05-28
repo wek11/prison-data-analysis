@@ -71,33 +71,46 @@ def us_sentence_length():
     print(len(df))
 
 
+def map_with_colorbar(fig, ax, data, column, vmin=None, vmax=None, cmap='Greys', title='', cbar_label=''):
+    '''
+    
+    '''
+    if vmin is None:
+        vmin = data[column].min()
+        vmax = data[column].max()
+
+    data.plot(column=column, cmap=cmap, legend=False, ax=ax)
+
+    # Add state borders
+    data.boundary.plot(ax=ax, linewidth=1, color='black')
+
+    # Create colorbar with the same height as the plot
+    divider = make_axes_locatable(ax)
+    cax = divider.append_axes("right", size="7%", pad=.5)
+    sm = plt.cm.ScalarMappable(cmap=cmap, norm=plt.Normalize(vmin=vmin, vmax=vmax))
+    sm._A = []
+    cbar = fig.colorbar(sm, cax=cax)
+
+    # Titles and labels
+    cbar.set_label(cbar_label, loc='center', fontsize=12)
+    ax.set_title(title, loc='center', fontsize=20)
+    ax.set_axis_off()
+
+
 def pol_map(fig, ax, party='democrat'):
     '''
     Create a map of the US showing the percentage of democrat identifiers in each state
     party: 'democrat' or 'republican'
     '''
-    color = 'Blues' if party == 'democrat' else 'Reds'
+    cmap = 'Blues' if party == 'democrat' else 'Reds'
     msu = gpd.read_file('data_organized/msu-geo.shp')
     msu = msu[msu['year'] == 2010]
-    msu.plot(column=party, cmap=color, legend=False, ax=ax)
-
-    # Add state borders
-    msu.boundary.plot(ax=ax, linewidth=1, color='black')
-
-    # Create colorbar with the same height as the plot
-    divider = make_axes_locatable(ax)
-    cax = divider.append_axes("right", size="7%", pad=.5)
-    sm = plt.cm.ScalarMappable(cmap=color, norm=plt.Normalize(vmin=0, vmax=1))
-    sm._A = []
-    cbar = fig.colorbar(sm, cax=cax)
-
-    # Titles and labels
-    cbar.set_label('Democrat Percentage', loc='center', fontsize=12)
-    ax.set_title('Democrat Percentage in 2010', loc='center', fontsize=20)
-    ax.set_axis_off()
+    map_with_colorbar(fig, ax, msu, party, cmap=cmap, vmin=0, vmax=1,
+                      title=f'Percentage of {party.capitalize()} Identifiers by State',
+                      cbar_label=f'Percentage of {party.capitalize()} Identifiers (%)')
 
 
-def sentence_map(fig, ax, color='Blues'):
+def sentence_map(fig, ax, color='Greys'):
     '''
     Create a map of the US showing the average sentence length in months
     '''
@@ -108,42 +121,105 @@ def sentence_map(fig, ax, color='Blues'):
     federal['Mean Months'] = pd.to_numeric(federal['Mean Months'], errors='coerce')
 
     federal = prep.add_geometries(federal)
-    federal.plot(column='Mean Months', ax=ax, cmap=color, legend=False)
-
-    # Add state borders
-    federal.boundary.plot(ax=ax, linewidth=1, color='black')
-
-    # Add colorbar for sentence length
-    divider = make_axes_locatable(ax)
-    cax = divider.append_axes("right", size="7%", pad=.5)
-    sm = plt.cm.ScalarMappable(cmap=color, norm=plt.Normalize(
-        vmin=federal['Mean Months'].min(), vmax=federal['Mean Months'].max()))
-    sm._A = []
-    cbar = fig.colorbar(sm, cax=cax)
-
-    # Titles and labels
-    cbar.set_label('Average Sentence Length (Months)', loc='center', fontsize=12)
-    ax.set_title('Average Sentence Length by State', loc='center', fontsize=20)
-    ax.set_axis_off()
+    map_with_colorbar(fig, ax, federal, 'Mean Months', cmap=color,
+                      title='Average Sentence Length by State',
+                      cbar_label='Average Sentence Length (Months)')
 
 
-def pol_beliefs_sentence(party='democrat', color='Greys'):
+def pol_beliefs_sentence(party='democrat'):
     '''
     Create a plot to correlate poltiical beliefs with sentence length
     democrat: percentage of identifiers in the state that are democrat
     '''
-    fig, (ax1, ax2) = plt.subplots(2, figsize=(16, 16))
-    pol_map(fig, ax1, party=party)
-    sentence_map(fig, ax2, color=color)
+    msu = gpd.read_file('data_organized/msu-geo.shp')
+    msu = msu[msu['year'] == 2010]
 
-    plt.savefig(f'plots/{party}_sentence.png')
-    plt.close()
+    federal = pd.read_csv('data_organized/federal-stats.csv')
+    federal = federal.loc[federal['TYPE OF CRIME'] == 'TOTAL', ['Mean Months', 'state']]
+    federal['Mean Months'] = pd.to_numeric(federal['Mean Months'], errors='coerce')
+    federal['state'] = federal['state'].str.upper()
+    
+    msu = msu.merge(federal, left_on='st', right_on='state')
+
+    scatter = sns.relplot(data=msu, x='democrat', y='Mean Months', kind='scatter',
+                          height=10, aspect=1.5, color='blue', markers=True)
+    
+    ax = scatter.ax
+    # Label each point
+    for state in range(len(msu)):
+        ax.text(msu['democrat'].iloc[state], msu['Mean Months'].iloc[state],
+                msu['st'].iloc[state], fontsize=9, ha='right', va='bottom')
+    
+    ax.set_title(f'Political Beliefs vs Sentence Length ({party.capitalize()})', fontsize=16)
+    ax.set_xlabel('Percentage of Democrat Identifiers (%)', fontsize=14)
+    ax.set_ylabel('Average Sentence Length (Months)', fontsize=14)
+    ax.grid(True)
+
+    plt.tight_layout()
+    plt.savefig(f'plots/{party}_sentence_scatter.png')
+
+
+def private_contributions():
+    '''
+    Private prison population vs contributions by private prison companies to the state
+    '''
+    msu = pd.read_csv('data_organized/msu-state-data.csv')
+    msu = msu[msu['st'] != 'DC']
+    msu = msu.groupby('st').agg({'private.pop': 'max', 'sumcontributions': 'sum'})
+    msu = msu.loc[msu.nlargest(20, 'sumcontributions').index]
+    msu['sumcontributions'] = msu['sumcontributions'] / 1000
+
+    sns.set_theme(style="whitegrid")
+    fig, (ax1, ax2) = plt.subplots(ncols=2, figsize=(14, 7), sharey=True, gridspec_kw={'wspace': 0})
+
+    sns.barplot(data=msu, y=msu.index, x='sumcontributions', ax=ax2, orient='horizontal')
+    ax2.yaxis.set_label_position('right')
+    ax2.tick_params(axis='y', labelright=True, right=True)
+    ax2.set_title('Sum of Contributions by Private Prisons to Campaigns (since 1986)', loc='left')
+    ax2.set_xlabel('Total Contributions (in thousands of dollars)')
+    
+    sns.barplot(data=msu, y=msu.index, x='private.pop', ax=ax1, orient='horizontal')
+    ax1.invert_xaxis()
+    ax1.tick_params(labelleft=False, left=False)
+    ax1.set_ylabel('')
+    ax1.set_title('Highest Recorded Private Prison Population (since 1990) vs. ', loc='right')
+    ax1.set_xlabel('Private Prison Population')
+
+    plt.tight_layout()
+    plt.savefig('plots/private_pop_con.png')
+
+
+def sentence_violent_crimes():
+    '''
+    Create a plot to show the average sentence length for each 
+    state vs the rate of violent crimes per 100k people
+    '''
+    fig, (ax1, ax2) = plt.subplots(ncols=2, figsize=(20, 8))
+
+    # Create the first plot for violent crime rates
+    msu = pd.read_csv('data_organized/msu-state-data.csv')
+    msu = msu.groupby('st')['rviol'].mean()
+    msu = prep.add_geometries(msu, index=True)
+    map_with_colorbar(fig, ax1, msu, 'rviol', title='Violent Crime Rate by State',
+                      cbar_label='Violent Crime Rate (per 100k people)', cmap='BuPu')
+    
+    # Create the second plot for average sentence length
+    federal = pd.read_csv('data_organized/federal-stats.csv')
+    federal = federal[federal['TYPE OF CRIME'] == 'TOTAL']
+    federal['Mean Months'] = pd.to_numeric(federal['Mean Months'], errors='coerce')
+    federal = prep.add_geometries(federal)
+    map_with_colorbar(fig, ax2, federal, 'Mean Months', title='Average Sentence Length by State',
+                      cbar_label='Average Sentence Length (Months)', cmap='OrRd')
+    
+    plt.savefig('plots/sentence_violent_crimes.png')
 
 
 def main():
     # pol_beliefs_sentence()
     # prison_population()
-    us_sentence_length()
+    # us_sentence_length()
+    # private_contributions()
+    sentence_violent_crimes()
     print("Finished")
 
 
