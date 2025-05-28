@@ -294,6 +294,7 @@ def pol_beliefs_sentence(party='democrat'):
     '''
     Create a plot to correlate poltiical beliefs with sentence length
     democrat: percentage of identifiers in the state that are democrat
+    republican: percentage of identifiers in the state that are republican
     '''
     msu = gpd.read_file('data_organized/msu-geo.shp')
     msu = msu[msu['year'] == 2010]
@@ -305,22 +306,30 @@ def pol_beliefs_sentence(party='democrat'):
 
     msu = msu.merge(federal, left_on='st', right_on='state')
 
-    scatter = sns.relplot(data=msu, x='democrat', y='Mean Months', kind='scatter',
+    # Create the scatter plot
+    scatter = sns.relplot(data=msu, x=party, y='Mean Months', kind='scatter',
                           height=10, aspect=1.5, color='blue', markers=True)
-
+    
     ax = scatter.ax
+
+    # Plot the regression line
+    sns.regplot(data=msu, x=party, y='Mean Months', ax=ax, scatter=False, color='red')
+
     # Label each point
     for state in range(len(msu)):
-        ax.text(msu['democrat'].iloc[state], msu['Mean Months'].iloc[state],
+        ax.text(msu[party].iloc[state], msu['Mean Months'].iloc[state],
                 msu['st'].iloc[state], fontsize=9, ha='right', va='bottom')
 
     ax.set_title(f'Political Beliefs vs Sentence Length ({party.capitalize()})', fontsize=16)
-    ax.set_xlabel('Percentage of Democrat Identifiers (%)', fontsize=14)
+    ax.set_xlabel(f'Percentage of {party.capitalize()} Identifiers (%)', fontsize=14)
     ax.set_ylabel('Average Sentence Length (Months)', fontsize=14)
     ax.grid(True)
 
+    
+
     plt.tight_layout()
     plt.savefig(f'plots/{party}_sentence_scatter.png')
+    plt.close()
 
 
 def private_contributions():
@@ -351,6 +360,7 @@ def private_contributions():
 
     plt.tight_layout()
     plt.savefig('plots/private_pop_con.png')
+    plt.close()
 
 
 def sentence_violent_crimes():
@@ -400,14 +410,15 @@ def sentence_violent_crimes():
                       cbar_label='Average Sentence Length (Months)', cmap='OrRd')
 
     plt.savefig('plots/sentence_violent_crimes.png')
+    plt.close()
 
 
 def main():
-    # pol_beliefs_sentence()
+    pol_beliefs_sentence(party='republican')
     # prison_population()
     # us_sentence_length()
     # private_contributions()
-    sentence_violent_crimes()
+    # sentence_violent_crimes()
     print("Finished")
 
 

@@ -79,11 +79,8 @@ def reduce_msu():
     df = pd.read_csv('raw_data/msu-state-data.csv', low_memory=False)
     print(df.head())
     # pg 23
-    df = df[['year', 'st', 'stateno', 'state', 'private.pop', 'sumcontributions', 'poptotal', 'popdensity',
-             'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
-             'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
-             'exp_education', 'democrat', 'republican', 'med_spend_total', 'rviol', 'prison_blkrt',
-             'hincomemed', 'exp_correction', 'jprison_totalrt'
+    df = df[['year', 'st', 'stateno', 'state', 'private.pop', 'sumcontributions', 'poptotal',  
+             'democrat', 'republican', 'rviol', 'hincomemed', 'exp_correction', 'jprison_totalrt'
              ]]
 
     df = df[df['year'] >= 2000]
