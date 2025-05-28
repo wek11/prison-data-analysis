@@ -7,7 +7,7 @@ small calculations and other simple organizational work.
 import pandas as pd
 import geopandas as gpd
 import matplotlib.pyplot as plt
-import plotly.express as px
+import plotly.graph_objects as go
 import seaborn as sns
 import preprocess_data as prep
 from mpl_toolkits.axes_grid1 import make_axes_locatable
@@ -66,7 +66,9 @@ def us_sentence_length():
     # Main issue with AVG months that must be disccused
     # WE can use the total [state] mean months BUT this can be a bit of a confounding variable
     sentencing = pd.read_csv("data_organized/federal-stats.csv")
-    msu = pd.read_csv('data_organized/msu-geo.shp')
+    # For some reason, no matter how much you filter this data set you will always get
+    # more values than expected, so that is why so many things are averaged out
+    msu = pd.read_csv('data_organized/msu-state-data.csv')
     """
     # take out immigration so the data is less skewed
     immigration = df.loc[df["TYPE OF CRIME"] == "Immigration", :]
@@ -82,30 +84,160 @@ def us_sentence_length():
     # mean total 
     mean_total = 
     """
+    # seting up DFs 
+    # want latest year - closest to current median + get rid of DC
+    mask = (msu["st"] != "DC") | (msu["year"] == "2019")
+    housing_income_median = msu.loc[mask, ["hincomemed", "st"]].dropna()
+    # housing_income_median_mean = himm
+    himm = housing_income_median.groupby("st").mean()
+    himm = himm.reset_index()
 
-    sentencing = sentencing.loc[df["TYPE OF CRIME"] == "TOTAL", ["Mean Months", "state"]]
+    mask = (msu["st"] != "DC") | (msu["year"] == "2016")
+    state_spending = msu.loc[mask, ["exp_correction", "st"]].dropna()
+    state_spending = state_spending.groupby("st").mean()
+    state_spending = state_spending.reset_index()
+    # state spending porpotionate to total prison population (per total inmates)
+    (msu["st"] != "DC") & (msu["year"] == "2010")
+    df = msu.loc[mask, ["jprison_totalrt", "poptotal", "st"]].dropna()
+    # this is to make it actually equivilent to inmate population not "per 100,000 population
+
+    inmates = df.groupby("st")["jprison_totalrt"].mean()
+    total_pop = df.groupby("st")["poptotal"].mean()
+    total_inmates = (inmates * total_pop) / 100000
+    total_inmates = total_inmates.reset_index()
+    total_inmates.columns = ["state", "total inmates"]
+    # print(total_inmates)
+    state_spending["spending capita"] = state_spending["exp_correction"] / total_inmates["total inmates"]
+
+    sentencing = sentencing.loc[sentencing["TYPE OF CRIME"] == "TOTAL", ["Mean Months", "state"]]
     # raise to upper case for plotly
     sentencing['state'] = sentencing['state'].str.upper()
     sentencing["Mean Months"] = sentencing["Mean Months"].astype(int)
 
-    fig = px.scatter_geo(sentencing,
-                         locations='state',                # State abbreviations (e.g., 'IA', 'TX', etc.)
-                         locationmode='USA-states',        # Tells Plotly we're using US state codes
-                         scope='usa',                      # Limits map to USA
-                         size='Mean Months',               # Bubble size
-                         hover_name='state',               # What shows up on hover
-                         projection='albers usa',          # Best for USA maps
-                         title='Average Prison Sentence Length (Months) by State',
-                         size_max=80,
-                         text='Mean Months'
-                         )
+    # Create the figure
+    fig = go.Figure()
 
-    fig.show()
-    
+    # Average Prison Sentence
+    fig.add_trace(go.Scattergeo(
+        locations=sentencing['state'],
+        locationmode='USA-states',
+        marker=dict(
+            size=sentencing['Mean Months'],  # Adjust divisor to scale bubbles
+            color='red',
+            opacity=0.4,
+            line=dict(width=0)
+        ),
+        text=sentencing['Mean Months'].astype(str) + " mo",
+        name='Avg Sentence Length',
+        mode='markers+text',  # SHOW text labels
+        textposition='top center',  
+        textfont=dict(
+            size=15,
+            color="black"
+        ),
+        hovertext=sentencing['state'] + ': ' + sentencing['Mean Months'].astype(str) + ' months',
+        hoverinfo='text'
+    ))
+
+    # Average Income
+    fig.add_trace(go.Scattergeo(
+        locations=himm['st'],
+        locationmode='USA-states',
+        marker=dict(
+            size=himm['hincomemed'] / 1000,  # Adjust divisor to scale bubbles
+            color='blue',
+            opacity=0.4,
+            line=dict(width=0)
+        ),
+        text='$' + himm['hincomemed'].astype(int).astype(str),
+        name='Avg Income',
+        hovertext=himm['st'] + ': $' + himm['hincomemed'].astype(int).astype(str),
+        hoverinfo='text'
+    ))
+
+    # Set layout and map options
+    fig.update_layout(
+        title='Average Sentence Length and Income by State',
+        geo=dict(
+            scope='usa',
+            projection=go.layout.geo.Projection(type='albers usa'),
+            showland=True,
+            landcolor='lightgray',
+        ),
+        legend=dict(x=0.8, y=0.9)
+    )
+
+    # fig.show() uncomment for "interactive" map
+    # purple = overlap, scale would basically be $1000 = 1 month
+    fig.write_image("plots/Average Sentence Length and Income by State.png", width=2400, height=1600)
+
+    # Now this plot will factor in prison spending
+    fig.data = fig.data[:1]  # Keeps only first trace
+    fig.add_trace(go.Scattergeo(
+        locations=state_spending['st'],
+        locationmode='USA-states',
+        marker=dict(
+            size=state_spending['exp_correction'] / 10000,  # Adjust divisor to scale bubbles
+            color='blue',
+            opacity=0.4,
+            line=dict(width=0)
+        ),
+        text='$' + state_spending['exp_correction'].astype(int).astype(str),
+        name='Avg Income',
+        hovertext=state_spending['st'] + ': $' + state_spending['exp_correction'].astype(int).astype(str),
+        hoverinfo='text'
+    ))
+
+    fig.update_layout(
+        title='Average Sentence Length and Prison Spending by State',
+        geo=dict(
+            scope='usa',
+            projection=go.layout.geo.Projection(type='albers usa'),
+            showland=True,
+            landcolor='lightgray',
+        ),
+        legend=dict(x=0.8, y=0.9)
+    )
+
+    # fig.show()
+    fig.write_image("plots/Average Sentence Length and Prison Spending by State.png", width=2400, height=1600)
+
+    # Now this plot will factor in prison spending per capita
+    fig.data = fig.data[:1]  # Keeps only first trace
+    fig.add_trace(go.Scattergeo(
+        locations=state_spending['st'],
+        locationmode='USA-states',
+        marker=dict(
+            size=state_spending['spending capita'],  # Adjust divisor to scale bubbles
+            color='blue',
+            opacity=0.4,
+            line=dict(width=0)
+        ),
+        text='$' + state_spending['spending capita'].astype(int).astype(str),
+        name='state spending per capita',
+        hovertext=state_spending['st'] + ': $' + state_spending['spending capita'].astype(int).astype(str),
+        hoverinfo='text'
+    ))
+
+    fig.update_layout(
+        title='Average Sentence Length and Prison Spending by State',
+        geo=dict(
+            scope='usa',
+            projection=go.layout.geo.Projection(type='albers usa'),
+            showland=True,
+            landcolor='lightgray',
+        ),
+        legend=dict(x=0.8, y=0.9)
+    )
+
+    fig.write_image("plots/Average Sentence Length and prison spending per capita by State.png", 
+                    width=2400, 
+                    height=1600)
+
 
 def map_with_colorbar(fig, ax, data, column, vmin=None, vmax=None, cmap='Greys', title='', cbar_label=''):
     '''
-    
+
     '''
     if vmin is None:
         vmin = data[column].min()
@@ -170,18 +302,18 @@ def pol_beliefs_sentence(party='democrat'):
     federal = federal.loc[federal['TYPE OF CRIME'] == 'TOTAL', ['Mean Months', 'state']]
     federal['Mean Months'] = pd.to_numeric(federal['Mean Months'], errors='coerce')
     federal['state'] = federal['state'].str.upper()
-    
+
     msu = msu.merge(federal, left_on='st', right_on='state')
 
     scatter = sns.relplot(data=msu, x='democrat', y='Mean Months', kind='scatter',
                           height=10, aspect=1.5, color='blue', markers=True)
-    
+
     ax = scatter.ax
     # Label each point
     for state in range(len(msu)):
         ax.text(msu['democrat'].iloc[state], msu['Mean Months'].iloc[state],
                 msu['st'].iloc[state], fontsize=9, ha='right', va='bottom')
-    
+
     ax.set_title(f'Political Beliefs vs Sentence Length ({party.capitalize()})', fontsize=16)
     ax.set_xlabel('Percentage of Democrat Identifiers (%)', fontsize=14)
     ax.set_ylabel('Average Sentence Length (Months)', fontsize=14)
@@ -209,7 +341,7 @@ def private_contributions():
     ax2.tick_params(axis='y', labelright=True, right=True)
     ax2.set_title('Sum of Contributions by Private Prisons to Campaigns (since 1986)', loc='left')
     ax2.set_xlabel('Total Contributions (in thousands of dollars)')
-    
+
     sns.barplot(data=msu, y=msu.index, x='private.pop', ax=ax1, orient='horizontal')
     ax1.invert_xaxis()
     ax1.tick_params(labelleft=False, left=False)
@@ -234,7 +366,7 @@ def sentence_violent_crimes():
     msu = prep.add_geometries(msu, index=True)
     map_with_colorbar(fig, ax1, msu, 'rviol', title='Violent Crime Rate by State',
                       cbar_label='Violent Crime Rate (per 100k people)', cmap='BuPu')
-    
+
     # Create the second plot for average sentence length
     federal = pd.read_csv('data_organized/federal-stats.csv')
     federal = federal[federal['TYPE OF CRIME'] == 'TOTAL']
@@ -242,43 +374,18 @@ def sentence_violent_crimes():
     federal = prep.add_geometries(federal)
     map_with_colorbar(fig, ax2, federal, 'Mean Months', title='Average Sentence Length by State',
                       cbar_label='Average Sentence Length (Months)', cmap='OrRd')
-    
+
     plt.savefig('plots/sentence_violent_crimes.png')
 
 
 def main():
     # pol_beliefs_sentence()
     # prison_population()
-    # us_sentence_length()
+    us_sentence_length()
     # private_contributions()
-    sentence_violent_crimes()
+    # sentence_violent_crimes()
     print("Finished")
 
 
 if __name__ == '__main__':
     main()
-
-    """
-    # example code 
-    data = {
-        "state": ["CA", "TX", "NY", "FL", "IL"],
-        "value": [400, 350, 300, 280, 260],
-        "lat": [36.7783, 31.9686, 40.7128, 27.9944, 40.6331],
-        "lon": [-119.4179, -99.9018, -74.0060, -81.7603, -89.3985]
-    }
-
-    df = pd.DataFrame(data)
-
-    # Create bubble map
-    fig = px.scatter_geo(df,
-                        lat='lat',
-                        lon='lon',
-                        scope='usa',
-                        size='value',
-                        text='state',
-                        projection='albers usa',
-                        title='US State Bubble Map',
-                        template='plotly_white')
-
-    fig.show()
-    """

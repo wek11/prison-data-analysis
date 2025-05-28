@@ -70,7 +70,6 @@ def reduce_pdfs():
     # N total
     # state mean 
     # state median
-    combined_data
 
 
 def reduce_msu():
@@ -84,7 +83,7 @@ def reduce_msu():
              'popfemale', 'popmale', 'pctlatinx', 'pctwhite', 'pctblack', 'pctasian', 'pctpacific', 
              'pctamericanindian', 'exp_police_protection', 'exp_public_welfare', 'exp_salaries_wages', 
              'exp_education', 'democrat', 'republican', 'med_spend_total', 'rviol', 'prison_blkrt',
-             'hincomemed'
+             'hincomemed', 'exp_correction', 'jprison_totalrt'
              ]]
 
     df = df[df['year'] >= 2000]
@@ -116,7 +115,7 @@ def add_geometries(df, col='state', index=False):
         df = pd.merge(df, us_plot, left_on=col, right_on='state', how='left')
     else:
         df = pd.merge(df, us_plot, left_on=df.index, right_on='state', how='left')
-    
+
     return gpd.GeoDataFrame(df, geometry='geometry', crs="ESRI:102003")
 
 
