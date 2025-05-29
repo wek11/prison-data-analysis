@@ -22,7 +22,15 @@
 
 ---
 
-Add instructions to explain the extended files & folders in your project. Also, if some/all of your project will not run from GitHub, provide instructions for how to setup and run your code locally. Ideally, only some parts of your project would require custom setup while the rest will run without changes.  
+## Challenge Tasks 
+**New Library**
 
-This file should be the starting point with enough directions and context that someone that has no idea what you have done or how to run your project, can get your code and work out how to view the documentation and run your project.
+For this project, we used multiple new libraries that were vital to organizing our data and plotting some of this data. The library used to scrape all the pdfs from the federal sentencing statistics website was `pdfplumber`. It was incredibly useful in reading the pdf data tables, but it took a long time to set the perfect parameters, as it read two different looking tables for each state. The variation in spacing in the two tables forced a lot of trial and error when trying certain parameters. 
+
+The other library used was `plotly.express`, specifically `plotly.graph_objects`. This library was useful in creating interactive bubble maps without having to worry about merging geometry for geopandas dataframes. It also allowed for extensive control of the output of the graphs and made it much easier to convey trends in the graphs. The plotly graphs can be made interactive if the code fig.show is uncommented.
+
+**Multiple Datasets**
+
+ In order to organize `federal-stats.csv`, we had to download and extract over 50 pdfs, where each of the 50 states had a pdf for its sentencing data for 2023. We then had to use `pdfplumber` to convert the tables in these pdf files into dataframes, so we could manipulate them. After doing this, we had to merge every dataframe with one another into a singular large dataframe containing the sentencing data from each of the 50 states. This end result was federal-stats.csv. When making the plots, we also had to figure out how to add geometries for states to msu-state-data.csv and federal-stats.csv while merging them.
+
 
