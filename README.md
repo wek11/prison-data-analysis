@@ -14,11 +14,12 @@
 
 ---
 
-## Final Code
+ ## Final Code
 
-`preprocess_data.py` - This file holds our data preprocessing, which we needed in order to manipulate the datasets and extract what information we needed for the project. A lot of processing went in here to merge the 50 state pdfs into `federal-stats.csv` 
-<br>
-`main.py` - This file is where all of our plotting takes place. Each method creates different plots, and has a docstring to describe its purpose. Call different methods in this file to produce the graphs/the csvs for the graphs.
+ `preprocess_data.py` - This file holds our data preprocessing, which we needed in order to manipulate the datasets and extract what information we needed for the project. A lot of processing went in here to merge the 50 state pdfs into `federal-stats.csv` 
+ 
+ `main.py` - This file is where all of our plotting takes place. Each method creates different plots, and has a docstring to describe its purpose. Call different methods in this file to produce the graphs/the csvs for the graphs.
+
 ---
 
 Add instructions to explain the extended files & folders in your project. Also, if some/all of your project will not run from GitHub, provide instructions for how to setup and run your code locally. Ideally, only some parts of your project would require custom setup while the rest will run without changes.  
