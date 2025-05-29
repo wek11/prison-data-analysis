@@ -157,14 +157,20 @@ def us_sentence_length():
 
     # Set layout and map options
     fig.update_layout(
-        title='Average Sentence Length and Income by State',
+        title=dict(text='Average Sentence Length and Income by State', font=dict(size=50)),
         geo=dict(
             scope='usa',
             projection=go.layout.geo.Projection(type='albers usa'),
             showland=True,
             landcolor='lightgray',
         ),
-        legend=dict(x=0.8, y=0.9)
+        legend=dict(
+            font=dict(
+                size=35,         # ✅ increase font size here
+            ), 
+            x=0.8, 
+            y=0.9
+        )
     )
 
     # fig.show() uncomment for "interactive" map
@@ -183,13 +189,13 @@ def us_sentence_length():
             line=dict(width=0)
         ),
         text='$' + state_spending['exp_correction'].astype(int).astype(str),
-        name='Avg Income',
+        name='State Spending',
         hovertext=state_spending['st'] + ': $' + state_spending['exp_correction'].astype(int).astype(str),
         hoverinfo='text'
     ))
 
     fig.update_layout(
-        title='Average Sentence Length and Prison Spending by State',
+        title=dict(text='Average Sentence Length and Prison Spending by State', font=dict(size=50)),
         geo=dict(
             scope='usa',
             projection=go.layout.geo.Projection(type='albers usa'),
@@ -214,13 +220,14 @@ def us_sentence_length():
             line=dict(width=0)
         ),
         text='$' + state_spending['spending capita'].astype(int).astype(str),
-        name='state spending per capita',
+        name='State Spending per Capita',
         hovertext=state_spending['st'] + ': $' + state_spending['spending capita'].astype(int).astype(str),
         hoverinfo='text'
     ))
 
     fig.update_layout(
-        title='Average Sentence Length and Prison Spending by State',
+        title=dict(text='Average Sentence Length and Prison Spending per Capita by State', 
+                   font=dict(size=50)),
         geo=dict(
             scope='usa',
             projection=go.layout.geo.Projection(type='albers usa'),
@@ -229,7 +236,7 @@ def us_sentence_length():
         ),
         legend=dict(x=0.8, y=0.9)
     )
-
+    fig.show()
     fig.write_image("plots/Average Sentence Length and prison spending per capita by State.png", 
                     width=2400, 
                     height=1600)
@@ -416,7 +423,7 @@ def sentence_violent_crimes():
 def main():
     pol_beliefs_sentence(party='republican')
     # prison_population()
-    # us_sentence_length()
+    us_sentence_length()
     # private_contributions()
     # sentence_violent_crimes()
     print("Finished")
