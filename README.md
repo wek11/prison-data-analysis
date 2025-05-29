@@ -20,6 +20,8 @@
  
  `main.py` - This file is where all of our plotting takes place. Each method creates different plots, and has a docstring to describe its purpose. Call different methods in this file to produce the graphs/the csvs for the graphs.
 
+ In order to run the program to produce the graphs, simply uncomment all the method calls in `main.py` and click run. The order of the method calls first calls the methods needed from `preprocess_data.py`, which grabs data from the csv's in `raw_data/`, processes them into csv's in `data_organized/`, which are then used in `main.py` when creating the plots.
+
 ---
 
 ## Challenge Tasks 
