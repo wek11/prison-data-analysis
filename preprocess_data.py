@@ -74,19 +74,18 @@ def reduce_pdfs():
 
 def reduce_msu():
     '''
-    Reads the msu data from the csv and reduces it to the columns we want and rows we want
+    Reads the msu data from the csv and reduces it to the columns we want and rows we want, 
+    then saves it to a new csv file
     '''
     df = pd.read_csv('raw_data/msu-state-data.csv', low_memory=False)
-    print(df.head())
     # pg 23
     df = df[['year', 'st', 'stateno', 'state', 'private.pop', 'sumcontributions', 'poptotal',  
              'democrat', 'republican', 'rviol', 'hincomemed', 'exp_correction', 'jprison_totalrt'
              ]]
 
-    df = df[df['year'] >= 2000]
+    # df = df[df['year'] >= 2000]
 
-    df.to_csv('./data_organized/msu-state-data.csv', sep=',', na_rep='NA')\
-
+    df.to_csv('./data_organized/msu-state-data.csv', sep=',', na_rep='NA')
 
 
 def geo_msu():
@@ -117,6 +116,10 @@ def add_geometries(df, col='state', index=False):
 
 
 def translate_geometries(df, x, y, scale, rotate):
+    '''
+    Translates, scales, and rotates the geometries in a GeoDataFrame; used to adjust the 
+    maps of Alaska and Hawaii
+    '''
     df.loc[:, "geometry"] = df.geometry.translate(yoff=y, xoff=x)
     center = df.dissolve().centroid.iloc[0]
     df.loc[:, "geometry"] = df.geometry.scale(xfact=scale, yfact=scale, origin=center)
@@ -125,6 +128,9 @@ def translate_geometries(df, x, y, scale, rotate):
 
 
 def adjust_maps(df):
+    '''
+    Method to adjust the geometries of the Alaska and Hawaii to fit the map projection
+    '''
     df_main_land = df[~df.STATEFP.isin(["02", "15"])]
     df_alaska = df[df.STATEFP == "02"]
     df_hawaii = df[df.STATEFP == "15"]
@@ -136,6 +142,10 @@ def adjust_maps(df):
 
 
 def create_us_plot():
+    '''
+    Method to create the US plot with the geometries of the states
+    Uses the US Census Bureau's shapefile for states and adjusts the geometries
+    '''
     states = gpd.read_file("cb_2018_us_state_500k/")
     states = states[~states.STATEFP.isin(["72", "69", "60", "66", "78"])]
     states = states.to_crs("ESRI:102003")

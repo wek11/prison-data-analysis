@@ -16,7 +16,8 @@ from mpl_toolkits.axes_grid1 import make_axes_locatable
 def prison_population():
     """
     Creates plots that convey basic information about the total prison population
-    like race and gender
+    like race and gender and saves them as png files named 'male_vs_female.png' and 
+    'prison_race_populations.png'
     """
     male_female_race = pd.read_csv("data_organized/p-male-female-race.csv")
     # masks
@@ -60,8 +61,11 @@ def prison_population():
 
 def us_sentence_length():
     """
-    Creates a plot meant to correlate a states avg sentece length with other factors
-    like avg yearly income and federal prison spending
+    Creates three plots meant to correlate a states avg sentece length with other factors
+    like avg yearly income and federal prison spending and saves them as png files named
+    'Average Sentence Length and Income by State.png',
+    'Average Sentence Length and Prison Spending by State.png', and
+    'Average Sentence Length and prison spending per capita by State.png'
     """
     # Main issue with AVG months that must be disccused
     # WE can use the total [state] mean months BUT this can be a bit of a confounding variable
@@ -244,7 +248,17 @@ def us_sentence_length():
 
 def map_with_colorbar(fig, ax, data, column, vmin=None, vmax=None, cmap='Greys', title='', cbar_label=''):
     '''
-
+    Helper method to create a geospatial map with a colorbar.
+    Parameters:
+        fig: The figure object to plot on.
+        ax: The axes object to plot on.
+        data: A GeoDataFrame containing the data to plot.
+        column: The column to use for coloring.
+        vmin: Minimum value for the color scale (default is None, which uses the min of the column).
+        vmax: Maximum value for the color scale (default is None, which uses the max of the column).
+        cmap: Colormap to use for the map (default is 'Greys').
+        title: Title of the plot (default is empty).
+        cbar_label: Label for the colorbar (default is empty).
     '''
     if vmin is None:
         vmin = data[column].min()
@@ -268,40 +282,13 @@ def map_with_colorbar(fig, ax, data, column, vmin=None, vmax=None, cmap='Greys',
     ax.set_axis_off()
 
 
-def pol_map(fig, ax, party='democrat'):
-    '''
-    Create a map of the US showing the percentage of democrat identifiers in each state
-    party: 'democrat' or 'republican'
-    '''
-    cmap = 'Blues' if party == 'democrat' else 'Reds'
-    msu = gpd.read_file('data_organized/msu-geo.shp')
-    msu = msu[msu['year'] == 2010]
-    map_with_colorbar(fig, ax, msu, party, cmap=cmap, vmin=0, vmax=1,
-                      title=f'Percentage of {party.capitalize()} Identifiers by State',
-                      cbar_label=f'Percentage of {party.capitalize()} Identifiers (%)')
-
-
-def sentence_map(fig, ax, color='Greys'):
-    '''
-    Create a map of the US showing the average sentence length in months
-    '''
-    federal = pd.read_csv('data_organized/federal-stats.csv')
-    federal = federal[federal['TYPE OF CRIME'] == 'TOTAL']
-
-    # Convert 'Mean Months' to numeric because pandas reads it as a string for some reason
-    federal['Mean Months'] = pd.to_numeric(federal['Mean Months'], errors='coerce')
-
-    federal = prep.add_geometries(federal)
-    map_with_colorbar(fig, ax, federal, 'Mean Months', cmap=color,
-                      title='Average Sentence Length by State',
-                      cbar_label='Average Sentence Length (Months)')
-
-
 def pol_beliefs_sentence(party='democrat'):
     '''
-    Create a plot to correlate poltiical beliefs with sentence length
-    democrat: percentage of identifiers in the state that are democrat
-    republican: percentage of identifiers in the state that are republican
+    Create a scatter plot with the percentage of a certain partys identifiers in each state vs
+    the average sentence length in months for crimes in that state and saves plot as a png file named as 
+    '{party}_sentence_scatter.png'
+    Parameters:
+        party: either 'democrat' or 'republican'
     '''
     msu = gpd.read_file('data_organized/msu-geo.shp')
     msu = msu[msu['year'] == 2010]
@@ -316,7 +303,7 @@ def pol_beliefs_sentence(party='democrat'):
     # Create the scatter plot
     scatter = sns.relplot(data=msu, x=party, y='Mean Months', kind='scatter',
                           height=10, aspect=1.5, color='blue', markers=True)
-    
+
     ax = scatter.ax
 
     # Plot the regression line
@@ -332,8 +319,6 @@ def pol_beliefs_sentence(party='democrat'):
     ax.set_ylabel('Average Sentence Length (Months)', fontsize=14)
     ax.grid(True)
 
-    
-
     plt.tight_layout()
     plt.savefig(f'plots/{party}_sentence_scatter.png')
     plt.close()
@@ -341,7 +326,9 @@ def pol_beliefs_sentence(party='democrat'):
 
 def private_contributions():
     '''
-    Private prison population vs contributions by private prison companies to the state
+    Creates a plot to show the highest recorded prison population since 1990 vs 
+    the sum of contributions by private prison companies to state office campaigns since 1986
+    and saves it as a png file named 'private_pop_con.png'
     '''
     msu = pd.read_csv('data_organized/msu-state-data.csv')
     msu = msu[msu['st'] != 'DC']
@@ -372,17 +359,23 @@ def private_contributions():
 
 def sentence_violent_crimes():
     '''
-    Create a plot to show the average sentence length for each 
-    state vs the rate of violent crimes per 100k people
+    Creates two plots to show the average violent crime sentence length for each 
+    state vs the rate of violent crimes per 100k people and saves them as png files named
+    'violent_crimes.png' and 'sentence_rate.png'
     '''
-    fig, (ax1, ax2) = plt.subplots(ncols=2, figsize=(20, 8))
+    fig, ax = plt.subplots(figsize=(10, 8))
 
     # Create the first plot for violent crime rates
     msu = pd.read_csv('data_organized/msu-state-data.csv')
     msu = msu.groupby('st')['rviol'].mean()
     msu = prep.add_geometries(msu, index=True)
-    map_with_colorbar(fig, ax1, msu, 'rviol', title='Violent Crime Rate by State',
+    map_with_colorbar(fig, ax, msu, 'rviol', title='Violent Crime Rate by State',
                       cbar_label='Violent Crime Rate (per 100k people)', cmap='BuPu')
+
+    plt.savefig('plots/violent_crimes.png')
+    plt.close()
+
+    fig, ax = plt.subplots(figsize=(10, 8))
 
     # Create the second plot for average sentence length
     # don't just do avg months, do avg of violent crimes 
@@ -413,19 +406,35 @@ def sentence_violent_crimes():
 
     # df['Mean Months'] = pd.to_numeric(df['Mean Months'], errors='coerce')
     df = prep.add_geometries(df)
-    map_with_colorbar(fig, ax2, df, 'Mean Months', title='Average Violent Crime Sentence Length by State',
+    map_with_colorbar(fig, ax, df, 'Mean Months', title='Average Violent Crime Sentence Length by State',
                       cbar_label='Average Sentence Length (Months)', cmap='OrRd')
 
-    plt.savefig('plots/sentence_violent_crimes.png')
+    plt.savefig('plots/sentence_rate.png')
     plt.close()
 
 
+def run_preprocess():
+    '''
+    Runs the preprocess_data.py file to ensure all data is ready for plotting
+    '''
+    prep.reduce_msu()
+    prep.geo_msu()
+    prep.reduce_pdfs()
+    print("Preprocessing complete.")
+
+
 def main():
-    pol_beliefs_sentence(party='republican')
-    # prison_population()
+    # Run the preprocessing step to ensure all data is ready for plotting (optional if no changes made)
+    run_preprocess()
+
+    # Create the plots
+    pol_beliefs_sentence(party='republican')  # Party can be 'democrat' or 'republican'
+    pol_beliefs_sentence(party='democrat')
+    prison_population()
     us_sentence_length()
-    # private_contributions()
-    # sentence_violent_crimes()
+    private_contributions()
+    sentence_violent_crimes()
+
     print("Finished")
 
 
