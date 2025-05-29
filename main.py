@@ -170,7 +170,7 @@ def us_sentence_length():
         ),
         legend=dict(
             font=dict(
-                size=35,         # ✅ increase font size here
+                size=35,
             ), 
             x=0.8, 
             y=0.9

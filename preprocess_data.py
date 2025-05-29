@@ -64,13 +64,6 @@ def reduce_pdfs():
     combined_data = pd.concat(all_dfs, ignore_index=True)
     combined_data.to_csv("data_organized/federal-stats.csv")
 
-    # creating the same csv but taking away immigration so it will stop skewing the data    NAW
-    # N mean months
-    # N median
-    # N total
-    # state mean 
-    # state median
-
 
 def reduce_msu():
     '''
