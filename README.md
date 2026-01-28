@@ -1,6 +1,6 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/teJOLcnO)
 
-# IDP Final Project
+# Final Project
 
  We sort through data on prisons in this project and create plots that showcase some of the correlations we discovered that are meaningful in the real world. 
 
